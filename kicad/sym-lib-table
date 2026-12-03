@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "new_robot")(type "KiCad")(uri "${KIPRJMOD}/kicad_parts/symbols/new_robot.kicad_sym")(options "")(descr "Project symbols"))
+)
