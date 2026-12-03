@@ -7,7 +7,7 @@ Generated from `new_robot_spec.html` draft 0.26. This is a **placement check onl
 | File | What |
 |---|---|
 | `new_robot.kicad_pro / .kicad_sch / .kicad_pcb` | KiCad 9 project (file formats of KiCad 9.0; opens in 9.0.x and later) |
-| `new_robot_schematic.pdf` | Schematic: net-label style, one block per function |
+| `new_robot_schematic.pdf` | Schematic, one A0 sheet: a framed section per function, and inside it a dashed box with a title for each circuit group |
 | `new_robot_bom.csv` | BOM grouped by value, with `LCSC`, `LCSC status` (ok = checked, check = proposed) and `MPN / note` |
 | `render_top.png`, `render_bottom.png`, `render_iso.png` | 3D renders |
 | `erc.rpt`, `drc.rpt` | Check reports |
@@ -19,7 +19,8 @@ Generated from `new_robot_spec.html` draft 0.26. This is a **placement check onl
 - **ERC: 0 violations** (250 parts).
 - **DRC: no errors** apart from the unrouted connections. Warnings left: edge-mounted parts' silk outlines past the board edge (bumper levers, slide switch, USB-C) and the bumpers' small NO/NC/COM labels.
 - **499 unconnected pads**: expected, because nothing is routed.
-- **Schematic parity: 0 issues**, warnings included. Net names (`/NAME`), unconnected-pin nets and footprint library names match the schematic, so *Update PCB from Schematic* changes nothing.
+- **Schematic drawing:** GND, +3V3, VSYS and VBUS are power symbols. A 2-pin part whose net goes only to one other pin is drawn touching that pin (47 of them: LED + resistor in the rings, CC resistors, PROG, decoupling of V3/REF and so on), so those nets need no label. Inside each dashed box the pins of a net are joined by real wires (a grid router in `_generator/route.py`: 2.54 mm grid, never over a pin, body or label, crossings only at right angles; 322 wires, 22 junctions). A label stays where a net leaves its box, on nets with a PWR_FLAG, and on the 16 pins the router could not reach. Labels: about 870 at first, now 270.
+- **Schematic parity: 0 issues**, warnings included. Net names (`/NAME` for labels; `GND`, `+3V3`, `VSYS`, `VBUS` for power symbols; KiCad's own name for nets drawn pin to pin), unconnected-pin nets and footprint library names match the schematic, so *Update PCB from Schematic* changes nothing.
 - **Silkscreen:** references are 0.6 mm (as on v5.1), each placed by script where it touches no pad, silk line or other label. Values are on the fab layer, and the ESP32-CAM outline is on F.Fab because it would cross the parts under the module. What remains are the edge-mounted parts' own outlines running past the board edge (OLED sockets, USB-C, bumpers, slide switch) and the bumpers' small NO/NC/COM pin labels.
 
 ## Hand-solder footprints

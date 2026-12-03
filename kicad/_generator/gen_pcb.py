@@ -92,7 +92,7 @@ netinfo = {}
 
 def net(name):
     if name not in netinfo:
-        ni = pcbnew.NETINFO_ITEM(board, '/' + name)   # local labels on the root sheet: KiCad names the net /NAME
+        ni = pcbnew.NETINFO_ITEM(board, name if name in ('GND', '+3V3', 'VBUS', 'VSYS') else '/' + name)   # power symbols: global NAME; local labels: /NAME
         board.Add(ni)
         netinfo[name] = ni
     return netinfo[name]
@@ -137,7 +137,7 @@ for p in parts:
     fp = load(p['fp'])
     fp.SetReference(p['ref'])
     fp.SetValue(p['value'])
-    fp.SetPath(pcbnew.KIID_PATH('/' + p['_uuid']))
+    fp.SetPath(pcbnew.KIID_PATH(p['_path']))
     try:
         fp.SetField('LCSC', p['lcsc'])
         f = fp.GetFieldByName('LCSC') if hasattr(fp, 'GetFieldByName') else fp.GetField('LCSC')
@@ -174,6 +174,27 @@ for n in sfindall(sfind(nl, 'nets'), 'net'):
                         ni = pcbnew.NETINFO_ITEM(board, name); board.Add(ni); netinfo[name] = ni
                     pad.SetNet(netinfo[name]); nc += 1
 print('unconnected-pin nets:', nc)
+# nets without a label (a part drawn against an IC pin) get an automatic name in the schematic:
+# use the netlist's name, after checking the netlist joins exactly the pins circuit.py joins
+renamed, bad = 0, []
+for n in sfindall(sfind(nl, 'nets'), 'net'):
+    name = str(sfind(n, 'name')[1])
+    if name.startswith('unconnected-'):
+        continue
+    pads = []
+    for node in sfindall(n, 'node'):
+        ref, pin = str(sfind(node, 'ref')[1]), str(sfind(node, 'pin')[1])
+        if ref in fps:
+            pads += [pad for pad in fps[ref].Pads() if pad.GetNumber() == pin]
+    if len({pad.GetNetname() for pad in pads}) > 1:
+        bad.append(name)
+    if pads and pads[0].GetNetname() != name:
+        if name not in netinfo:
+            ni = pcbnew.NETINFO_ITEM(board, name); board.Add(ni); netinfo[name] = ni
+        for pad in pads:
+            pad.SetNet(netinfo[name])
+        renamed += 1
+print('nets named from the schematic:', renamed, 'netlist nets that join different circuit nets:', bad)
 
 # fixed parts
 for ref, (x, y, r, s) in FIX.items():
