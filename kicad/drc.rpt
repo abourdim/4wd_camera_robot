@@ -1,8 +1,8 @@
 ** Drc report for new_robot.kicad_pcb **
-** Created on 2026-12-05T12:19:29+0100 **
+** Created on 2026-12-05T12:33:53+0100 **
 ** Report includes: Errors, Warnings, Exclusions **
 
-** Found 115 DRC violations **
+** Found 106 DRC violations **
 [starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
     Local override; error
     @(85,9400 mm, 61,2950 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
@@ -19,30 +19,34 @@
     Local override; error
     @(85,9400 mm, 61,2950 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
     @(124,9500 mm, 179,4350 mm): Pad 2 [GND] of U2 on F.Cu
-[courtyards_overlap]: Courtyards overlap
-    Rule: board setup constraints courtyard; error
-    @(91,1111 mm, 78,6775 mm): Footprint D20
-    @(87,8200 mm, 88,0700 mm): Footprint M2
-[courtyards_overlap]: Courtyards overlap
-    Rule: board setup constraints courtyard; error
-    @(90,1500 mm, 97,7500 mm): Footprint R53
-    @(87,8200 mm, 88,0700 mm): Footprint M2
-[courtyards_overlap]: Courtyards overlap
-    Rule: board setup constraints courtyard; error
-    @(165,7400 mm, 97,5400 mm): Footprint R46
-    @(167,5500 mm, 88,4800 mm): Footprint M1
-[courtyards_overlap]: Courtyards overlap
-    Rule: board setup constraints courtyard; error
-    @(165,7409 mm, 81,0242 mm): Footprint D12
-    @(167,5500 mm, 88,4800 mm): Footprint M1
-[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0,2500 mm; actual 0,1842 mm)
-    Rule: board setup constraints hole; error
-    @(165,7400 mm, 98,5400 mm): Pad 1 [/RING_FR_1] of R46 on F.Cu
-    @(167,5500 mm, 97,4800 mm): NPTH pad of M1
-[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0,2500 mm; actual 0,1325 mm)
-    Rule: board setup constraints hole; error
-    @(165,7400 mm, 96,5400 mm): Pad 2 [Net-(D12-K)] of R46 on F.Cu
-    @(167,5500 mm, 97,4800 mm): NPTH pad of M1
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(123,4550 mm, 163,7788 mm): Segment of C3 on F.Silkscreen
+    @(123,2885 mm, 163,2486 mm): Reference field of R1
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(115,0650 mm, 160,4000 mm): Segment of U3 on F.Silkscreen
+    @(119,2200 mm, 160,8180 mm): Reference field of D5
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(134,6900 mm, 177,6450 mm): Segment of SW2 on F.Silkscreen
+    @(137,8100 mm, 178,0750 mm): Reference field of R11
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(140,8400 mm, 176,8235 mm): Reference field of SW2
+    @(145,3100 mm, 177,0850 mm): Segment of D4 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(145,3100 mm, 172,5450 mm): Segment of D3 on F.Silkscreen
+    @(144,3800 mm, 172,9114 mm): Reference field of R19
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(142,7385 mm, 162,1250 mm): Reference field of D7
+    @(143,1325 mm, 161,6250 mm): Segment of Q6 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(145,3100 mm, 172,5450 mm): Segment of D3 on F.Silkscreen
+    @(141,2300 mm, 172,5365 mm): Reference field of Q3
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
     @(110,3900 mm, 183,9550 mm): Segment of J1 on F.Silkscreen
@@ -93,50 +97,6 @@
     @(128,1165 mm, 172,8750 mm): Reference field of L1
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(123,4550 mm, 163,7788 mm): Segment of C3 on F.Silkscreen
-    @(123,2885 mm, 163,2486 mm): Reference field of R1
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(114,9279 mm, 158,4300 mm): Segment of R8 on F.Silkscreen
-    @(115,0650 mm, 158,7465 mm): Reference field of R9
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(120,8200 mm, 156,0950 mm): Segment of D6 on F.Silkscreen
-    @(120,9000 mm, 155,7800 mm): Reference field of R33
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(120,8200 mm, 158,0150 mm): Segment of D6 on F.Silkscreen
-    @(120,9000 mm, 155,7800 mm): Reference field of R33
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(115,0650 mm, 160,4000 mm): Segment of U3 on F.Silkscreen
-    @(119,2200 mm, 160,8180 mm): Reference field of D5
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(134,6900 mm, 177,6450 mm): Segment of SW2 on F.Silkscreen
-    @(137,8100 mm, 178,0750 mm): Reference field of R11
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(140,8400 mm, 176,8235 mm): Reference field of SW2
-    @(145,3100 mm, 177,0850 mm): Segment of D4 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(168,5415 mm, 178,7450 mm): Reference field of C23
-    @(169,0585 mm, 178,8100 mm): Reference field of SW9
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(145,3100 mm, 172,5450 mm): Segment of D3 on F.Silkscreen
-    @(144,3800 mm, 172,9114 mm): Reference field of R19
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(142,7385 mm, 162,1250 mm): Reference field of D7
-    @(143,1325 mm, 161,6250 mm): Segment of Q6 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(145,3100 mm, 172,5450 mm): Segment of D3 on F.Silkscreen
-    @(141,2300 mm, 172,5365 mm): Reference field of Q3
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
     @(119,8393 mm, 67,7400 mm): Reference field of J7
     @(120,1100 mm, 61,9900 mm): Segment of J12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
@@ -153,6 +113,10 @@
     @(132,9250 mm, 155,8700 mm): Reference field of R37
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
+    @(114,9279 mm, 158,4300 mm): Segment of R8 on F.Silkscreen
+    @(115,0650 mm, 158,7465 mm): Reference field of R9
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
     @(125,9100 mm, 159,7350 mm): Polygon of Q4 on F.Silkscreen
     @(126,2515 mm, 160,2586 mm): Reference field of R20
 [silk_overlap]: Silkscreen overlap
@@ -161,16 +125,28 @@
     @(102,3842 mm, 157,2922 mm): Reference field of D31
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(118,8500 mm, 155,7300 mm): Reference field of R34
-    @(120,8200 mm, 156,0950 mm): Segment of D6 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
     @(119,4335 mm, 145,4375 mm): Reference field of U8
     @(119,5750 mm, 144,9462 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
+    @(120,8200 mm, 158,0150 mm): Segment of D6 on F.Silkscreen
+    @(120,9000 mm, 155,7800 mm): Reference field of R33
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(120,8200 mm, 156,0950 mm): Segment of D6 on F.Silkscreen
+    @(120,9000 mm, 155,7800 mm): Reference field of R33
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(118,8500 mm, 155,7300 mm): Reference field of R34
+    @(120,8200 mm, 156,0950 mm): Segment of D6 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
     @(135,6732 mm, 138,3850 mm): Reference field of SW4
     @(135,2900 mm, 136,9500 mm): Segment of J4 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(156,9600 mm, 151,4200 mm): Reference field of R76
+    @(155,5300 mm, 150,6600 mm): Reference field of C18
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
     @(141,9550 mm, 140,2850 mm): Polygon of U5 on F.Silkscreen
@@ -179,6 +155,10 @@
     Rule: board setup constraints silk; warning
     @(164,9595 mm, 134,5220 mm): Segment of U17 on F.Silkscreen
     @(165,3725 mm, 134,8115 mm): Reference field of C37
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(154,8900 mm, 151,3100 mm): Reference field of R71
+    @(155,5300 mm, 150,6600 mm): Reference field of C18
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
     @(147,9600 mm, 130,0600 mm): Segment of SW4 on F.Silkscreen
@@ -214,16 +194,10 @@
     @(119,4200 mm, 158,6900 mm): Reference field of D6
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(90,6251 mm, 79,8508 mm): Arc of D20 on F.Silkscreen
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
     @(117,3950 mm, 159,7750 mm): Reference field of U3
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(130,0400 mm, 160,6350 mm): Reference field of U4
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(166,4750 mm, 97,7671 mm): Segment of R46 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(119,4335 mm, 145,4375 mm): Reference field of U8
@@ -248,12 +222,6 @@
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(149,0400 mm, 163,5314 mm): Reference field of C45
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(165,2549 mm, 79,8508 mm): Arc of D12 on F.Silkscreen
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(165,2549 mm, 79,8508 mm): Arc of D12 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(115,5900 mm, 182,8435 mm): Reference field of J1
@@ -426,12 +394,12 @@
     @(142,3700 mm, 100,6950 mm): Pad 1 [/BUZZ] of R6 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(89,6800 mm, 142,7400 mm): Pad 15 [/SDA] of U9 on F.Cu
+    @(88,3600 mm, 144,5100 mm): Pad 15 [/SDA] of U9 on F.Cu
     @(106,3200 mm, 145,8100 mm): Pad 15 [/SDA] of U7 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(89,6800 mm, 142,7400 mm): Pad 15 [/SDA] of U9 on F.Cu
     @(98,9650 mm, 125,6650 mm): PTH pad 4 [/SDA] of J9
+    @(106,3200 mm, 145,8100 mm): Pad 15 [/SDA] of U7 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(98,9650 mm, 125,6650 mm): PTH pad 4 [/SDA] of J9
@@ -442,12 +410,12 @@
     @(122,5800 mm, 142,1250 mm): Pad 27 [/SDA] of U8 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(128,5825 mm, 127,4550 mm): Pad 23 [/SDA] of U13 on F.Cu
-    @(122,5800 mm, 142,1250 mm): Pad 27 [/SDA] of U8 on F.Cu
+    @(126,5200 mm, 72,0800 mm): PTH pad 4 [/SDA] of J12
+    @(131,3900 mm, 102,1500 mm): Pad 15 [/SDA] of U16 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(131,3900 mm, 102,1500 mm): Pad 15 [/SDA] of U16 on F.Cu
-    @(126,5200 mm, 72,0800 mm): PTH pad 4 [/SDA] of J12
+    @(128,5825 mm, 127,4550 mm): Pad 23 [/SDA] of U13 on F.Cu
+    @(122,5800 mm, 142,1250 mm): Pad 27 [/SDA] of U8 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(139,4300 mm, 107,4100 mm): PTH pad 3 [/SDA] of U1
@@ -466,36 +434,28 @@
     @(142,3400 mm, 104,5750 mm): Pad 2 [/SDA] of R3 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(157,0600 mm, 142,8600 mm): Pad 15 [/SDA] of U11 on F.Cu
+    @(159,7800 mm, 143,4300 mm): Pad 15 [/SDA] of U11 on F.Cu
     @(128,5825 mm, 127,4550 mm): Pad 23 [/SDA] of U13 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(90,9500 mm, 142,7400 mm): Pad 14 [/SCL] of U9 on F.Cu
+    @(89,6300 mm, 144,5100 mm): Pad 14 [/SCL] of U9 on F.Cu
     @(106,9700 mm, 145,8100 mm): Pad 14 [/SCL] of U7 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(101,5050 mm, 125,6650 mm): PTH pad 3 [/SCL] of J9
-    @(90,9500 mm, 142,7400 mm): Pad 14 [/SCL] of U9 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(101,5050 mm, 125,6650 mm): PTH pad 3 [/SCL] of J9
     @(94,9400 mm, 101,9700 mm): Pad 14 [/SCL] of U10 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
+    @(106,9700 mm, 145,8100 mm): Pad 14 [/SCL] of U7 on F.Cu
+    @(101,5050 mm, 125,6650 mm): PTH pad 3 [/SCL] of J9
+[unconnected_items]: Missing connection between items
+    Local override; error
     @(123,2300 mm, 142,1250 mm): Pad 26 [/SCL] of U8 on F.Cu
     @(128,5825 mm, 128,1050 mm): Pad 22 [/SCL] of U13 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(123,2300 mm, 142,1250 mm): Pad 26 [/SCL] of U8 on F.Cu
     @(106,9700 mm, 145,8100 mm): Pad 14 [/SCL] of U7 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(128,5825 mm, 128,1050 mm): Pad 22 [/SCL] of U13 on F.Cu
-    @(139,4300 mm, 109,9500 mm): PTH pad 4 [/SCL] of U1
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(128,5825 mm, 128,1050 mm): Pad 22 [/SCL] of U13 on F.Cu
-    @(158,3300 mm, 142,8600 mm): Pad 14 [/SCL] of U11 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(129,0600 mm, 72,0800 mm): PTH pad 3 [/SCL] of J12
@@ -510,8 +470,16 @@
     @(142,3300 mm, 106,4250 mm): Pad 2 [/SCL] of R4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
+    @(139,4300 mm, 109,9500 mm): PTH pad 4 [/SCL] of U1
+    @(128,5825 mm, 128,1050 mm): Pad 22 [/SCL] of U13 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
     @(142,3300 mm, 106,4250 mm): Pad 2 [/SCL] of R4 on F.Cu
     @(157,8300 mm, 104,1000 mm): Pad 14 [/SCL] of U12 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(161,0500 mm, 143,4300 mm): Pad 14 [/SCL] of U11 on F.Cu
+    @(128,5825 mm, 128,1050 mm): Pad 22 [/SCL] of U13 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(139,4300 mm, 112,4900 mm): PTH pad 5 [/INT_N] of U1
@@ -530,8 +498,8 @@
     @(139,4300 mm, 115,0300 mm): PTH pad 6 [/NEO_IO] of U1
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(113,3450 mm, 172,5250 mm): Pad 9 [GND] of U6 on F.Cu
     @(113,3450 mm, 171,5250 mm): Pad 7 [GND] of U6 on F.Cu
+    @(113,3450 mm, 172,5250 mm): Pad 9 [GND] of U6 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(85,9400 mm, 61,2950 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
@@ -542,28 +510,32 @@
     @(116,9450 mm, 172,0250 mm): Pad 3 [GND] of U6 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(88,4100 mm, 142,7400 mm): Pad 16 [+3V3] of U9 on F.Cu
-    @(88,4100 mm, 142,7775 mm): Pad 1 [+3V3] of C16 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
+    @(92,4000 mm, 107,5200 mm): Pad 1 [+3V3] of U10 on F.Cu
     @(90,4375 mm, 107,5200 mm): Pad 1 [+3V3] of C17 on F.Cu
-    @(92,4000 mm, 107,5200 mm): Pad 1 [+3V3] of U10 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(92,4000 mm, 101,9700 mm): Pad 16 [+3V3] of U10 on F.Cu
     @(92,4000 mm, 107,5200 mm): Pad 1 [+3V3] of U10 on F.Cu
+    @(92,4000 mm, 101,9700 mm): Pad 16 [+3V3] of U10 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(92,4000 mm, 107,5200 mm): Pad 1 [+3V3] of U10 on F.Cu
     @(113,3500 mm, 115,5200 mm): Pad 1 [+3V3] of C1 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(105,6700 mm, 145,8100 mm): Pad 16 [+3V3] of U7 on F.Cu
-    @(112,7875 mm, 146,0875 mm): Pad 1 [+3V3] of C14 on F.Cu
+    @(99,9200 mm, 146,1325 mm): Pad 1 [+3V3] of C16 on F.Cu
+    @(87,0900 mm, 144,5100 mm): Pad 16 [+3V3] of U9 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(105,6700 mm, 145,8100 mm): Pad 16 [+3V3] of U7 on F.Cu
-    @(88,4100 mm, 142,7775 mm): Pad 1 [+3V3] of C16 on B.Cu
+    @(99,9200 mm, 146,1325 mm): Pad 1 [+3V3] of C16 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(106,5850 mm, 125,6650 mm): PTH pad 1 [+3V3] of J9
+    @(113,3400 mm, 120,0700 mm): Pad 1 [+3V3] of C5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(112,7875 mm, 146,0875 mm): Pad 1 [+3V3] of C14 on F.Cu
+    @(105,6700 mm, 145,8100 mm): Pad 16 [+3V3] of U7 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(112,7875 mm, 146,0875 mm): Pad 1 [+3V3] of C14 on F.Cu
@@ -572,14 +544,6 @@
     Local override; error
     @(113,3400 mm, 120,0700 mm): Pad 1 [+3V3] of C5 on F.Cu
     @(116,5700 mm, 120,1100 mm): PTH pad 9 [+3V3] of U1
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(113,3400 mm, 120,0700 mm): Pad 1 [+3V3] of C5 on F.Cu
-    @(113,3500 mm, 115,5200 mm): Pad 1 [+3V3] of C1 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(113,3400 mm, 120,0700 mm): Pad 1 [+3V3] of C5 on F.Cu
-    @(106,5850 mm, 125,6650 mm): PTH pad 1 [+3V3] of J9
 [unconnected_items]: Missing connection between items
     Local override; error
     @(113,3450 mm, 173,0250 mm): Pad 10 [+3V3] of U6 on F.Cu
@@ -590,28 +554,32 @@
     @(111,0550 mm, 176,0650 mm): Pad 1 [+3V3] of C11 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(116,9450 mm, 173,0250 mm): Pad 1 [+3V3] of U6 on F.Cu
-    @(115,0150 mm, 176,0250 mm): Pad 1 [+3V3] of C10 on F.Cu
+    @(113,3500 mm, 115,5200 mm): Pad 1 [+3V3] of C1 on F.Cu
+    @(113,3400 mm, 120,0700 mm): Pad 1 [+3V3] of C5 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
+    @(115,0150 mm, 176,0250 mm): Pad 1 [+3V3] of C10 on F.Cu
     @(116,9450 mm, 173,0250 mm): Pad 1 [+3V3] of U6 on F.Cu
-    @(136,7900 mm, 176,4050 mm): Pad 1 [+3V3] of R11 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(116,5700 mm, 120,1100 mm): PTH pad 9 [+3V3] of U1
+    @(117,3825 mm, 128,4250 mm): Pad 1 [+3V3] of R30 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(117,3825 mm, 128,4250 mm): Pad 1 [+3V3] of R30 on F.Cu
     @(117,3925 mm, 130,4450 mm): Pad 1 [+3V3] of R31 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(117,3825 mm, 128,4250 mm): Pad 1 [+3V3] of R30 on F.Cu
-    @(116,5700 mm, 120,1100 mm): PTH pad 9 [+3V3] of U1
 [unconnected_items]: Missing connection between items
     Local override; error
     @(117,3825 mm, 128,4250 mm): Pad 1 [+3V3] of R30 on F.Cu
     @(126,3625 mm, 124,0550 mm): Pad 1 [+3V3] of C13 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(117,3925 mm, 130,4450 mm): Pad 1 [+3V3] of R31 on F.Cu
     @(117,4025 mm, 132,4550 mm): Pad 1 [+3V3] of R32 on F.Cu
+    @(117,3925 mm, 130,4450 mm): Pad 1 [+3V3] of R31 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(117,4025 mm, 132,4550 mm): Pad 1 [+3V3] of R32 on F.Cu
+    @(121,9300 mm, 142,1250 mm): Pad 28 [+3V3] of U8 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(118,8400 mm, 144,1700 mm): Pad 1 [+3V3] of C15 on F.Cu
@@ -622,20 +590,20 @@
     @(118,8400 mm, 144,1700 mm): Pad 1 [+3V3] of C15 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(121,9300 mm, 142,1250 mm): Pad 28 [+3V3] of U8 on F.Cu
-    @(117,4025 mm, 132,4550 mm): Pad 1 [+3V3] of R32 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
     @(124,9700 mm, 96,9900 mm): Pad 1 [+3V3] of R56 on F.Cu
     @(122,9300 mm, 97,0100 mm): Pad 1 [+3V3] of R57 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(124,9700 mm, 96,9900 mm): Pad 1 [+3V3] of R56 on F.Cu
-    @(127,0400 mm, 97,0100 mm): Pad 1 [+3V3] of R55 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
     @(126,3625 mm, 124,0550 mm): Pad 1 [+3V3] of C13 on F.Cu
     @(128,5825 mm, 126,8050 mm): Pad 24 [+3V3] of U13 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(127,0400 mm, 97,0100 mm): Pad 1 [+3V3] of R55 on F.Cu
+    @(124,9700 mm, 96,9900 mm): Pad 1 [+3V3] of R56 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(128,5825 mm, 126,8050 mm): Pad 24 [+3V3] of U13 on F.Cu
+    @(133,2025 mm, 128,6450 mm): Pad 1 [+3V3] of R29 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(129,0700 mm, 97,0200 mm): Pad 1 [+3V3] of R54 on F.Cu
@@ -644,6 +612,10 @@
     Local override; error
     @(129,0700 mm, 97,0200 mm): Pad 1 [+3V3] of R54 on F.Cu
     @(131,1100 mm, 97,0100 mm): Pad 1 [+3V3] of R58 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(131,1100 mm, 97,0100 mm): Pad 1 [+3V3] of R58 on F.Cu
+    @(133,2200 mm, 97,0000 mm): Pad 1 [+3V3] of C25 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(131,3900 mm, 101,5000 mm): Pad 16 [+3V3] of U16 on F.Cu
@@ -654,12 +626,8 @@
     @(141,1050 mm, 138,9400 mm): Pad 1 [+3V3] of R24 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(133,2025 mm, 128,6450 mm): Pad 1 [+3V3] of R29 on F.Cu
     @(133,2025 mm, 130,6850 mm): Pad 1 [+3V3] of R28 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
     @(133,2025 mm, 128,6450 mm): Pad 1 [+3V3] of R29 on F.Cu
-    @(128,5825 mm, 126,8050 mm): Pad 24 [+3V3] of U13 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(133,2025 mm, 130,6850 mm): Pad 1 [+3V3] of R28 on F.Cu
@@ -667,23 +635,15 @@
 [unconnected_items]: Missing connection between items
     Local override; error
     @(133,2200 mm, 97,0000 mm): Pad 1 [+3V3] of C25 on F.Cu
-    @(131,1100 mm, 97,0100 mm): Pad 1 [+3V3] of R58 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(133,2200 mm, 97,0000 mm): Pad 1 [+3V3] of C25 on F.Cu
-    @(142,3400 mm, 102,5750 mm): Pad 1 [+3V3] of R3 on F.Cu
+    @(134,1400 mm, 72,0800 mm): PTH pad 1 [+3V3] of J12
 [unconnected_items]: Missing connection between items
     Local override; error
     @(134,1400 mm, 72,0800 mm): PTH pad 1 [+3V3] of J12
     @(112,2100 mm, 72,1400 mm): PTH pad 3 [+3V3] of J7
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(134,1400 mm, 72,0800 mm): PTH pad 1 [+3V3] of J12
-    @(133,2200 mm, 97,0000 mm): Pad 1 [+3V3] of C25 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(141,1050 mm, 138,9400 mm): Pad 1 [+3V3] of R24 on F.Cu
-    @(147,3300 mm, 140,8500 mm): Pad 16 [+3V3] of U5 on F.Cu
+    @(136,7900 mm, 176,4050 mm): Pad 1 [+3V3] of R11 on F.Cu
+    @(116,9450 mm, 173,0250 mm): Pad 1 [+3V3] of U6 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(141,2100 mm, 72,1400 mm): PTH pad 3 [+3V3] of J8
@@ -702,12 +662,16 @@
     @(142,3400 mm, 102,5750 mm): Pad 1 [+3V3] of R3 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(147,3300 mm, 140,8500 mm): Pad 16 [+3V3] of U5 on F.Cu
-    @(151,1050 mm, 142,3000 mm): Pad 1 [+3V3] of C7 on F.Cu
+    @(142,3400 mm, 102,5750 mm): Pad 1 [+3V3] of R3 on F.Cu
+    @(133,2200 mm, 97,0000 mm): Pad 1 [+3V3] of C25 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(151,1050 mm, 142,3000 mm): Pad 1 [+3V3] of C7 on F.Cu
-    @(155,7900 mm, 142,8600 mm): Pad 16 [+3V3] of U11 on F.Cu
+    @(147,3300 mm, 140,8500 mm): Pad 16 [+3V3] of U5 on F.Cu
+    @(141,1050 mm, 138,9400 mm): Pad 1 [+3V3] of R24 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(147,3300 mm, 140,8500 mm): Pad 16 [+3V3] of U5 on F.Cu
+    @(153,8250 mm, 142,8700 mm): Pad 1 [+3V3] of C7 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(152,4100 mm, 106,0100 mm): Pad 1 [+3V3] of C19 on F.Cu
@@ -722,16 +686,20 @@
     @(142,3300 mm, 108,4250 mm): Pad 1 [+3V3] of R4 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(153,8475 mm, 148,4100 mm): Pad 1 [+3V3] of C18 on F.Cu
-    @(157,0600 mm, 148,4100 mm): Pad 2 [+3V3] of U11 on F.Cu
+    @(153,8250 mm, 142,8700 mm): Pad 1 [+3V3] of C7 on F.Cu
+    @(158,5100 mm, 143,4300 mm): Pad 16 [+3V3] of U11 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(156,5600 mm, 109,6500 mm): Pad 2 [+3V3] of U12 on F.Cu
     @(155,2900 mm, 109,6500 mm): Pad 1 [+3V3] of U12 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(157,0600 mm, 148,4100 mm): Pad 2 [+3V3] of U11 on F.Cu
-    @(155,7900 mm, 142,8600 mm): Pad 16 [+3V3] of U11 on F.Cu
+    @(158,5100 mm, 143,4300 mm): Pad 16 [+3V3] of U11 on F.Cu
+    @(159,7800 mm, 148,9800 mm): Pad 2 [+3V3] of U11 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(159,7800 mm, 148,9800 mm): Pad 2 [+3V3] of U11 on F.Cu
+    @(156,5675 mm, 148,9800 mm): Pad 1 [+3V3] of C18 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(116,5700 mm, 115,0300 mm): PTH pad 11 [/IO0] of U1
@@ -942,27 +910,27 @@
     @(141,0000 mm, 173,5450 mm): Pad 2 [/PWR_G] of D3 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(90,1391 mm, 81,0242 mm): PTH pad 2 [VSYS] of D20
-    @(96,2900 mm, 81,4950 mm): Pad 1 [VSYS] of D24 on F.Cu
+    @(90,1391 mm, 167,0242 mm): PTH pad 2 [VSYS] of D42
+    @(96,2900 mm, 167,4950 mm): Pad 1 [VSYS] of D47 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(90,1391 mm, 167,0242 mm): PTH pad 2 [VSYS] of D42
     @(91,1111 mm, 173,9125 mm): PTH pad 2 [VSYS] of D39
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(91,1111 mm, 87,9125 mm): PTH pad 2 [VSYS] of D19
-    @(97,9025 mm, 88,4950 mm): Pad 1 [VSYS] of C33 on F.Cu
+    @(91,1111 mm, 173,9125 mm): PTH pad 2 [VSYS] of D39
+    @(97,9025 mm, 174,4950 mm): Pad 1 [VSYS] of C36 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(91,1111 mm, 87,9125 mm): PTH pad 2 [VSYS] of D19
-    @(90,1391 mm, 81,0242 mm): PTH pad 2 [VSYS] of D20
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(94,7050 mm, 118,3950 mm): Pad 3 [VSYS] of U15 on F.Cu
     @(94,7050 mm, 117,1250 mm): Pad 2 [VSYS] of U15 on F.Cu
+    @(94,7050 mm, 118,3950 mm): Pad 3 [VSYS] of U15 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(94,7050 mm, 118,3950 mm): Pad 3 [VSYS] of U15 on F.Cu
+    @(94,7050 mm, 117,1250 mm): Pad 2 [VSYS] of U15 on F.Cu
+    @(96,4480 mm, 113,8850 mm): Pad 1 [VSYS] of C29 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(95,5160 mm, 135,5425 mm): Pad 2 [VSYS] of U18 on F.Cu
     @(97,3000 mm, 132,4875 mm): Pad 1 [VSYS] of C39 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
@@ -971,11 +939,11 @@
 [unconnected_items]: Missing connection between items
     Local override; error
     @(96,2900 mm, 81,4950 mm): Pad 1 [VSYS] of D24 on F.Cu
-    @(94,3225 mm, 75,4661 mm): PTH pad 2 [VSYS] of D21
+    @(90,1391 mm, 81,0242 mm): PTH pad 2 [VSYS] of D20
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(96,2900 mm, 167,4950 mm): Pad 1 [VSYS] of D47 on F.Cu
-    @(90,1391 mm, 167,0242 mm): PTH pad 2 [VSYS] of D42
+    @(96,2900 mm, 81,4950 mm): Pad 1 [VSYS] of D24 on F.Cu
+    @(94,3225 mm, 75,4661 mm): PTH pad 2 [VSYS] of D21
 [unconnected_items]: Missing connection between items
     Local override; error
     @(96,2900 mm, 167,4950 mm): Pad 1 [VSYS] of D47 on F.Cu
@@ -983,51 +951,39 @@
 [unconnected_items]: Missing connection between items
     Local override; error
     @(96,4480 mm, 113,8850 mm): Pad 1 [VSYS] of C29 on F.Cu
-    @(99,0930 mm, 113,8950 mm): Pad 1 [VSYS] of C28 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(96,4480 mm, 113,8850 mm): Pad 1 [VSYS] of C29 on F.Cu
-    @(94,7050 mm, 117,1250 mm): Pad 2 [VSYS] of U15 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(96,4480 mm, 113,8850 mm): Pad 1 [VSYS] of C29 on F.Cu
     @(96,6692 mm, 92,0959 mm): PTH pad 2 [VSYS] of D18
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(96,6692 mm, 92,0959 mm): PTH pad 2 [VSYS] of D18
-    @(97,9025 mm, 88,4950 mm): Pad 1 [VSYS] of C33 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(96,6692 mm, 178,0959 mm): PTH pad 2 [VSYS] of D38
-    @(97,9025 mm, 174,4950 mm): Pad 1 [VSYS] of C44 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(97,3000 mm, 132,4875 mm): Pad 1 [VSYS] of C39 on F.Cu
-    @(95,5160 mm, 135,5425 mm): Pad 2 [VSYS] of U18 on F.Cu
+    @(94,7050 mm, 118,3950 mm): Pad 3 [VSYS] of U15 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(97,9025 mm, 88,4950 mm): Pad 1 [VSYS] of C33 on F.Cu
-    @(103,5575 mm, 91,1239 mm): PTH pad 2 [VSYS] of D17
+    @(96,6692 mm, 92,0959 mm): PTH pad 2 [VSYS] of D18
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97,9025 mm, 88,4950 mm): Pad 1 [VSYS] of C33 on F.Cu
+    @(91,1111 mm, 87,9125 mm): PTH pad 2 [VSYS] of D19
 [unconnected_items]: Missing connection between items
     Local override; error
     @(97,9025 mm, 174,4950 mm): Pad 1 [VSYS] of C36 on F.Cu
     @(97,9025 mm, 174,4950 mm): Pad 1 [VSYS] of C44 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(97,9025 mm, 174,4950 mm): Pad 1 [VSYS] of C44 on B.Cu
+    @(97,9025 mm, 174,4950 mm): Pad 1 [VSYS] of C36 on F.Cu
+    @(96,6692 mm, 178,0959 mm): PTH pad 2 [VSYS] of D38
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(97,9025 mm, 174,4950 mm): Pad 1 [VSYS] of C36 on F.Cu
     @(103,5575 mm, 177,1239 mm): PTH pad 2 [VSYS] of D37
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(97,9025 mm, 174,4950 mm): Pad 1 [VSYS] of C44 on B.Cu
-    @(91,1111 mm, 173,9125 mm): PTH pad 2 [VSYS] of D39
+    @(99,0930 mm, 113,8950 mm): Pad 1 [VSYS] of C28 on F.Cu
+    @(96,4480 mm, 113,8850 mm): Pad 1 [VSYS] of C29 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(99,9450 mm, 132,4575 mm): Pad 1 [VSYS] of C40 on F.Cu
     @(97,3000 mm, 132,4875 mm): Pad 1 [VSYS] of C39 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(101,2108 mm, 160,4941 mm): PTH pad 2 [VSYS] of D31
-    @(94,3225 mm, 161,4661 mm): PTH pad 2 [VSYS] of D43
 [unconnected_items]: Missing connection between items
     Local override; error
     @(101,2108 mm, 160,4941 mm): PTH pad 2 [VSYS] of D31
@@ -1036,6 +992,10 @@
     Local override; error
     @(101,5900 mm, 81,4950 mm): Pad 1 [VSYS] of D25 on B.Cu
     @(96,2900 mm, 81,4950 mm): Pad 1 [VSYS] of D24 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(101,5900 mm, 81,4950 mm): Pad 1 [VSYS] of D25 on B.Cu
+    @(106,7689 mm, 78,6775 mm): PTH pad 2 [VSYS] of D9
 [unconnected_items]: Missing connection between items
     Local override; error
     @(101,5900 mm, 167,4950 mm): Pad 1 [VSYS] of D46 on B.Cu
@@ -1046,8 +1006,12 @@
     @(106,7689 mm, 164,6775 mm): PTH pad 2 [VSYS] of D32
 [unconnected_items]: Missing connection between items
     Local override; error
+    @(103,5575 mm, 91,1239 mm): PTH pad 2 [VSYS] of D17
+    @(97,9025 mm, 88,4950 mm): Pad 1 [VSYS] of C33 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
     @(106,7525 mm, 75,2450 mm): Pad 1 [VSYS] of C34 on F.Cu
-    @(106,7689 mm, 78,6775 mm): PTH pad 2 [VSYS] of D9
+    @(106,8025 mm, 75,2450 mm): Pad 1 [VSYS] of C32 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(106,7525 mm, 75,2450 mm): Pad 1 [VSYS] of C34 on F.Cu
@@ -1055,27 +1019,31 @@
 [unconnected_items]: Missing connection between items
     Local override; error
     @(106,7689 mm, 78,6775 mm): PTH pad 2 [VSYS] of D9
-    @(101,5900 mm, 81,4950 mm): Pad 1 [VSYS] of D25 on B.Cu
+    @(106,7525 mm, 75,2450 mm): Pad 1 [VSYS] of C34 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(106,8025 mm, 75,2450 mm): Pad 1 [VSYS] of C32 on B.Cu
-    @(106,7525 mm, 75,2450 mm): Pad 1 [VSYS] of C34 on F.Cu
+    @(106,7689 mm, 164,6775 mm): PTH pad 2 [VSYS] of D32
+    @(101,2108 mm, 160,4941 mm): PTH pad 2 [VSYS] of D31
 [unconnected_items]: Missing connection between items
     Local override; error
     @(107,7409 mm, 85,5658 mm): PTH pad 2 [VSYS] of D10
     @(103,5575 mm, 91,1239 mm): PTH pad 2 [VSYS] of D17
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(107,7409 mm, 171,5658 mm): PTH pad 2 [VSYS] of D33
-    @(113,3450 mm, 172,0250 mm): Pad 8 [VSYS] of U6 on F.Cu
+    @(107,7409 mm, 85,5658 mm): PTH pad 2 [VSYS] of D10
+    @(106,7689 mm, 78,6775 mm): PTH pad 2 [VSYS] of D9
 [unconnected_items]: Missing connection between items
     Local override; error
     @(107,7409 mm, 171,5658 mm): PTH pad 2 [VSYS] of D33
-    @(103,5575 mm, 177,1239 mm): PTH pad 2 [VSYS] of D37
+    @(106,7689 mm, 164,6775 mm): PTH pad 2 [VSYS] of D32
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(113,3450 mm, 172,0250 mm): Pad 8 [VSYS] of U6 on F.Cu
     @(113,3450 mm, 171,0250 mm): Pad 6 [VSYS] of U6 on F.Cu
+    @(113,3450 mm, 172,0250 mm): Pad 8 [VSYS] of U6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(113,3450 mm, 172,0250 mm): Pad 8 [VSYS] of U6 on F.Cu
+    @(107,7409 mm, 171,5658 mm): PTH pad 2 [VSYS] of D33
 [unconnected_items]: Missing connection between items
     Local override; error
     @(114,2600 mm, 167,9400 mm): Pad 1 [VSYS] of C9 on F.Cu
@@ -1084,6 +1052,10 @@
     Local override; error
     @(116,0850 mm, 167,9500 mm): Pad 1 [VSYS] of C8 on F.Cu
     @(114,2600 mm, 167,9400 mm): Pad 1 [VSYS] of C9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(116,0850 mm, 167,9500 mm): Pad 1 [VSYS] of C8 on F.Cu
+    @(120,0100 mm, 167,9650 mm): Pad 1 [VSYS] of R25 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(116,2400 mm, 138,3300 mm): PTH pad 9 [VSYS] of J4
@@ -1094,20 +1066,12 @@
     @(116,0850 mm, 167,9500 mm): Pad 1 [VSYS] of C8 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(120,0100 mm, 167,9650 mm): Pad 1 [VSYS] of R25 on F.Cu
-    @(116,0850 mm, 167,9500 mm): Pad 1 [VSYS] of C8 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(120,0100 mm, 167,9650 mm): Pad 1 [VSYS] of R25 on F.Cu
     @(131,6000 mm, 168,3650 mm): Pad 1 [VSYS] of C12 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(131,6000 mm, 168,3650 mm): Pad 1 [VSYS] of C12 on F.Cu
-    @(137,6600 mm, 170,6150 mm): Pad 3 [VSYS] of Q1 on F.Cu
+    @(120,0100 mm, 167,9650 mm): Pad 1 [VSYS] of R25 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(137,6600 mm, 170,6150 mm): Pad 3 [VSYS] of Q1 on F.Cu
-    @(148,1391 mm, 167,0242 mm): PTH pad 2 [VSYS] of D40
+    @(131,6000 mm, 168,3650 mm): Pad 1 [VSYS] of C12 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(148,1391 mm, 81,0242 mm): PTH pad 2 [VSYS] of D22
@@ -1116,6 +1080,10 @@
     Local override; error
     @(148,1391 mm, 167,0242 mm): PTH pad 2 [VSYS] of D40
     @(154,2900 mm, 167,4950 mm): Pad 1 [VSYS] of D44 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(148,1391 mm, 167,0242 mm): PTH pad 2 [VSYS] of D40
+    @(137,6600 mm, 170,6150 mm): Pad 3 [VSYS] of Q1 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(149,0400 mm, 161,5325 mm): Pad 1 [VSYS] of C45 on F.Cu
@@ -1127,7 +1095,7 @@
 [unconnected_items]: Missing connection between items
     Local override; error
     @(149,1111 mm, 87,9125 mm): PTH pad 2 [VSYS] of D16
-    @(155,9025 mm, 88,4950 mm): Pad 1 [VSYS] of C46 on F.Cu
+    @(148,1391 mm, 81,0242 mm): PTH pad 2 [VSYS] of D22
 [unconnected_items]: Missing connection between items
     Local override; error
     @(149,1111 mm, 173,9125 mm): PTH pad 2 [VSYS] of D36
@@ -1143,19 +1111,35 @@
 [unconnected_items]: Missing connection between items
     Local override; error
     @(154,6692 mm, 92,0959 mm): PTH pad 2 [VSYS] of D15
-    @(155,9025 mm, 88,4950 mm): Pad 1 [VSYS] of C46 on F.Cu
+    @(160,4400 mm, 114,2500 mm): Pad 1 [VSYS] of C27 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(154,6692 mm, 178,0959 mm): PTH pad 2 [VSYS] of D35
     @(149,1111 mm, 173,9125 mm): PTH pad 2 [VSYS] of D36
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(155,9025 mm, 88,4950 mm): Pad 1 [VSYS] of C46 on F.Cu
+    @(154,6692 mm, 178,0959 mm): PTH pad 2 [VSYS] of D35
+    @(161,5575 mm, 177,1239 mm): PTH pad 2 [VSYS] of D34
+[unconnected_items]: Missing connection between items
+    Local override; error
     @(155,9025 mm, 88,4950 mm): Pad 1 [VSYS] of C43 on B.Cu
+    @(155,9025 mm, 88,4950 mm): Pad 1 [VSYS] of C46 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(155,9025 mm, 88,4950 mm): Pad 1 [VSYS] of C43 on B.Cu
+    @(154,6692 mm, 92,0959 mm): PTH pad 2 [VSYS] of D15
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(155,9025 mm, 88,4950 mm): Pad 1 [VSYS] of C43 on B.Cu
+    @(149,1111 mm, 87,9125 mm): PTH pad 2 [VSYS] of D16
 [unconnected_items]: Missing connection between items
     Local override; error
     @(158,6900 mm, 117,3600 mm): Pad 2 [VSYS] of U14 on F.Cu
     @(158,6900 mm, 118,6300 mm): Pad 3 [VSYS] of U14 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(158,6900 mm, 117,3600 mm): Pad 2 [VSYS] of U14 on F.Cu
+    @(160,4400 mm, 114,2500 mm): Pad 1 [VSYS] of C27 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(158,6900 mm, 118,6300 mm): Pad 3 [VSYS] of U14 on F.Cu
@@ -1163,47 +1147,39 @@
 [unconnected_items]: Missing connection between items
     Local override; error
     @(159,2108 mm, 160,4941 mm): PTH pad 2 [VSYS] of D28
-    @(159,9200 mm, 137,5700 mm): Pad 3 [VSYS] of U17 on F.Cu
+    @(152,3225 mm, 161,4661 mm): PTH pad 2 [VSYS] of D41
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(159,5900 mm, 81,4950 mm): Pad 1 [VSYS] of D26 on B.Cu
+    @(164,7689 mm, 78,6775 mm): PTH pad 2 [VSYS] of D12
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(159,5900 mm, 156,7825 mm): Pad 1 [VSYS] of C35 on B.Cu
+    @(159,2108 mm, 160,4941 mm): PTH pad 2 [VSYS] of D28
 [unconnected_items]: Missing connection between items
     Local override; error
     @(159,5900 mm, 167,4950 mm): Pad 1 [VSYS] of D45 on B.Cu
     @(154,2900 mm, 167,4950 mm): Pad 1 [VSYS] of D44 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(159,5900 mm, 167,4950 mm): Pad 1 [VSYS] of D45 on B.Cu
-    @(164,7689 mm, 164,6775 mm): PTH pad 2 [VSYS] of D29
-[unconnected_items]: Missing connection between items
-    Local override; error
+    @(159,9200 mm, 136,3000 mm): Pad 2 [VSYS] of U17 on F.Cu
     @(159,6100 mm, 133,2300 mm): Pad 1 [VSYS] of C38 on F.Cu
-    @(159,9200 mm, 136,3000 mm): Pad 2 [VSYS] of U17 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(159,9200 mm, 136,3000 mm): Pad 2 [VSYS] of U17 on F.Cu
     @(159,9200 mm, 137,5700 mm): Pad 3 [VSYS] of U17 on F.Cu
+    @(159,9200 mm, 136,3000 mm): Pad 2 [VSYS] of U17 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(160,4400 mm, 114,2500 mm): Pad 1 [VSYS] of C27 on F.Cu
+    @(159,9200 mm, 137,5700 mm): Pad 3 [VSYS] of U17 on F.Cu
+    @(159,5900 mm, 156,7825 mm): Pad 1 [VSYS] of C35 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(161,5575 mm, 91,1239 mm): PTH pad 2 [VSYS] of D14
+    @(155,9025 mm, 88,4950 mm): Pad 1 [VSYS] of C43 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
     @(163,0700 mm, 114,2700 mm): Pad 1 [VSYS] of C26 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
     @(160,4400 mm, 114,2500 mm): Pad 1 [VSYS] of C27 on F.Cu
-    @(158,6900 mm, 117,3600 mm): Pad 2 [VSYS] of U14 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(160,4400 mm, 114,2500 mm): Pad 1 [VSYS] of C27 on F.Cu
-    @(154,6692 mm, 92,0959 mm): PTH pad 2 [VSYS] of D15
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(161,5575 mm, 91,1239 mm): PTH pad 2 [VSYS] of D14
-    @(155,9025 mm, 88,4950 mm): Pad 1 [VSYS] of C46 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(161,5575 mm, 91,1239 mm): PTH pad 2 [VSYS] of D14
-    @(165,7409 mm, 85,5658 mm): PTH pad 2 [VSYS] of D13
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(161,5575 mm, 177,1239 mm): PTH pad 2 [VSYS] of D34
-    @(165,7409 mm, 171,5658 mm): PTH pad 2 [VSYS] of D30
 [unconnected_items]: Missing connection between items
     Local override; error
     @(164,3350 mm, 133,1100 mm): Pad 1 [VSYS] of C37 on F.Cu
@@ -1211,19 +1187,11 @@
 [unconnected_items]: Missing connection between items
     Local override; error
     @(164,7689 mm, 78,6775 mm): PTH pad 2 [VSYS] of D12
-    @(159,5900 mm, 81,4950 mm): Pad 1 [VSYS] of D26 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(164,7689 mm, 78,6775 mm): PTH pad 2 [VSYS] of D12
     @(159,2108 mm, 74,4941 mm): PTH pad 2 [VSYS] of D11
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(164,8400 mm, 161,5325 mm): Pad 1 [VSYS] of C35 on B.Cu
     @(164,7689 mm, 164,6775 mm): PTH pad 2 [VSYS] of D29
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(164,8400 mm, 161,5325 mm): Pad 1 [VSYS] of C35 on B.Cu
-    @(159,2108 mm, 160,4941 mm): PTH pad 2 [VSYS] of D28
+    @(159,5900 mm, 167,4950 mm): Pad 1 [VSYS] of D45 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(165,7409 mm, 85,5658 mm): PTH pad 2 [VSYS] of D13
@@ -1430,68 +1398,68 @@
     @(97,4800 mm, 107,5200 mm): Pad 5 [/RING_FL_6] of U10 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(97,3000 mm, 142,7400 mm): Pad 9 [/RING_RL_1] of U9 on F.Cu
+    @(95,9800 mm, 144,5100 mm): Pad 9 [/RING_RL_1] of U9 on F.Cu
     @(101,7400 mm, 153,0600 mm): Pad 2 [/RING_RL_1] of R67 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(87,3100 mm, 153,0500 mm): Pad 2 [/RING_RL_5] of R74 on F.Cu
-    @(93,4900 mm, 142,7400 mm): Pad 12 [/RING_RL_5] of U9 on F.Cu
+    @(92,1700 mm, 144,5100 mm): Pad 12 [/RING_RL_5] of U9 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(89,4600 mm, 153,0500 mm): Pad 2 [/RING_RL_6] of R77 on F.Cu
-    @(92,2200 mm, 148,2900 mm): Pad 4 [/RING_RL_6] of U9 on F.Cu
+    @(90,9000 mm, 150,0600 mm): Pad 4 [/RING_RL_6] of U9 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(94,7600 mm, 148,2900 mm): Pad 6 [/RING_RL_7] of U9 on F.Cu
+    @(93,4400 mm, 150,0600 mm): Pad 6 [/RING_RL_7] of U9 on F.Cu
     @(95,4700 mm, 153,0300 mm): Pad 2 [/RING_RL_7] of R78 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(96,0300 mm, 142,7400 mm): Pad 10 [/RING_RL_0] of U9 on F.Cu
+    @(94,7100 mm, 144,5100 mm): Pad 10 [/RING_RL_0] of U9 on F.Cu
     @(99,6700 mm, 153,0600 mm): Pad 2 [/RING_RL_0] of R66 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
+    @(93,4400 mm, 144,5100 mm): Pad 11 [/RING_RL_3] of U9 on F.Cu
     @(93,4600 mm, 153,0700 mm): Pad 2 [/RING_RL_3] of R72 on F.Cu
-    @(94,7600 mm, 142,7400 mm): Pad 11 [/RING_RL_3] of U9 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(91,4400 mm, 153,0700 mm): Pad 2 [/RING_RL_4] of R73 on F.Cu
-    @(93,4900 mm, 148,2900 mm): Pad 5 [/RING_RL_4] of U9 on F.Cu
+    @(92,1700 mm, 150,0600 mm): Pad 5 [/RING_RL_4] of U9 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(96,0300 mm, 148,2900 mm): Pad 7 [/RING_RL_2] of U9 on F.Cu
+    @(94,7100 mm, 150,0600 mm): Pad 7 [/RING_RL_2] of U9 on F.Cu
     @(97,5900 mm, 152,9500 mm): Pad 2 [/RING_RL_2] of R68 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(154,8900 mm, 153,2300 mm): Pad 1 [/RING_RR_5] of R71 on F.Cu
-    @(162,1400 mm, 142,8600 mm): Pad 11 [/RING_RR_5] of U11 on F.Cu
+    @(164,8600 mm, 143,4300 mm): Pad 11 [/RING_RR_5] of U11 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(158,9800 mm, 153,3100 mm): Pad 1 [/RING_RR_4] of R70 on F.Cu
-    @(160,8700 mm, 148,4100 mm): Pad 5 [/RING_RR_4] of U11 on F.Cu
+    @(163,5900 mm, 148,9800 mm): Pad 5 [/RING_RR_4] of U11 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(161,0300 mm, 153,3500 mm): Pad 1 [/RING_RR_3] of R69 on F.Cu
-    @(162,1400 mm, 148,4100 mm): Pad 6 [/RING_RR_3] of U11 on F.Cu
+    @(164,8600 mm, 148,9800 mm): Pad 6 [/RING_RR_3] of U11 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(152,8500 mm, 153,2700 mm): Pad 1 [/RING_RR_6] of R75 on F.Cu
-    @(160,8700 mm, 142,8600 mm): Pad 12 [/RING_RR_6] of U11 on F.Cu
+    @(163,5900 mm, 143,4300 mm): Pad 12 [/RING_RR_6] of U11 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(156,9600 mm, 153,2800 mm): Pad 1 [/RING_RR_7] of R76 on F.Cu
-    @(159,6000 mm, 148,4100 mm): Pad 4 [/RING_RR_7] of U11 on F.Cu
+    @(162,3200 mm, 148,9800 mm): Pad 4 [/RING_RR_7] of U11 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(163,4100 mm, 142,8600 mm): Pad 10 [/RING_RR_2] of U11 on F.Cu
     @(165,2200 mm, 153,3200 mm): Pad 1 [/RING_RR_2] of R65 on F.Cu
+    @(166,1300 mm, 143,4300 mm): Pad 10 [/RING_RR_2] of U11 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(164,6800 mm, 142,8600 mm): Pad 9 [/RING_RR_1] of U11 on F.Cu
     @(167,2500 mm, 153,3100 mm): Pad 1 [/RING_RR_1] of R64 on F.Cu
+    @(167,4000 mm, 143,4300 mm): Pad 9 [/RING_RR_1] of U11 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(163,1800 mm, 153,3000 mm): Pad 1 [/RING_RR_0] of R63 on F.Cu
-    @(163,4100 mm, 148,4100 mm): Pad 7 [/RING_RR_0] of U11 on F.Cu
+    @(166,1300 mm, 148,9800 mm): Pad 7 [/RING_RR_0] of U11 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(88,8050 mm, 125,6650 mm): PTH pad 8 [/IMU_INT] of J9
@@ -1514,12 +1482,12 @@
     @(119,3925 mm, 130,4450 mm): Pad 2 [/BUMP_RR] of R31 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(164,9025 mm, 178,7450 mm): Pad 1 [/BUMP_RR] of C23 on F.Cu
     @(121,9575 mm, 130,7050 mm): Pad 7 [/BUMP_RR] of U13 on F.Cu
+    @(158,9775 mm, 181,9950 mm): Pad 1 [/BUMP_RR] of C23 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
+    @(158,9775 mm, 181,9950 mm): Pad 1 [/BUMP_RR] of C23 on F.Cu
     @(164,9400 mm, 181,4950 mm): PTH pad 2 [/BUMP_RR] of SW9
-    @(164,9025 mm, 178,7450 mm): Pad 1 [/BUMP_RR] of C23 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(154,4900 mm, 135,2200 mm): PTH pad 1 [Net-(J10-Pin_1)] of J10
