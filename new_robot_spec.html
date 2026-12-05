@@ -105,10 +105,10 @@
     <tr><td>Displays</td><td>2 × 0.96" OLED 128 × 64, SSD1306, I²C, both at the factory address 0x3C behind a PCA9546A I²C switch (one channel each), for example as two eyes</td></tr>
     <tr><td>Lights</td><td>4 rings of 8 × 3 mm LEDs (32 LEDs), each LED dimmable on its own, with two RGB NeoPixels (XL-5050RGBC-2812B, as on the earlier boards) at the centre of each ring, one on top and one on the bottom right under it (as on v5.2), + the ESP32-CAM's white flash LED as a headlight</td></tr>
     <tr><td>Sound</td><td>Piezo buzzer TDK PS1240P02BT (same as the earlier boards, already in stock), tones from the ESP32</td></tr>
-    <tr><td>Buttons</td><td>Power: either a power button (soft power, hold to turn on or off) or an SK12D07VG4 slide switch, depending on which is fitted; Reset, Boot, 2 user buttons (bumper switches listed above)</td></tr>
+    <tr><td>Buttons</td><td>Power: either a power button (soft power, hold to turn on or off) or an SK12D07VG4 slide switch, depending on which is fitted; Boot, 2 user buttons (bumper switches listed above); no reset button (the ESP32-CAM header has no EN pin)</td></tr>
     <tr><td>Battery</td><td>One 1S Li-ion cell, 3.7 V nominal (3.0–4.2 V). Recommended: one 18650, 3000 mAh, rated 10 A or more, in a holder. Alternative: a 1S LiPo pouch, 2000–3000 mAh, rated 5C or more, JST-PH 2-pin.</td></tr>
     <tr><td>Charging and protection</td><td>USB-C, 5 V in: the rear data port or the 6-pin charge-only port beside it, each through its own Schottky diode (B5819W) so two plugged-in sources never feed each other. TP4056 linear charger, 1 A, with load sharing so the robot can run while it charges. DW01A + 2 × AO3400A protection on the board (over-charge, over-discharge, over-current, short circuit), plus reverse-polarity protection.</td></tr>
-    <tr><td>Programming</td><td>Rear USB-C port (the side port has no data lines), USB-serial chip with automatic reset and boot, plus Wi-Fi (OTA) updates</td></tr>
+    <tr><td>Programming</td><td>Rear USB-C port (the side port has no data lines), USB-serial chip with automatic boot (IO0; no automatic reset), plus Wi-Fi (OTA) updates</td></tr>
     <tr><td>Run time (target)</td><td>At least 1 hour of mixed driving with Wi-Fi streaming</td></tr>
     <tr><td>Size (target)</td><td>About 130 × 135 × 66 mm (L × W × H) with 43 mm wheels; the PCB (84 × 130 mm) is the chassis; under 400 g with the battery</td></tr>
   </table>
@@ -229,7 +229,7 @@
     <rect class="b p" x="20" y="340" width="150" height="44"/><text x="95" y="360" text-anchor="middle">Buck-boost 3.3 V 2 A</text><text x="95" y="376" text-anchor="middle">(no 5 V rail)</text>
     <path class="pw" d="M95,64 V100"/><path class="pw" d="M95,144 V180"/><path class="pw" d="M95,224 V260"/><path class="pw" d="M95,304 V340"/>
     <!-- usb serial -->
-    <rect class="b" x="210" y="20" width="150" height="44"/><text x="285" y="40" text-anchor="middle">USB-serial (CH340C)</text><text x="285" y="56" text-anchor="middle">+ auto reset/boot</text>
+    <rect class="b" x="210" y="20" width="150" height="44"/><text x="285" y="40" text-anchor="middle">USB-serial (CH340C)</text><text x="285" y="56" text-anchor="middle">+ auto boot (IO0)</text>
     <path class="l" d="M170,42 H210"/>
     <!-- esp32 cam -->
     <rect class="b c" x="400" y="20" width="180" height="90"/><text x="490" y="48" text-anchor="middle" style="font-weight:600">ESP32-CAM</text><text x="490" y="68" text-anchor="middle">ESP32 + 4 MB PSRAM</text><text x="490" y="86" text-anchor="middle">OV2640 camera, Wi-Fi</text>
@@ -282,7 +282,7 @@
     <tr><td><code>IO12</code></td><td>NeoPixel data (8 × XL-5050RGBC-2812B at the ring centres, 4 on top and 4 underneath), through a 33 Ω series resistor; 10 kΩ pull-down</td><td>Strap: high at boot selects 1.8 V flash and the module will not start. The pull-down and the NeoPixel input (which has no pull-up) keep it low at boot; the firmware only drives it once running.</td></tr>
     <tr><td><code>IO0</code></td><td>Boot button and auto-boot from the USB-serial chip</td><td>Also the camera clock (XCLK) once running, so it carries nothing else.</td></tr>
     <tr><td><code>IO1 / IO3</code></td><td>Serial TX / RX to the USB-serial chip</td><td>Programming and logs.</td></tr>
-    <tr><td><code>EN</code></td><td><strong>Not on the ESP32-CAM header.</strong> The reset button and the CH340C auto-reset go to a pad (J1, "EN wire") that needs a short wire to the module's reset. Without the wire, auto-boot through IO0 still works, and the module can be reset by switching the robot off and on. Resetting by briefly cutting the 3.3 V rail was checked and rejected: the CH340C and the TCA9535 (power hold) run from the same rail, so USB would drop and the robot would turn off on battery.</td><td>— <span class="tbc">TO CONFIRM</span>: fit the wire, or live without auto-reset</td></tr>
+    <tr><td><code>EN</code></td><td><strong>Not on the ESP32-CAM header, and not used.</strong> The board has no reset button, no auto-reset and no wire pad. The CH340C still pulls IO0 low through one MMBT3904 for boot mode. To flash: the upload tool selects boot mode, then the robot is switched off and on (or the module's own reset pressed). Software restarts use <code>ESP.restart()</code>. Resetting by briefly cutting the 3.3 V rail was checked and rejected: the CH340C and the TCA9535 (power hold) run from the same rail, so USB would drop and the robot would turn off on battery.</td><td>—</td></tr>
     <tr><td><code>IO33</code></td><td>Red status LED on the module (active low)</td><td>On the module; nothing added.</td></tr>
   </table>
   <div class="note"><strong>Why an I²C ADC (ADS7830) and not the ESP32's own ADC:</strong> on the ESP32-CAM, every ADC1 pin is taken: IO32, IO34, IO35, IO36 and IO39 by the camera, and IO33 by the module's red LED (not on the headers). The free header pins are all on ADC2, which the Wi-Fi driver takes over, so readings fail while the robot streams video. Six analog inputs are also needed (5 floor sensors + battery) and there are not enough free pins. The ADS7830 gives 8 inputs on the existing I²C bus, unaffected by Wi-Fi.</div>
@@ -298,9 +298,32 @@
     <tr><td>PCA9546A 4-channel I²C switch</td><td><code>0x70</code></td><td>A0–A2 to GND. Channel 0 to the left OLED, channel 1 to the right OLED, channels 2 and 3 spare. 4.7 kΩ pull-ups on each used channel, reset pin pulled up (10 kΩ). The firmware writes the control byte (0x01 = left, 0x02 = right) before talking to a display.</td></tr>
     <tr><td>SSD1306 OLED left / right</td><td><code>0x3C</code> (both)</td><td>Behind the PCA9546A, one per channel. Both modules stay as bought: no address resistor to move. Only seen on the main bus while their channel is selected.</td></tr>
     <tr><td>PCA9685 #1, motors</td><td><code>0x40</code></td><td>8 channels drive the 4 motors (2 per motor), 8 spare channels on a header</td></tr>
-    <tr><td>PCA9685 #2 and #3, LED rings</td><td><code>0x41 / 0x42</code></td><td>16 LEDs each: #2 drives rings 1 and 2, #3 drives rings 3 and 4</td></tr>
+    <tr><td>PCA9685 #2 and #3, LED rings</td><td><code>0x41 / 0x42</code></td><td>16 LEDs each: #2 drives rings FL and FR, #3 drives rings RL and RR</td></tr>
     <tr><td>ADS7830 8-channel ADC</td><td><code>0x48</code></td><td>5 IR floor sensors, battery voltage, system rail (USB present), 1 spare</td></tr>
     <tr><td>Expansion socket (JST SH 4-pin, Qwiic pin-out)</td><td>—</td><td>For extra I²C sensors (IMU, colour, gesture…); avoid the addresses above</td></tr>
+  </table>
+  <h3>Pin assignments</h3>
+  <p>Equivalent pins (PCA9685 channels, TCA9535 I/Os, ADS7830 inputs, sensor-bar cable pins) were assigned by the placement optimiser so the tracks run short and cross little. The firmware uses these tables. In the PCA9685 #2 and #3 rows, FL5 means ring FL, LED 5: LED <em>k</em> of a ring sits at 22.5° + 45° × <em>k</em> clockwise from straight ahead, seen from above (net RING_FL_5 in the schematic).</p>
+  <table>
+    <tr><th></th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th><th>13</th><th>14</th><th>15</th></tr>
+    <tr><td>PCA9685 #1 (0x40)</td><td>FL IB</td><td>FL IA</td><td>FR IB</td><td>FR IA</td><td>RR IA</td><td>RR IB</td><td>RL IA</td><td>RL IB</td><td>PWM 8</td><td>PWM 9</td><td>PWM 10</td><td>PWM 11</td><td>PWM 12</td><td>PWM 13</td><td>PWM 14</td><td>PWM 15</td></tr>
+    <tr><td>PCA9685 #2 (0x41)</td><td>FL1</td><td>FL3</td><td>FL4</td><td>FL2</td><td>FR7</td><td>FR2</td><td>FR3</td><td>FR4</td><td>FR0</td><td>FR6</td><td>FR5</td><td>FR1</td><td>FL7</td><td>FL5</td><td>FL0</td><td>FL6</td></tr>
+    <tr><td>PCA9685 #3 (0x42)</td><td>RL1</td><td>RL5</td><td>RL6</td><td>RL7</td><td>RL0</td><td>RL3</td><td>RL4</td><td>RL2</td><td>RR5</td><td>RR4</td><td>RR3</td><td>RR6</td><td>RR7</td><td>RR2</td><td>RR1</td><td>RR0</td></tr>
+  </table>
+  <p>PWM header J4, pin 1 to 8: PWM 10, 8, 11, 9, 12, 15, 13, 14 (channel numbers of PCA9685 #1); pin 9 system rail, pin 10 GND.</p>
+  <table>
+    <tr><th>TCA9535 (0x20)</th><th>P00</th><th>P01</th><th>P02</th><th>P03</th><th>P04</th><th>P05</th><th>P06</th><th>P07</th></tr>
+    <tr><td>port 0</td><td>IMU INT</td><td>bumper RL</td><td>power button</td><td>bumper RR</td><td>USER 1</td><td>spare</td><td>spare</td><td>power hold (out)</td></tr>
+    <tr><th></th><th>P10</th><th>P11</th><th>P12</th><th>P13</th><th>P14</th><th>P15</th><th>P16</th><th>P17</th></tr>
+    <tr><td>port 1</td><td>XSHUT R (out)</td><td>XSHUT C (out)</td><td>XSHUT L (out)</td><td>IR enable (out)</td><td>USER 2</td><td>spare</td><td>bumper FL</td><td>bumper FR</td></tr>
+  </table>
+  <table>
+    <tr><th>ADS7830 (0x48)</th><th>CH0</th><th>CH1</th><th>CH2</th><th>CH3</th><th>CH4</th><th>CH5</th><th>CH6</th><th>CH7</th></tr>
+    <tr><td>input</td><td>floor 4</td><td>floor 5 (right)</td><td>floor 2</td><td>floor 3</td><td>floor 1 (left)</td><td>spare</td><td>battery</td><td>system rail</td></tr>
+  </table>
+  <table>
+    <tr><th>Sensor-bar cable (2 × 7)</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th><th>13</th><th>14</th></tr>
+    <tr><td>signal</td><td>3.3 V</td><td>GND</td><td>SDA</td><td>SCL</td><td>IR enable</td><td>XSHUT L</td><td>floor 2</td><td>floor 1</td><td>floor 3</td><td>XSHUT C</td><td>floor 4</td><td>XSHUT R</td><td>floor 5</td><td>GND</td></tr>
   </table>
 </section>
 
@@ -396,13 +419,13 @@
       <li><strong>Colours:</strong> red, orange, yellow or green. Blue and white LEDs need about 3 V themselves and would go dim on a low cell, since there is no 5 V rail.</li>
       <li>Outputs are 5 V tolerant in open-drain mode, so a battery or USB anode supply is safe for the 3.3 V chip.</li>
       <li>All 32 at 10 mA = 320 mA; the firmware caps the total at about 200 mA.</li></ul></li>
-    <li><strong>Ring-centre NeoPixels:</strong> one XL-5050RGBC-2812B (XINGLIGHT, WS2812B-compatible, 5050 package, LCSC C2843785; the same NeoPixel as on the earlier boards, with the same hand-solderable 5050 footprint) in the middle of each ring, plus one on the bottom side right under it, rotated 180° as on v5.2 (lighting the floor). 8 in one chain: IO12 → top FL → FR → RR → RL, then bottom RL → RR → FR → FL. Each has its own 100 nF on its own side. The bottom ones sit over the motor gearboxes (the motors run under each ring), so they light the floor around the motor rather than straight down. Any colour, so each ring can show status (green = OK, orange = low battery, red = obstacle, blue = Wi-Fi connecting) while the 3 mm LEDs spin around it.
+    <li><strong>Ring-centre NeoPixels:</strong> one XL-5050RGBC-2812B (XINGLIGHT, WS2812B-compatible, 5050 package, LCSC C2843785; the same NeoPixel as on the earlier boards, with the same hand-solderable 5050 footprint) in the middle of each ring, plus one on the bottom side right under it, rotated 180° as on v5.2 (lighting the floor). 8 in one chain, ring by ring so each ring's top and bottom pixels follow each other through a via: IO12 → top FL → bottom FL → bottom FR → top FR → top RR → bottom RR → bottom RL → top RL (pixel 0 to 7 in that order). Each has its own 100 nF on its own side. The bottom ones sit over the motor gearboxes (the motors run under each ring), so they light the floor around the motor rather than straight down. Any colour, so each ring can show status (green = OK, orange = low battery, red = obstacle, blue = Wi-Fi connecting) while the 3 mm LEDs spin around it.
       <ul><li><strong>Power:</strong> from the system rail (3.0–4.2 V on battery, about 4.8 V on USB) with 100 nF at each LED and 10 µF at the chain start. There is no 5 V rail, and WS2812B-type LEDs are rated from about 3.5–3.7 V, so on a low cell they run below their rating: red and green stay fine, blue and white get weaker. To check at 3.4 V on the first prototype; the firmware avoids blue and white status colours on a low battery.</li>
       <li><strong>Data level:</strong> with the LEDs on 3.0–4.2 V, the ESP32's 3.3 V data signal is high enough (needs 0.7 × supply, at most 2.9 V), so no level shifter is needed.</li>
       <li><strong>Current:</strong> up to 60 mA each at full white; the firmware caps the four together at about 100 mA.</li></ul></li>
     <li><strong>Headlight:</strong> the ESP32-CAM's own white LED on IO4, PWM dimmed.</li>
     <li><strong>Sound:</strong> TDK PS1240P02BT piezo buzzer (12.2 mm, 6.5 mm high, through-hole, LCSC C76871), the same part as on the earlier boards and already purchased. A piezo draws almost no current, so IO2 drives it directly with PWM, no transistor; loudest near its 4 kHz resonance. Beeps, simple tunes and the start-up / low-battery codes.</li>
-    <li><strong>Buttons:</strong> Reset, Boot, two user buttons (mode select, start/stop) on the TCA9535.</li>
+    <li><strong>Buttons:</strong> Boot, two user buttons (mode select, start/stop) on the TCA9535.</li>
     <li><strong>Charge LEDs:</strong> charging and charged indicators from the charger chip.</li>
   </ul>
 
@@ -429,8 +452,8 @@
 
     <!-- channel map -->
     <text x="520" y="30" style="font-weight:600">Channel map</text>
-    <text x="520" y="56">PCA9685 #2 (0x41)  ch 0–7 → ring FL, ch 8–15 → ring FR</text>
-    <text x="520" y="76">PCA9685 #3 (0x42)  ch 0–7 → ring RR, ch 8–15 → ring RL</text>
+    <text x="520" y="56">PCA9685 #2 (0x41) → rings FL and FR, PCA9685 #3 (0x42) → rings RL and RR</text>
+    <text x="520" y="76">Channel of each LED: see the pin assignments in section 6 (chosen for routing)</text>
 
     <!-- neopixel chain -->
     <text x="520" y="120" style="font-weight:600">NeoPixel chain (data)</text>
@@ -443,8 +466,9 @@
       <rect x="848" y="135" width="44" height="28" fill="url(#rgbg)" stroke="#333"/><text x="870" y="153" text-anchor="middle">RL</text>
     </g>
     <g stroke="#333" stroke-width="1.4"><line x1="576" y1="149" x2="596" y2="149"/><line x1="636" y1="149" x2="656" y2="149"/><line x1="700" y1="149" x2="720" y2="149"/><line x1="764" y1="149" x2="784" y2="149"/><line x1="828" y1="149" x2="848" y2="149"/></g>
-    <text x="520" y="190" style="font-size:11px;fill:#5b6475">10 kΩ pull-down on IO12 (boot strap). Power from the system rail,</text>
-    <text x="520" y="205" style="font-size:11px;fill:#5b6475">100 nF at each NeoPixel, 10 µF at the start of the chain.</text>
+    <text x="520" y="178" style="font-size:11px;fill:#5b6475">Order: FL top, FL bottom, FR bottom, FR top, RR top, RR bottom, RL bottom, RL top.</text>
+    <text x="520" y="193" style="font-size:11px;fill:#5b6475">10 kΩ pull-down on IO12 (boot strap). Power from the system rail,</text>
+    <text x="520" y="208" style="font-size:11px;fill:#5b6475">100 nF at each NeoPixel, 10 µF at the start of the chain.</text>
   </svg>
   <p class="fig">Figure: wiring of the LED rings and the ring-centre NeoPixels.</p>
 </section>
@@ -541,7 +565,7 @@
     <li><strong>ESP32-CAM:</strong> flat in the middle on female headers, antenna end forward, with a copper keep-out under the antenna.</li>
     <li><strong>LED rings:</strong> one per corner on the top of the PCB, 3 mm LEDs through the board, visible from all sides, with the NeoPixel in the centre of each ring <span class="tbc">TO CONFIRM</span>.</li>
     <li><strong>Bumper switches:</strong> DS037-01C-30-C micro switches (already in stock) at the four corners, lever tips 3–5 mm beyond the outline. A laser-cut bumper bar across each pair can spread a hit over the full width.</li>
-    <li><strong>Access:</strong> the data USB-C and the power button or slide switch (whichever is fitted) on the rear edge; the charge-only USB-C next to it; reset, boot and user buttons on the top.</li>
+    <li><strong>Access:</strong> the data USB-C and the power button or slide switch (whichever is fitted) on the rear edge; the charge-only USB-C next to it; boot and user buttons on the top.</li>
     <li><strong>Mounting holes:</strong> 4 × M3 for the bumper bars and add-ons.</li>
   </ul>
 </section>
@@ -586,7 +610,7 @@
     <rect x="5" y="66" width="12" height="6" class="qlg"/><text x="11.0" y="69.70" text-anchor="middle" class="s">TCA9535</text>
     <!-- right column -->
     <rect x="60" y="38" width="10" height="6" class="qlg"/><text x="65.0" y="41.70" text-anchor="middle" class="s">ADS7830</text><rect x="72" y="38" width="9" height="5" class="qpw"/><text x="76.5" y="41.20" text-anchor="middle" class="s">L9110S</text><rect x="62.5" y="55" width="9.5" height="5" class="qmc"/><text x="67.25" y="58.20" text-anchor="middle" class="s">Qwiic</text><rect x="73" y="53.5" width="9.5" height="8" class="qlg"/><text x="77.75" y="58.20" text-anchor="middle" class="s">CH340C</text>
-    <rect x="60" y="46" width="8" height="5" class="qhm"/><text x="64.0" y="49.20" text-anchor="middle" class="s">RESET</text><rect x="71" y="46" width="8" height="5" class="qhm"/><text x="75.0" y="49.20" text-anchor="middle" class="s">BOOT</text>
+    <rect x="71" y="46" width="8" height="5" class="qhm"/><text x="75.0" y="49.20" text-anchor="middle" class="s">BOOT</text>
     <rect x="60" y="66" width="8" height="5" class="qhm"/><text x="64.0" y="69.20" text-anchor="middle" class="s">USER 1</text><rect x="71" y="66" width="8" height="5" class="qhm"/><text x="75.0" y="69.20" text-anchor="middle" class="s">USER 2</text>
     <rect x="60" y="76" width="21" height="4" class="qmc"/><text x="70.5" y="78.70" text-anchor="middle" class="s">PWM header</text><rect x="4" y="90" width="9" height="5" class="qpw"/><text x="8.5" y="93.20" text-anchor="middle" class="s">L9110S</text><rect x="72" y="90" width="9" height="5" class="qpw"/><text x="76.5" y="93.20" text-anchor="middle" class="s">L9110S</text><circle cx="64" cy="89" r="4" class="qpw"/><text x="64" y="89.70" text-anchor="middle" class="s">470µF</text>
     <!-- middle / rear -->
@@ -641,10 +665,10 @@
     <tr><td>Front edge, top</td><td>2 OLED eyes standing on right-angle 4-pin headers, camera in a small bracket above them on a long (≈ 75 mm) flex cable <span class="tbc">TO CONFIRM</span></td><td>Forms the robot's face; nothing in front of the camera; the eyes are seen from the front.</td></tr>
     <tr><td>Under the front edge</td><td>Front sensor bar: 3 × VL53L1X facing forward (sides on 30° wedges); below it the 5 floor sensors, 3–8 mm above the floor. One 2 × 7 IDC cable (1.27 mm) to the main board.</td><td>Distance sensors at obstacle height and clear of the eyes; floor sensors ahead of the front wheels so the robot sees an edge before it reaches it.</td></tr>
     <tr><td>Front corners</td><td>Rings FL and FR with their NeoPixels; PCA #2 between them; PCA9546A I²C switch next to the right OLED; bumper switches FL and FR at the very corners</td><td>Headlights and turn signals; short traces from PCA #2 to 16 LEDs; bumpers touch first.</td></tr>
-    <tr><td>Centre</td><td>ESP32-CAM flat on 2 × 8 female headers, antenna end forward</td><td>Only passives and the 2 auto-reset transistors sit between the module's header rows: ESP32 pull-ups, battery divider, I²C switch pull-ups, 5 of the FR ring resistors (SMD, lower than the 8.5 mm sockets, not reachable once the module is plugged in). The CH340C is in the right column, so it can be reworked with the module in place; the buzzer sits just behind the module. Antenna at the front, away from the motors and battery. Copper keep-out (both layers) under the 7 mm antenna end; no tall part within 5 mm of it.</td></tr>
+    <tr><td>Centre</td><td>ESP32-CAM flat on 2 × 8 female headers, antenna end forward</td><td>Only small SMD parts (lower than the 8.5 mm sockets, not reachable once the module is plugged in) may sit between the module's header rows; which ones is chosen by the placement optimiser. The CH340C is at the rear by the data USB-C, so it can be reworked with the module in place; the buzzer sits just behind the module. Antenna at the front, away from the motors and battery. Copper keep-out (both layers) under the 7 mm antenna end; no tall part within 5 mm of it.</td></tr>
     <tr><td>Left column</td><td>L9110S for motor FL at the front, PCA #1 (motors), IMU module (on its 8-pin socket, X forward; flat or standing <span class="tbc">TO CONFIRM</span>), TCA9535, L9110S for motor RL at the rear</td><td>Each driver sits on the top side a few millimetres inside its motor, so the motor tracks stay short and wide; the gyro reads the same anywhere on the board, and near the middle keeps the accelerometer reading clean.</td></tr>
-    <tr><td>Right column</td><td>L9110S for motor FR, ADS7830, RESET and BOOT, Qwiic socket, CH340C USB-serial, USER 1 and 2, 8-pin PWM header, 470 µF motor-supply capacitor, L9110S for motor RR</td><td>Drivers next to their motors; the 470 µF between the rear drivers and the power section; buttons reachable from above; spare PWM header at the edge for add-ons.</td></tr>
-    <tr><td>Rear centre</td><td>3.3 V buck-boost, PCA #3, TP4056 + LEDs, DW01A + 2 × AO3400A, load-sharing FET, USB-C with its ESD diode, and on the rear edge, left to right: the charge-only USB-C, the data USB-C, the 12 × 12 mm power button and the SK12D07VG4 slide switch (one of the two power parts fitted)</td><td>Power parts together; USB and switch reachable from behind. The rear centre is full: an extra part there needs room taken from elsewhere.</td></tr>
+    <tr><td>Right column</td><td>L9110S for motor FR, ADS7830, BOOT, Qwiic socket, USER 1 and 2, 8-pin PWM header, 470 µF motor-supply capacitor, L9110S for motor RR</td><td>Drivers next to their motors; the 470 µF between the rear drivers and the power section; buttons reachable from above; spare PWM header at the edge for add-ons.</td></tr>
+    <tr><td>Rear centre</td><td>3.3 V buck-boost, PCA #3, TP4056 + LEDs, DW01A + 2 × AO3400A, load-sharing FET, USB-C with its ESD diode and the CH340C USB-serial right behind it (USB D+/D− about 3 mm long), and on the rear edge, left to right: the charge-only USB-C, the data USB-C, the 12 × 12 mm power button and the SK12D07VG4 slide switch (one of the two power parts fitted)</td><td>Power parts together; USB and switch reachable from behind. The rear centre is full: an extra part there needs room taken from elsewhere.</td></tr>
     <tr><td>Rear corners</td><td>Rings RL and RR with their NeoPixels; bumper switches RL and RR</td><td>Brake, reverse and status lights; rear bumpers when reversing.</td></tr>
     <tr><td>Bottom</td><td>Only mechanical parts: 4 × N20 on brackets at the corners, 3.9 mm in from the sides (wheel centres 22.25 mm from front and rear edges, 85.5 mm wheelbase), the 18650 holder crosswise between the front and rear motors, the front sensor bar and its cable</td><td>Heavy battery low and central; with no components on the bottom, the factory assembles one side only, which is cheaper.</td></tr>
   </table>
@@ -683,7 +707,7 @@
   <table>
     <tr><th>Function</th><th>Part</th><th class="num">Qty</th><th>Notes</th></tr>
     <tr><td>Brain</td><td>ESP32-CAM (AI-Thinker type) with OV2640</td><td class="num">1</td><td>On 2 × 8-pin female headers</td></tr>
-    <tr><td>USB-serial</td><td>CH340C (LCSC C84681) + 2 × MMBT3904 (C20526) for auto reset/boot</td><td class="num">1</td><td>No crystal needed; V3 to 3.3 V through 0 Ω</td></tr>
+    <tr><td>USB-serial</td><td>CH340C (LCSC C84681) + 1 × MMBT3904 (C20526) for auto boot (IO0)</td><td class="num">1</td><td>No crystal needed; V3 to 3.3 V through 0 Ω</td></tr>
     <tr><td>PWM driver</td><td>PCA9685PW (TSSOP-28, LCSC C2678753)</td><td class="num">3</td><td>1 for motors, 2 for the LED rings</td></tr>
     <tr><td>Motor driver</td><td>L9110S-MS (SOP-8, LCSC C19272815)</td><td class="num">4</td><td><strong>In stock</strong> (100). + 100 nF, 10 µF and 2 × 10 kΩ pull-downs each</td></tr>
     <tr><td>Motor bulk capacitor</td><td>470 µF 10 V SMD electrolytic, RVT1A471M0607 (LCSC C335982)</td><td class="num">1</td><td><strong>In stock</strong> (100). 10 V is enough for the 4.8 V system rail</td></tr>
@@ -721,7 +745,7 @@
     <tr><td>Power-on</td><td>Boots every time from battery and from USB; no motor movement at power-on.</td></tr>
     <tr><td>Slide switch (option B)</td><td>The switch turns the robot on and off every time; it goes to deep sleep at 3.3 V and after 10 minutes idle; the firmware reports "slide switch" on the web page.</td></tr>
     <tr><td>Soft power (option A)</td><td>A 1 s press turns the robot on, a 2 s press turns it off; a short tap does nothing; it turns off by itself at 3.3 V and after 10 minutes idle; battery current when off under 10 µA; an ESP32 restart does not turn it off.</td></tr>
-    <tr><td>Programming</td><td>Flashes over USB-C with no buttons pressed; flashes over Wi-Fi from the web page.</td></tr>
+    <tr><td>Programming</td><td>Flashes over USB-C with no buttons pressed, apart from one power cycle once the upload tool has selected boot mode (no reset line); flashes over Wi-Fi from the web page.</td></tr>
     <tr><td>I²C self-test</td><td>All 12 devices found at their addresses (the 2 OLEDs at 0x3C, each with its PCA9546A channel selected).</td></tr>
     <tr><td>Battery level</td><td>After calibration, reads within ±0.03 V of a multimeter from 3.0 to 4.2 V; % falls steadily during a run and reads 100 % when the charger shows green; low-battery warning at 15 %.</td></tr>
     <tr><td>IMU</td><td>Drives 2 m straight within 3 cm of the line; a 90° turn command ends within ±3°; lifting the robot stops the motors within 100 ms.</td></tr>
@@ -747,7 +771,7 @@
     <li><strong>Who is it for?</strong> Children's workshop kit, hobby kit, or something else. This decides hand-solder vs. factory assembly, price target and how much safety margin to add.</li>
     <li><strong>Price target</strong> per robot (parts) and per kit.</li>
     <li><strong>Battery:</strong> 18650 in a holder (recommended, crosswise under the board) or a LiPo pouch on a JST-PH socket.</li>
-    <li><strong>Reset wire:</strong> the ESP32-CAM header has no EN pin. Fit a short wire from pad J1 to the module's reset, or accept that auto-reset is missing (flashing still works: press the module's own reset or power-cycle).</li>
+    <li><strong>No reset:</strong> the ESP32-CAM header has no EN pin, so the board has no reset button and no auto-reset. Check on the prototype that flashing works with boot mode from the CH340C plus a power cycle.</li>
     <li><strong>Ring LEDs over the motors:</strong> 24 of the 32 ring LEDs have leads above a motor or bracket. Trim flush, move the rings inwards, or use SMD LEDs.</li>
     <li><strong>IMU module:</strong> standing in its socket (as placed) or lying flat with an M3 screw (needs about 21 × 16 mm of free board).</li>
     <li><strong>Wheel encoders:</strong> no pins left on the ESP32-CAM. The IMU covers driving straight and turning by angle; distance travelled would still need encoders (possible later with an I²C encoder counter or a small co-processor).</li>

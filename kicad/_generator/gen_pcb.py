@@ -23,7 +23,7 @@ FIX = {
     'SW7': (5, 4, 180, 'F'), 'SW8': (79, 4, 180, 'F'), 'SW9': (5, 126, 0, 'F'), 'SW10': (79, 126, 0, 'F'),
     # left column
     'U12': (6.5, 38, 0, 'F'), 'J9': (1.7, 51.5, 0, 'F'),
-    'U7': (19.5, 39.5, 0, 'F'),
+    'U7': (42, 52, 90, 'F'),       # PCA #1 starts under the ESP32-CAM (between its header rows): central to the 4 motor drivers and the PWM header
     'J5': (11, 62, 0, 'F'),
     'U10': (21, 62, 0, 'F'),
     'U14': (7, 76.6, 90, 'F'), 'J11': (1.7, 71, 0, 'F'),
@@ -31,7 +31,8 @@ FIX = {
     'U11': (63.5, 37.5, 0, 'F'), 'U13': (77.5, 38, 0, 'F'), 'J10': (82.3, 50.0, 0, 'F'),
     'SW1': (62, 49.5, 0, 'F'), 'SW2': (73.5, 49.5, 0, 'F'),
     'J8': (67.5, 58.5, 0, 'F'),
-    'SW3': (62, 65.5, 0, 'F'), 'SW4': (73.5, 65.5, 0, 'F'), 'U2': (77.65, 57.5, 90, 'F'), 'U21': (53.3, 16.75, 0, 'F'),
+    # U2 (CH340C) starts by the USB-C data port, so USB D+/D- stay short (the optimiser moves it from there)
+    'SW3': (62, 65.5, 0, 'F'), 'SW4': (73.5, 65.5, 0, 'F'), 'U2': (48, 112, 90, 'F'), 'U21': (53.3, 16.75, 0, 'F'),
     'J4': (66.5, 71, 90, 'F'),
     'U15': (77, 76.6, 90, 'F'), 'J12': (82.3, 71, 0, 'F'),
     # middle
@@ -50,6 +51,8 @@ FIX = {
     'J3': (19.1, 125.2, 0, 'F'),   # plug from the rear edge
     'BT1': (42, 82.5, 0, 'B'),
     'J1': (31.5, 62, 0, 'F'),
+    # ESP32-CAM decoupling right at its 3V3 pin (header pin 9 at x 30.6, y 57.8), just inside the header rows
+    'C2': (33.6, 57.8, 90, 'F'), 'C1': (33.6, 53.4, 90, 'F'),
     # sensor bar
     'J14': (42, -36, 90, 'F'),
     'J15': (24, -44, 90, 'F'), 'J16': (42, -44, 90, 'F'), 'J17': (60, -44, 90, 'F'),
@@ -297,6 +300,53 @@ for i, (x, y) in enumerate(HOLES):
     fp.SetReference('H%d' % (i + 1)); fp.SetPosition(V(x, y)); fp.SetBoardOnly(True); board.Add(fp)
 
 
+# ---------------------------------------------------------------- placement optimiser (shorter ratsnest)
+import place_opt
+SMALL = [r for refs in groups.values() for r in refs]
+# the SMD ICs move freely on the main board (with their own group's small parts as a block, or alone)
+ICS = {r: 200 for r in ('U2', 'U3', 'U4', 'U5', 'U6', 'L1', 'U7', 'U8', 'U9', 'U10', 'U11', 'U12', 'U13', 'U14', 'U15', 'U21')}
+MAIN_R, BAR_R = (0.5, 0.5, BW - 0.5, BH - 0.5), (BAR[0] + 0.5, BAR[1] + 0.5, BAR[2] - 0.5, BAR[3] - 0.5)
+REGION = {r: (BAR_R if r in P and (P[r]['grp'].startswith('floor') or P[r]['grp'].startswith('bar_')) else MAIN_R)
+          for r in SMALL + list(ICS)}
+# the 8-channel PWM header moves too, but stays in front of the 18650 holder under the board (its pins go through)
+ICS = {'J4': 200, **ICS}                  # placed first, so the ICs settle around it
+REGION['J4'] = (0.5, 0.5, BW - 0.5, 73.5)
+FORBID = [(28.5, 22, 55.5, UNDER[1]), (28.5, UNDER[1], UNDER[0], UNDER[3]), (UNDER[2], UNDER[1], 55.5, UNDER[3])]
+m0 = place_opt.board_metrics(board, pcbnew, OX, OY)
+print('ratsnest before: %.0f mm, %d crossings' % m0)
+# pin swaps (OPT_SWAP=1): equivalent pins whose nets the optimiser may exchange. The result goes to pinswap.json,
+# which circuit.py applies; then the schematic and this board are generated again with the new pins.
+PCA_OUT = ['6', '7', '8', '9', '10', '11', '12', '13', '15', '16', '17', '18', '19', '20', '21', '22']   # LED0..LED15
+SWAPS = [
+    [[('U7', n)] for n in PCA_OUT[:8]],               # PCA #1 ch 0-7: motor inputs
+    [[('U7', n)] for n in PCA_OUT[8:]],               # PCA #1 ch 8-15: PWM header
+    [[('U8', n)] for n in PCA_OUT],                   # PCA #2: rings FL, FR
+    [[('U9', n)] for n in PCA_OUT],                   # PCA #3: rings RL, RR
+    [[('U10', str(n))] for n in list(range(4, 12)) + list(range(13, 21))],   # TCA9535 P00-P07, P10-P17
+    [[('U11', str(n))] for n in range(1, 9)],         # ADS7830 CH0-CH7
+    [[('J13', str(n)), ('J14', str(n))] for n in range(5, 14)],   # sensor-bar cable, both ends alike
+]
+DO_SWAP = os.environ.get('OPT_SWAP') == '1'
+cost, assign = place_opt.optimise(board, pcbnew, fps, parts, SMALL, ICS, REGION, FORBID, OX, OY,
+                                  iters=int(os.environ.get('OPT_ITERS', 3000000)), swaps=SWAPS if DO_SWAP else None)
+if DO_SWAP:
+    old = {(r, n): P[r]['pins'].get(n) for g in SWAPS for slot in g for r, n in slot}
+    out = {}
+    for r, pins in assign.items():
+        for n, net in pins.items():
+            net = net[1:] if net.startswith('/') else net
+            if (old[(r, n)] or '') != net:
+                out.setdefault(r, {})[n] = net or None
+    prev = json.load(open(HERE + '/pinswap.json')) if os.path.exists(HERE + '/pinswap.json') else {}
+    for r, pins in out.items():
+        prev.setdefault(r, {}).update(pins)
+    json.dump(prev, open(HERE + '/pinswap.json', 'w'), indent=1, sort_keys=True)
+    print('pin swaps written to pinswap.json:', sum(len(v) for v in out.values()), 'pins changed')
+    sys.exit(0)
+m1 = place_opt.board_metrics(board, pcbnew, OX, OY)
+print('ratsnest after: %.0f mm, %d crossings' % m1)
+
+
 def rect(x0, y0, x1, y1, layer=pcbnew.Edge_Cuts, w=0.1):
     s = pcbnew.PCB_SHAPE(board)
     s.SetShape(pcbnew.SHAPE_T_RECT)
@@ -320,6 +370,55 @@ text('ANTENNA KEEP-OUT', 42, 25.5, 1.2)
 text('FRONT SENSOR BAR (separate board, 2x7 IDC cable)', 42, -44, 1.5)
 text('MAIN BOARD 84 x 130 - placement only, not routed', 42, 133, 1.5)
 
+# GND planes: a copper pour on both layers of each board, kept out of the ESP32-CAM antenna end
+def zone(x0, y0, x1, y1, layer):
+    z = pcbnew.ZONE(board)
+    z.SetLayer(layer)
+    z.SetNetCode(netinfo['GND'].GetNetCode())
+    o = z.Outline(); o.NewOutline()
+    for x, y in ((x0, y0), (x1, y0), (x1, y1), (x0, y1)):
+        o.Append(mm(OX + x), mm(OY + y))
+    z.SetLocalClearance(mm(0.3))
+    z.SetMinThickness(mm(0.25))
+    z.SetPadConnection(pcbnew.ZONE_CONNECTION_THERMAL)
+    z.SetThermalReliefGap(mm(0.5))
+    z.SetThermalReliefSpokeWidth(mm(0.5))
+    z.SetZoneName('GND_' + ('F' if layer == pcbnew.F_Cu else 'B'))
+    board.Add(z)
+    return z
+
+
+def keepout(x0, y0, x1, y1):
+    z = pcbnew.ZONE(board)
+    z.SetIsRuleArea(True)
+    ls = pcbnew.LSET(); ls.AddLayer(pcbnew.F_Cu); ls.AddLayer(pcbnew.B_Cu)
+    z.SetLayerSet(ls)
+    for name in ('SetDoNotAllowZoneFills', 'SetDoNotAllowCopperPour'):
+        if hasattr(z, name):
+            getattr(z, name)(True)
+    z.SetDoNotAllowTracks(False); z.SetDoNotAllowVias(False); z.SetDoNotAllowPads(False); z.SetDoNotAllowFootprints(False)
+    o = z.Outline(); o.NewOutline()
+    for x, y in ((x0, y0), (x1, y0), (x1, y1), (x0, y1)):
+        o.Append(mm(OX + x), mm(OY + y))
+    z.SetZoneName('ANTENNA_NO_COPPER')
+    board.Add(z)
+
+
+# exposed pads (TPS63001, TP4056) and their vias: solid to the plane for heat, not thermal spokes
+for ref in ('U6', 'U4'):
+    for pad in fps[ref].Pads():
+        if pad.GetNetname() == 'GND' and (pad.GetAttribute() == pcbnew.PAD_ATTRIB_PTH or pad.GetSizeX() > mm(1.5)):
+            pad.SetLocalZoneConnection(pcbnew.ZONE_CONNECTION_FULL)
+# USB-C GND pads: small, between signal pads, so thermal spokes cannot all form; solid to the plane instead
+for ref in ('J2', 'J18'):
+    for pad in fps[ref].Pads():
+        if pad.GetNetname() == 'GND':
+            pad.SetLocalZoneConnection(pcbnew.ZONE_CONNECTION_FULL)
+for lay in (pcbnew.F_Cu, pcbnew.B_Cu):
+    zone(0, 0, BW, BH, lay)
+    zone(*BAR, lay)
+keepout(28.5, 22, 55.5, 29)                 # no ground under the module's PCB antenna
+
 # silkscreen: 0.6 mm references (as on v5.1), each placed clear of pads, silk lines and other labels
 from silk import place_refs
 bad = place_refs(board, [(100 + 0, 100 + 0, 100 + BW, 100 + BH), (100 + BAR[0], 100 + BAR[1], 100 + BAR[2], 100 + BAR[3])])
@@ -330,3 +429,8 @@ board.SetCopperLayerCount(2)
 out = PRJ + '/new_robot.kicad_pcb'
 board.Save(out)
 print('saved', out, len(parts), 'parts')
+# fill the GND zones in a fresh process (filling the board built here crashes pcbnew 9)
+import sys
+r = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fill_zones.py'), out],
+                   capture_output=True, text=True)
+print(r.stdout.strip() or r.stderr.strip())

@@ -1,6 +1,6 @@
 # New 4WD camera robot: schematic and placement check (draft 0.1)
 
-Generated from `new_robot_spec.html` draft 0.26. This is a **placement check only**: there is no routing and no zones yet.
+Generated from `new_robot_spec.html` draft 0.26. This is a **placement check only**: there is no routing yet (GND planes are poured).
 
 ## Files
 
@@ -12,14 +12,42 @@ Generated from `new_robot_spec.html` draft 0.26. This is a **placement check onl
 | `render_top.png`, `render_bottom.png`, `render_iso.png` | 3D renders |
 | `erc.rpt`, `drc.rpt` | Check reports |
 | `kicad_parts/` | Project symbol library and footprint library `new_robot` (copies from v5.2/v8, plus generated hand-solder variants), plus 3D models |
-| `_generator/` | Python scripts that rebuild everything: `circuit.py` (the circuit), `gen_fp.py`, `gen_sch.py`, `gen_pcb.py`, with `silk.py` (reference placement) and `silkclip.py` (footprint silk kept off pads) (run with KiCad 9 python; they read the KiCad 9.0 symbol and footprint libraries) |
+| `_generator/` | Python scripts that rebuild everything: `circuit.py` (the circuit), `gen_fp.py`, `gen_sch.py`, `gen_pcb.py`, with `place_opt.py` (placement optimiser), `fill_zones.py` (GND pour fill), `silk.py` (reference placement) and `silkclip.py` (footprint silk kept off pads) (run with KiCad 9 python; they read the KiCad 9.0 symbol and footprint libraries) |
 
 ## Check results
 
 - **ERC: 0 violations** (250 parts).
-- **DRC: no errors** apart from the unrouted connections. Warnings left: edge-mounted parts' silk outlines past the board edge (bumper levers, slide switch, USB-C) and the bumpers' small NO/NC/COM labels.
+- **DRC: no errors** apart from the unrouted connections. Warnings left:  edge-mounted parts' silk outlines past the board edge (bumper levers, slide switch, USB-C) and the bumpers' small NO/NC/COM labels.
 - **499 unconnected pads**: expected, because nothing is routed.
 - **Schematic drawing:** GND, +3V3, VSYS and VBUS are power symbols. A 2-pin part whose net goes only to one other pin is drawn touching that pin (47 of them: LED + resistor in the rings, CC resistors, PROG, decoupling of V3/REF and so on), so those nets need no label. Inside each dashed box the pins of a net are joined by real wires (a grid router in `_generator/route.py`: 2.54 mm grid, never over a pin, body or label, crossings only at right angles; 322 wires, 22 junctions). A label stays where a net leaves its box, on nets with a PWR_FLAG, and on the 16 pins the router could not reach. Labels: about 870 at first, now 270.
+- **Schematic texts:** every visible reference and value is placed by script (`_generator/textfit.py`) where it overlaps no wire, label, symbol or other text; 19 power-symbol names in tight spots take the spot with the least overlap.
+- **Placement optimised for routing:** connectors, switches, modules, LED rings and other mechanical parts stay where they are. `_generator/place_opt.py` places everything else: the 146 small parts (resistors, capacitors, diodes, SOT-23 transistors), the 16 SMD ICs and the PWM header J4. It uses simulated annealing (3 million moves, fixed seed, so the result repeats), then a polish pass where each small part tries every spot within 8 mm of where it is and 5 mm of the pads it connects to. Moves are:
+  - a small part moved, turned or swapped with a twin;
+  - an IC turned, nudged, or sent on a long jump;
+  - an IC with its own group's small parts moved or turned as one block, so its decoupling and pull-ups stay with it.
+
+  The cost is the ratsnest length:
+  - GND is left out, since it goes to the plane through a via.
+  - A signal net counts its spanning tree on each board; the IDC cable between the boards is not counted.
+  - Nets where length matters weigh more: USB D+/D- x8, buck-boost switch nodes BB_L1/BB_L2 x5, charger and battery nets and motor outputs x2.
+  - For VSYS and +3V3, each part counts its distance to its own group's IC supply pin.
+  - A capacitor to GND counts x6 its distance to the IC pin it serves, on any net (supply, charger input, reference).
+
+  Every part keeps 0.45 mm between courtyards for tracks and vias, stays off the ESP32-CAM outline except the area between its header rows, and stays clear of through-hole pads. U2 (CH340C) starts by the USB-C data port, so the USB pair stays short and the slow UART lines take the long run to the module. U7 (PCA #1) starts under the module, between the PWM header and the motor drivers. The ESP32-CAM decoupling C1/C2 is fixed next to the module's 3V3 pin.
+
+  Result, counted without the cable: ratsnest 7167 -> 5418 mm (-24 %), crossings 1820 -> 1013 (-44 %), with no courtyard overlaps. The 8-pin PWM header J4 moves too, but stays in front of the 18650 holder (its pins go through the board).
+- **Pin swaps for routing:** `gen_pcb.py` with `OPT_SWAP=1` also lets the optimiser exchange the nets of equivalent pins: PCA9685 #1 channels 0-7 (motor inputs) and 8-15 (PWM header), all 16 channels of PCA9685 #2 and #3 (rings), the 16 TCA9535 I/Os, the 8 ADS7830 inputs, and sensor-bar cable pins 5-13 (J13 and J14 alike). The result is `_generator/pinswap.json`; `circuit.py` applies it, so the schematic, the board and the netlist agree (ERC 0, schematic parity 0). PWM header nets are named after the PCA #1 channel that drives them. The pin tables are in the spec (section 6, "Pin assignments"); firmware must use them. `_generator/run_all.sh swap` reruns the search and rebuilds everything; `run_all.sh` alone rebuilds with the current pins.
+- **NeoPixel chain** now runs ring by ring (top FL, bottom FL, bottom FR, top FR, top RR, bottom RR, bottom RL, top RL): about 200 mm of data track instead of about 400 mm.
+- **Placement review** (`_generator/review.py`, closest pad to pad):
+  - USB: U2 to U3 3.0 mm (was 78 mm); U3 to J2 2.8 mm.
+  - Power: buck-boost U6 to L1 3.8 mm; protection U5 to U4 7.5 mm.
+  - Motor drivers to their connectors: 2.8-10.1 mm.
+  - Decoupling capacitors sit within 4 mm of their IC's pin (the charger input C4 included), except C1 at the ESP32-CAM (4.5 mm: the module's supply pin is on its header) and C10 at U6 (6.7 mm).
+  - Left for routing:
+    - the charger input: U4 is 22 mm from the charge port J18; the VBUS trace from both USB ports should be wide;
+    - J4 (PWM header) to U7 (PCA #1): about 320 mm of ratsnest for the 8 lines (was 363 mm). U7 ends up on the left, between J4 and the motor drivers it also drives;
+    - the sensor-bar cable to U10/U11, now in a matching pin order.
+- **GND planes:** a GND pour on F.Cu and B.Cu of the main board and of the sensor bar (0.3 mm clearance, thermal reliefs, 0.25 mm minimum width), filled by `_generator/fill_zones.py`, which also joins solid any GND pad left with fewer than 2 thermal spokes (the USB-C GND pads and C14). A no-copper rule area keeps both layers clear under the ESP32-CAM antenna end (28.5–55.5 × 22–29 mm). The exposed pads of U6 (TPS63001) and U4 (TP4056) and their vias join the plane solid, for heat. With the pours, the unrouted count drops from 499 to 448.
 - **Schematic parity: 0 issues**, warnings included. Net names (`/NAME` for labels; `GND`, `+3V3`, `VSYS`, `VBUS` for power symbols; KiCad's own name for nets drawn pin to pin), unconnected-pin nets and footprint library names match the schematic, so *Update PCB from Schematic* changes nothing.
 - **Silkscreen:** references are 0.6 mm (as on v5.1), each placed by script where it touches no pad, silk line or other label. Values are on the fab layer, and the ESP32-CAM outline is on F.Fab because it would cross the parts under the module. What remains are the edge-mounted parts' own outlines running past the board edge (OLED sockets, USB-C, bumpers, slide switch) and the bumpers' small NO/NC/COM pin labels.
 
@@ -37,10 +65,10 @@ Generated from `new_robot_spec.html` draft 0.26. This is a **placement check onl
 
 ## Design findings
 
-1. **The ESP32-CAM header has no EN (reset) pin.** The CH340C auto-reset and the RESET button go to pad J1 ("EN wire"), which needs a wire to the module's reset. Auto-boot (IO0) works without it. Resetting by cutting the 3.3 V rail was checked and rejected: the CH340C and the TCA9535 (power hold) run from that rail, so USB would drop and the robot would turn off on battery.
+1. **The ESP32-CAM header has no EN (reset) pin.** EN is not used: the RESET button SW1, the EN wire pad J1, the auto-reset transistor and the EN pull-up are removed. The CH340C still pulls IO0 low through one MMBT3904 for boot mode; flashing then needs a power cycle (or the module's own reset). BOOT keeps the reference SW2. Resetting by cutting the 3.3 V rail was checked and rejected: the CH340C and the TCA9535 (power hold) run from that rail, so USB would drop and the robot would turn off on battery.
 2. **The 18650 holder does not fit lengthwise.** An N20 with its gearbox is 29 mm long. With the wheels just outside the 84 mm board, only 68 mm is free between the front and rear motors, and the holder is 77.6 mm. Crosswise between the motor pairs it fits (y 72–93, about 3.5 mm from the rear brackets).
 3. **The ring LED leads sit over the motors.** In each ring, 6 of the 8 LEDs (24 in total) have their through-hole leads above a motor body or bracket. Trim the leads flush, move the rings inwards, or use SMD LEDs.
-4. **Parts under the ESP32-CAM.** Only passives and the 2 auto-reset transistors sit between the module's header rows: the ESP32 pull-ups, battery divider, I²C switch pull-ups and 5 of the 8 FR ring resistors. They are SMD and lower than the 8.5 mm sockets, but cannot be reached once the module is plugged in. The CH340C (U2) moved to the right column (77.65, 57.5), between the Qwiic socket and the FR motor pads; J10 moved up 1.5 mm to make room. Its USB lines now run about 70 mm from J2 at the rear: route them as a pair.
+4. **Parts under the ESP32-CAM.** Only passives and the auto-boot transistor may sit between the module's header rows: the ESP32 pull-ups, battery divider, I²C switch pull-ups and 5 of the 8 FR ring resistors. They are SMD and lower than the 8.5 mm sockets, but cannot be reached once the module is plugged in. The CH340C (U2) moved to the right column (77.65, 57.5), between the Qwiic socket and the FR motor pads; J10 moved up 1.5 mm to make room. Its USB lines now run about 70 mm from J2 at the rear: route them as a pair.
 5. **The TPS63001 is leadless (VSON-10).** Even with longer pads, its thermal pad needs hot air, a hot plate, or soldering through the back vias. It is the only part like this.
 6. **Battery protection uses 2 × AO3400A instead of FS8205A**, as on v5.2: SOT-23 is easier to hand-solder. FS8205A (C2830320, SOT-23-6) is a drop-in alternative.
 7. **CH340C V3 is tied to 3.3 V through a 0 Ω resistor.** This keeps ERC clean; the circuit is the same as a direct link.

@@ -255,8 +255,9 @@ for m in MOT:
         R('220R', 'RING_%s_K%d' % (m, k), 'RING_%s_%d' % (m, k), 'rres' + m)
 
 # 8 NeoPixels: one on top at each ring centre, one on the bottom right under it (as on v5.2).
-# Chain: top FL -> FR -> RR -> RL, then bottom RL -> RR -> FR -> FL.
-chain = [('FL', 'F'), ('FR', 'F'), ('RR', 'F'), ('RL', 'F'), ('RL', 'B'), ('RR', 'B'), ('FR', 'B'), ('FL', 'B')]
+# Chain, ring by ring so each ring's top and bottom pixels follow each other (a via, not a run across the board):
+# top FL -> bottom FL -> bottom FR -> top FR -> top RR -> bottom RR -> bottom RL -> top RL.
+chain = [('FL', 'F'), ('FL', 'B'), ('FR', 'B'), ('FR', 'F'), ('RR', 'F'), ('RR', 'B'), ('RL', 'B'), ('RL', 'F')]
 din = 'NEO_DIN'
 for i, (m, side) in enumerate(chain):
     dout = 'NEO_D%d' % (i + 1) if i < len(chain) - 1 else None
@@ -295,3 +296,25 @@ for i in range(5):
     R('100R', '+3V3', 'IR_A%d' % (i + 1), 'floor%d' % i, board='bar')
     R('10k', 'FLOOR%d' % (i + 1), 'GND', 'floor%d' % i, board='bar')
     C('10nF', 'FLOOR%d' % (i + 1), 'GND', 'floor%d' % i, board='bar')
+
+# ------------------------------------------------------------------ pin swaps chosen for routing
+# pinswap.json (written by gen_pcb.py with OPT_SWAP=1) moves nets between equivalent pins: PCA9685 channels,
+# TCA9535 GPIOs, ADS7830 inputs and the sensor-bar cable pins. null = pin left unconnected.
+import json as _json, os as _os
+_f = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'pinswap.json')
+if _os.path.exists(_f):
+    _sw = _json.load(open(_f))
+    for _p in parts:
+        for _n, _net in _sw.get(_p['ref'], {}).items():
+            if _net:
+                _p['pins'][_n] = _net
+            else:
+                _p['pins'].pop(_n, None)
+    # PWM header nets named after the PCA #1 channel that now drives them (header pin order follows)
+    _out = ['15', '16', '17', '18', '19', '20', '21', '22']
+    _u7 = next(_p for _p in parts if _p['ref'] == 'U7')
+    _ren = {_u7['pins'][_n]: 'PWM%d' % (8 + _i) for _i, _n in enumerate(_out) if _u7['pins'].get(_n, '').startswith('PWM')}
+    for _p in parts:
+        for _n, _net in list(_p['pins'].items()):
+            if _net in _ren:
+                _p['pins'][_n] = _ren[_net]

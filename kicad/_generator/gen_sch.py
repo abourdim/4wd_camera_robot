@@ -419,16 +419,16 @@ def layout(sec_parts, BW):
         r = max(b_[2] for b_ in boxes); b = max(b_[3] for b_ in boxes)
         pw, ph = r - l, b - t
         if x + pw > BW and x > 0:
-            x = 0; y += rowh + 6; rowh = 0
+            x = 0; y += rowh + 9; rowh = 0
         for m, ox, oy in members:
             if ox is not None:
                 out.append((m, x - l + 1 + ox, y - t + 1 + oy))
-        x += pw + 5; w = max(w, x); rowh = max(rowh, ph + 6)
+        x += pw + 8; w = max(w, x); rowh = max(rowh, ph + 9)
         for m, ox, oy in members:             # an attachment that failed is laid out on its own
             if ox is None:
                 l2, t2, r2, b2 = extents(m)
                 if x + (r2 - l2) > BW and x > 0:
-                    x = 0; y += rowh + 6; rowh = 0
+                    x = 0; y += rowh + 9; rowh = 0
                 out.append((m, x - l2 + 1, y - t2 + 1)); x += r2 - l2 + 5; w = max(w, x); rowh = max(rowh, b2 - t2 + 6)
     return out, w, y + rowh
 
@@ -589,6 +589,17 @@ for i, n in enumerate(flags):
                   [Sym('instances'), [Sym('project'), NAME, [Sym('path'), '/' + root, [Sym('reference'), '#FLG%02d' % (i + 1)], [Sym('unit'), 1]]]]])
     items.append(power_symbol(n, fx, fy, (0, 1)) if n in POWER else label(n, fx, fy, 270))
     x += max(20, len(n) * CH + 12)
+
+# reference / value texts off wires, labels and other parts
+from textfit import fit_texts
+box_of_ref = {}
+for t, r in BOXABS:
+    for p in parts:
+        if p['grp'] in GRPS_OF[t]:
+            box_of_ref[p['ref']] = r
+moved, kept = fit_texts(items, parts, pins_sch, box_of_ref, OUT)
+import textfit as _tf
+print('texts placed:', moved, '| texts with no clear spot (least overlap):', len(_tf.KEPT))
 
 libs = {p['lib'] for p in parts} | {'power:PWR_FLAG'} | {v[0] for v in POWER.values()}
 sch = header(root, PAPER, title_block('New 4WD camera robot - placement validation',
