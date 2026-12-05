@@ -13615,6 +13615,10 @@
 		(uuid "0853d0c6-101b-48be-b2d1-d1a9f908f9b5")
 	)
 	(no_connect
+		(at 259.08 147.32)
+		(uuid "0a830065-39c7-4273-9807-58f1fd90260b")
+	)
+	(no_connect
 		(at 55.88 386.08)
 		(uuid "0c822939-2290-473a-9d5b-2e33c33241bd")
 	)
@@ -13757,6 +13761,10 @@
 	(no_connect
 		(at 601.98 220.98)
 		(uuid "dab21326-aed1-4764-8516-63db93f08361")
+	)
+	(no_connect
+		(at 259.08 144.78)
+		(uuid "e557a72a-3609-4780-b758-2c1903a46757")
 	)
 	(no_connect
 		(at 170.18 236.22)
@@ -14021,16 +14029,6 @@
 			(type default)
 		)
 		(uuid "0fbbaa28-43bf-44b6-82a1-6c9cb2a999e6")
-	)
-	(wire
-		(pts
-			(xy 304.8 144.78) (xy 259.08 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "10241356-5aca-4b33-b622-8750c8886f5e")
 	)
 	(wire
 		(pts
@@ -15074,16 +15072,6 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 147.32) (xy 266.7 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "63e79aa1-9245-442e-993d-d353dfacc1cb")
-	)
-	(wire
-		(pts
 			(xy 825.5 50.8) (xy 825.5 53.34)
 		)
 		(stroke
@@ -15864,16 +15852,6 @@
 	)
 	(wire
 		(pts
-			(xy 297.18 119.38) (xy 294.64 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "abae5fb6-34aa-43d8-a721-3a982ead33f2")
-	)
-	(wire
-		(pts
 			(xy 474.98 127) (xy 523.24 127)
 		)
 		(stroke
@@ -16141,16 +16119,6 @@
 			(type default)
 		)
 		(uuid "c024bfaf-5db8-4a51-a6d3-ebe52a6d6d35")
-	)
-	(wire
-		(pts
-			(xy 294.64 119.38) (xy 294.64 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c107a555-a509-4017-854b-85a26d042f90")
 	)
 	(wire
 		(pts
@@ -16521,16 +16489,6 @@
 			(type default)
 		)
 		(uuid "dd8d0bdd-669e-4190-8f59-0113d3c5409d")
-	)
-	(wire
-		(pts
-			(xy 304.8 144.78) (xy 304.8 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "df034012-0275-4203-92df-dee3c991cfcf")
 	)
 	(wire
 		(pts
@@ -16972,7 +16930,7 @@
 		)
 		(uuid "0eac63d0-7b77-42bc-a587-9d3395ccd3af")
 	)
-	(label "PWM11"
+	(label "PWM10"
 		(at 414.02 220.98 0)
 		(effects
 			(font
@@ -17832,7 +17790,7 @@
 		)
 		(uuid "847b1a8d-48f2-4960-aadc-3d85ee86639b")
 	)
-	(label "PWM14"
+	(label "PWM15"
 		(at 414.02 233.68 0)
 		(effects
 			(font
@@ -17882,7 +17840,7 @@
 		)
 		(uuid "8a6d337c-7282-478b-bdfa-ecc1b7c16dfe")
 	)
-	(label "PWM9"
+	(label "PWM11"
 		(at 414.02 223.52 0)
 		(effects
 			(font
@@ -17922,7 +17880,7 @@
 		)
 		(uuid "9046ea4d-31e7-467a-8e34-3e837129bb5f")
 	)
-	(label "PWM15"
+	(label "PWM13"
 		(at 414.02 228.6 0)
 		(effects
 			(font
@@ -18032,7 +17990,7 @@
 		)
 		(uuid "9e0232cc-1315-4552-bce2-5955587c0f01")
 	)
-	(label "PWM13"
+	(label "PWM14"
 		(at 414.02 231.14 0)
 		(effects
 			(font
@@ -18242,7 +18200,7 @@
 		)
 		(uuid "bca659a0-b950-4f2e-b8ee-c3eb52988a1b")
 	)
-	(label "PWM10"
+	(label "PWM8"
 		(at 414.02 215.9 0)
 		(effects
 			(font
@@ -18271,16 +18229,6 @@
 			(justify left bottom)
 		)
 		(uuid "c054d16f-f3f6-4589-8ec4-b28ca02e6d11")
-	)
-	(label "IO0"
-		(at 304.8 114.3 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c1d0d2d6-005f-441e-8a69-88f5b38c1ccd")
 	)
 	(label "BUMP_RL"
 		(at 660.4 215.9 0)
@@ -18422,7 +18370,7 @@
 		)
 		(uuid "ced5294a-b783-4540-a066-07ed54890b2a")
 	)
-	(label "PWM8"
+	(label "PWM9"
 		(at 414.02 218.44 0)
 		(effects
 			(font
@@ -20412,7 +20360,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0ba838b0-8b30-47e5-bb80-b2ceb286dbad")
-		(property "Reference" "R29"
+		(property "Reference" "R28"
 			(at 110.98 227.33 0)
 			(effects
 				(font
@@ -20491,7 +20439,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R29")
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -20634,7 +20582,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0c3eaa73-7b30-43de-abb8-405cc0fcdf2d")
-		(property "Reference" "R38"
+		(property "Reference" "R37"
 			(at 84.31 256.54 0)
 			(effects
 				(font
@@ -20713,7 +20661,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R38")
+					(reference "R37")
 					(unit 1)
 				)
 			)
@@ -20728,7 +20676,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0d12c32c-1bd9-4ae1-b212-fb7ce314874c")
-		(property "Reference" "R35"
+		(property "Reference" "R34"
 			(at 369.08 229.87 0)
 			(effects
 				(font
@@ -20807,7 +20755,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R35")
+					(reference "R34")
 					(unit 1)
 				)
 			)
@@ -21684,7 +21632,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "160316ac-e2c1-444c-946f-2ca0fd18b6b8")
-		(property "Reference" "R76"
+		(property "Reference" "R75"
 			(at 824.23 502.125 90)
 			(effects
 				(font
@@ -21763,7 +21711,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R76")
+					(reference "R75")
 					(unit 1)
 				)
 			)
@@ -22447,7 +22395,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "1cf91ee1-bf0b-47dc-9a00-6e789c325035")
-		(property "Reference" "R69"
+		(property "Reference" "R68"
 			(at 783.59 479.265 90)
 			(effects
 				(font
@@ -22526,7 +22474,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R69")
+					(reference "R68")
 					(unit 1)
 				)
 			)
@@ -23626,7 +23574,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "26805273-59ed-416d-8799-2ed0e4327458")
-		(property "Reference" "R40"
+		(property "Reference" "R39"
 			(at 296.4 318.77 0)
 			(effects
 				(font
@@ -23705,7 +23653,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R40")
+					(reference "R39")
 					(unit 1)
 				)
 			)
@@ -23848,7 +23796,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2798c6e3-801f-4688-a47a-a1313f7b8abb")
-		(property "Reference" "R58"
+		(property "Reference" "R57"
 			(at 31.75 372.585 90)
 			(effects
 				(font
@@ -23927,7 +23875,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R58")
+					(reference "R57")
 					(unit 1)
 				)
 			)
@@ -24552,7 +24500,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2aad811b-3f9f-4aa7-afbf-9f0ab80d2336")
-		(property "Reference" "R50"
+		(property "Reference" "R49"
 			(at 867.41 357.345 90)
 			(effects
 				(font
@@ -24631,7 +24579,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R50")
+					(reference "R49")
 					(unit 1)
 				)
 			)
@@ -25104,7 +25052,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2cd8156b-56e4-4d9b-b059-6d3df30d4baf")
-		(property "Reference" "R30"
+		(property "Reference" "R29"
 			(at 121.14 227.33 0)
 			(effects
 				(font
@@ -25183,7 +25131,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R30")
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -26225,7 +26173,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "34ea5fe9-29ca-4464-beee-8d2c9f8a9412")
-		(property "Reference" "R49"
+		(property "Reference" "R48"
 			(at 824.23 357.345 90)
 			(effects
 				(font
@@ -26304,7 +26252,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R49")
+					(reference "R48")
 					(unit 1)
 				)
 			)
@@ -28711,7 +28659,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "493b6107-301e-4158-9c62-e08d56117f4d")
-		(property "Reference" "R48"
+		(property "Reference" "R47"
 			(at 783.59 357.345 90)
 			(effects
 				(font
@@ -28790,7 +28738,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R48")
+					(reference "R47")
 					(unit 1)
 				)
 			)
@@ -30435,7 +30383,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "54f74fb9-4fb4-45d5-b850-99ea21b414f7")
-		(property "Reference" "R71"
+		(property "Reference" "R70"
 			(at 867.41 479.265 90)
 			(effects
 				(font
@@ -30514,7 +30462,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R71")
+					(reference "R70")
 					(unit 1)
 				)
 			)
@@ -30529,7 +30477,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5537a5d0-0911-45fa-95c1-a4f905ebd8a4")
-		(property "Reference" "R39"
+		(property "Reference" "R38"
 			(at 286.24 318.77 0)
 			(effects
 				(font
@@ -30608,7 +30556,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R39")
+					(reference "R38")
 					(unit 1)
 				)
 			)
@@ -31584,7 +31532,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "587da778-4d32-4903-94a2-bfe63186c485")
-		(property "Reference" "R64"
+		(property "Reference" "R63"
 			(at 824.23 453.865 90)
 			(effects
 				(font
@@ -31663,7 +31611,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R64")
+					(reference "R63")
 					(unit 1)
 				)
 			)
@@ -32241,7 +32189,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5e9bec53-70a9-4198-88c9-5020cae688d0")
-		(property "Reference" "R56"
+		(property "Reference" "R55"
 			(at 113.52 367.03 0)
 			(effects
 				(font
@@ -32320,7 +32268,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R56")
+					(reference "R55")
 					(unit 1)
 				)
 			)
@@ -32715,7 +32663,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "61da589e-f932-40d7-be2d-1b10fcb52aa7")
-		(property "Reference" "R51"
+		(property "Reference" "R50"
 			(at 925.83 358.615 90)
 			(effects
 				(font
@@ -32794,7 +32742,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R51")
+					(reference "R50")
 					(unit 1)
 				)
 			)
@@ -33065,7 +33013,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "669ac66f-ec69-465a-9730-604c64230927")
-		(property "Reference" "R72"
+		(property "Reference" "R71"
 			(at 928.37 479.265 90)
 			(effects
 				(font
@@ -33144,7 +33092,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R72")
+					(reference "R71")
 					(unit 1)
 				)
 			)
@@ -34378,7 +34326,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6c4e11b2-c936-47e2-994c-6d5dcdf1b23e")
-		(property "Reference" "R37"
+		(property "Reference" "R36"
 			(at 395.46 229.87 0)
 			(effects
 				(font
@@ -34457,7 +34405,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R37")
+					(reference "R36")
 					(unit 1)
 				)
 			)
@@ -34630,7 +34578,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6d6ad3cd-927d-4913-8283-84638551adac")
-		(property "Reference" "R28"
+		(property "Reference" "R27"
 			(at 100.82 227.33 0)
 			(effects
 				(font
@@ -34709,7 +34657,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R28")
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -35788,7 +35736,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "72239853-e8be-4c5f-8abd-b2190dd0e6eb")
-		(property "Reference" "R27"
+		(property "Reference" "R26"
 			(at 822.18 153.67 0)
 			(effects
 				(font
@@ -35867,7 +35815,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R27")
+					(reference "R26")
 					(unit 1)
 				)
 			)
@@ -36234,7 +36182,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "73c39228-461c-4e14-b46d-873f6199af38")
-		(property "Reference" "R47"
+		(property "Reference" "R46"
 			(at 867.41 334.485 90)
 			(effects
 				(font
@@ -36313,7 +36261,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R47")
+					(reference "R46")
 					(unit 1)
 				)
 			)
@@ -36994,7 +36942,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "774b40b8-098c-42bb-9291-dc4f99d0c6e1")
-		(property "Reference" "R45"
+		(property "Reference" "R44"
 			(at 783.59 334.485 90)
 			(effects
 				(font
@@ -37073,7 +37021,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R45")
+					(reference "R44")
 					(unit 1)
 				)
 			)
@@ -37294,7 +37242,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "795d946a-8c1d-4c32-aa6c-845001bf2225")
-		(property "Reference" "R61"
+		(property "Reference" "R60"
 			(at 783.59 382.745 90)
 			(effects
 				(font
@@ -37373,7 +37321,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R61")
+					(reference "R60")
 					(unit 1)
 				)
 			)
@@ -37716,7 +37664,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7eb0f69e-51b7-4897-88f7-5de44d9d5cd8")
-		(property "Reference" "R74"
+		(property "Reference" "R73"
 			(at 1009.65 479.265 90)
 			(effects
 				(font
@@ -37795,7 +37743,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R74")
+					(reference "R73")
 					(unit 1)
 				)
 			)
@@ -38548,7 +38496,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8432068e-3126-474a-a432-30e7b0b8c1a3")
-		(property "Reference" "R34"
+		(property "Reference" "R33"
 			(at 358.92 229.87 0)
 			(effects
 				(font
@@ -38627,7 +38575,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R34")
+					(reference "R33")
 					(unit 1)
 				)
 			)
@@ -38736,7 +38684,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8507988d-e488-43eb-9860-f81f251bc11e")
-		(property "Reference" "R77"
+		(property "Reference" "R76"
 			(at 928.37 504.665 90)
 			(effects
 				(font
@@ -38815,7 +38763,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R77")
+					(reference "R76")
 					(unit 1)
 				)
 			)
@@ -39267,7 +39215,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "88b5007a-dd76-4ebe-8282-c37890b2987b")
-		(property "Reference" "R42"
+		(property "Reference" "R41"
 			(at 925.83 333.215 90)
 			(effects
 				(font
@@ -39346,7 +39294,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R42")
+					(reference "R41")
 					(unit 1)
 				)
 			)
@@ -39361,7 +39309,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "88cb952e-b170-401c-9ac7-29f8c8fc1987")
-		(property "Reference" "R67"
+		(property "Reference" "R66"
 			(at 969.01 456.405 90)
 			(effects
 				(font
@@ -39440,7 +39388,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R67")
+					(reference "R66")
 					(unit 1)
 				)
 			)
@@ -40265,7 +40213,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8fe44296-db44-4836-9c25-e2f3d0944a24")
-		(property "Reference" "R53"
+		(property "Reference" "R52"
 			(at 1007.11 358.615 90)
 			(effects
 				(font
@@ -40344,104 +40292,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R53")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_BJT:MMBT3904")
-		(at 302.26 119.38 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "90d2534d-e04d-45d7-94e6-81c68a0da601")
-		(property "Reference" "Q7"
-			(at 300.99 113.165 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MMBT3904"
-			(at 309.4 121.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
-			(at 302.26 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 302.26 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 302.26 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C20526"
-			(at 302.26 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC_status" "check"
-			(at 302.26 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "MMBT3904"
-			(at 302.26 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "effe257c-3334-41ec-8b90-df54fe7335ba")
-		)
-		(pin "3"
-			(uuid "72a82b94-ee8b-4623-9e69-ff7944389644")
-		)
-		(pin "2"
-			(uuid "f6c7b649-fb37-4289-b448-033d5dbbfedb")
-		)
-		(instances
-			(project "new_robot"
-				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "Q7")
+					(reference "R52")
 					(unit 1)
 				)
 			)
@@ -40836,7 +40687,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "9503fc17-6b8a-45ab-ae36-f497f17484a1")
-		(property "Reference" "R78"
+		(property "Reference" "R77"
 			(at 969.01 504.665 90)
 			(effects
 				(font
@@ -40915,7 +40766,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R78")
+					(reference "R77")
 					(unit 1)
 				)
 			)
@@ -40930,7 +40781,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "957f171e-415c-434c-9c2b-033f41147a76")
-		(property "Reference" "R73"
+		(property "Reference" "R72"
 			(at 969.01 479.265 90)
 			(effects
 				(font
@@ -41009,7 +40860,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R73")
+					(reference "R72")
 					(unit 1)
 				)
 			)
@@ -41528,7 +41379,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "972c7d3b-0d67-417f-a708-93f7b410dbaf")
-		(property "Reference" "R66"
+		(property "Reference" "R65"
 			(at 928.37 456.405 90)
 			(effects
 				(font
@@ -41607,7 +41458,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R66")
+					(reference "R65")
 					(unit 1)
 				)
 			)
@@ -41686,7 +41537,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "978a309f-41dd-416f-9082-1a6b73ad7c68")
-		(property "Reference" "R33"
+		(property "Reference" "R32"
 			(at 348.76 229.87 0)
 			(effects
 				(font
@@ -41765,7 +41616,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R33")
+					(reference "R32")
 					(unit 1)
 				)
 			)
@@ -41780,7 +41631,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "97bba8ca-c0a2-442e-bce3-b8e21b909979")
-		(property "Reference" "R44"
+		(property "Reference" "R43"
 			(at 1007.11 333.215 90)
 			(effects
 				(font
@@ -41859,7 +41710,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R44")
+					(reference "R43")
 					(unit 1)
 				)
 			)
@@ -42643,7 +42494,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "9db165cb-9239-41e3-b4c3-3b5fc6d35675")
-		(property "Reference" "R46"
+		(property "Reference" "R45"
 			(at 824.23 334.485 90)
 			(effects
 				(font
@@ -42722,7 +42573,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R46")
+					(reference "R45")
 					(unit 1)
 				)
 			)
@@ -43757,7 +43608,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a70a0621-3213-4ecc-a70e-19e4510f3f2f")
-		(property "Reference" "R43"
+		(property "Reference" "R42"
 			(at 966.47 333.215 90)
 			(effects
 				(font
@@ -43836,7 +43687,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R43")
+					(reference "R42")
 					(unit 1)
 				)
 			)
@@ -45216,7 +45067,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b0f5e92e-938d-4fad-8ac7-5a64a492c881")
-		(property "Reference" "R65"
+		(property "Reference" "R64"
 			(at 867.41 453.865 90)
 			(effects
 				(font
@@ -45295,7 +45146,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R65")
+					(reference "R64")
 					(unit 1)
 				)
 			)
@@ -47772,7 +47623,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "befbd11b-9c42-4433-be9c-30918146eebe")
-		(property "Reference" "R54"
+		(property "Reference" "R53"
 			(at 93.2 367.03 0)
 			(effects
 				(font
@@ -47851,7 +47702,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R54")
+					(reference "R53")
 					(unit 1)
 				)
 			)
@@ -47960,7 +47811,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c06ac599-de72-44cc-b852-696a79ad5e39")
-		(property "Reference" "R60"
+		(property "Reference" "R59"
 			(at 966.47 381.475 90)
 			(effects
 				(font
@@ -48039,7 +47890,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R60")
+					(reference "R59")
 					(unit 1)
 				)
 			)
@@ -48458,7 +48309,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c2ccb8c2-4f5d-4e78-a862-82075d2eb35b")
-		(property "Reference" "R41"
+		(property "Reference" "R40"
 			(at 306.56 318.77 0)
 			(effects
 				(font
@@ -48537,7 +48388,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R41")
+					(reference "R40")
 					(unit 1)
 				)
 			)
@@ -48710,7 +48561,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c55429e6-b307-4568-8754-a44299328135")
-		(property "Reference" "R70"
+		(property "Reference" "R69"
 			(at 824.23 479.265 90)
 			(effects
 				(font
@@ -48789,7 +48640,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R70")
+					(reference "R69")
 					(unit 1)
 				)
 			)
@@ -49914,7 +49765,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "cdcca22b-5c59-4bf7-94c9-51f0702bf971")
-		(property "Reference" "R57"
+		(property "Reference" "R56"
 			(at 123.68 367.03 0)
 			(effects
 				(font
@@ -49993,7 +49844,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R57")
+					(reference "R56")
 					(unit 1)
 				)
 			)
@@ -50008,7 +49859,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ce2fe1b9-1767-4746-9d72-c7684148c250")
-		(property "Reference" "R62"
+		(property "Reference" "R61"
 			(at 824.23 382.745 90)
 			(effects
 				(font
@@ -50087,7 +49938,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R62")
+					(reference "R61")
 					(unit 1)
 				)
 			)
@@ -50642,7 +50493,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d06b7bf2-bb40-4234-86c6-628574c45c7e")
-		(property "Reference" "R55"
+		(property "Reference" "R54"
 			(at 103.36 367.03 0)
 			(effects
 				(font
@@ -50721,7 +50572,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R55")
+					(reference "R54")
 					(unit 1)
 				)
 			)
@@ -51684,7 +51535,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d561af09-23d3-4251-9f31-5a2c28eb8207")
-		(property "Reference" "R36"
+		(property "Reference" "R35"
 			(at 385.3 229.87 0)
 			(effects
 				(font
@@ -51763,7 +51614,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R36")
+					(reference "R35")
 					(unit 1)
 				)
 			)
@@ -52578,7 +52429,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "dba59587-420b-48c2-a21d-2a136ad9a869")
-		(property "Reference" "R52"
+		(property "Reference" "R51"
 			(at 966.47 358.615 90)
 			(effects
 				(font
@@ -52657,7 +52508,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R52")
+					(reference "R51")
 					(unit 1)
 				)
 			)
@@ -54315,7 +54166,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e7c81538-a5fc-4070-bbaa-e182bd395822")
-		(property "Reference" "R59"
+		(property "Reference" "R58"
 			(at 925.83 381.475 90)
 			(effects
 				(font
@@ -54394,7 +54245,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R59")
+					(reference "R58")
 					(unit 1)
 				)
 			)
@@ -54503,7 +54354,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e7f507f3-a5ff-455c-b172-fbe8879ef578")
-		(property "Reference" "R32"
+		(property "Reference" "R31"
 			(at 141.46 227.33 0)
 			(effects
 				(font
@@ -54582,7 +54433,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R32")
+					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -54869,100 +54720,6 @@
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C46")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 262.89 147.32 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "eb2b1150-e9fc-458b-b2c3-0a15fb09bdcb")
-		(property "Reference" "R26"
-			(at 262.89 150.655 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 268.8 149.32 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 262.89 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 262.89 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 262.89 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C2930231"
-			(at 262.89 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC_status" "ok"
-			(at 262.89 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "FRC0805J103TS, in stock"
-			(at 262.89 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "eb5d6fb7-2f07-44cc-9817-6293d698703d")
-		)
-		(pin "2"
-			(uuid "4ca8c607-72de-4d8a-9576-e4c990b15455")
-		)
-		(instances
-			(project "new_robot"
-				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R26")
 					(unit 1)
 				)
 			)
@@ -55714,7 +55471,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f1f1c522-b648-41df-8d50-ef58489842ed")
-		(property "Reference" "R31"
+		(property "Reference" "R30"
 			(at 131.3 227.33 0)
 			(effects
 				(font
@@ -55793,7 +55550,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R31")
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -56346,7 +56103,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f398c366-2368-4d21-9ade-6a31b607c7ce")
-		(property "Reference" "R63"
+		(property "Reference" "R62"
 			(at 783.59 453.865 90)
 			(effects
 				(font
@@ -56425,7 +56182,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R63")
+					(reference "R62")
 					(unit 1)
 				)
 			)
@@ -56440,7 +56197,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f406dfe4-97f8-451a-bee4-5f129be9e6fa")
-		(property "Reference" "R75"
+		(property "Reference" "R74"
 			(at 783.59 502.125 90)
 			(effects
 				(font
@@ -56519,7 +56276,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R75")
+					(reference "R74")
 					(unit 1)
 				)
 			)
@@ -56534,7 +56291,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f52b57ce-fa5d-47a4-a6b5-af0c0fc72273")
-		(property "Reference" "R68"
+		(property "Reference" "R67"
 			(at 1009.65 456.405 90)
 			(effects
 				(font
@@ -56613,7 +56370,7 @@
 		(instances
 			(project "new_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "R68")
+					(reference "R67")
 					(unit 1)
 				)
 			)
@@ -56714,8 +56471,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 35.56 381 270)
+		(lib_id "power:+3V3")
+		(at 35.56 381 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -56731,7 +56488,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "+3V3"
 			(at 28.16 381 90)
 			(effects
 				(font
