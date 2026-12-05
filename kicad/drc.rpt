@@ -1,5 +1,5 @@
 ** Drc report for new_robot.kicad_pcb **
-** Created on 2026-12-05T12:15:01+0100 **
+** Created on 2026-12-05T12:19:29+0100 **
 ** Report includes: Errors, Warnings, Exclusions **
 
 ** Found 115 DRC violations **
@@ -1010,8 +1010,8 @@
     @(103,5575 mm, 91,1239 mm): PTH pad 2 [VSYS] of D17
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(97,9025 mm, 174,4950 mm): Pad 1 [VSYS] of C44 on B.Cu
     @(97,9025 mm, 174,4950 mm): Pad 1 [VSYS] of C36 on F.Cu
+    @(97,9025 mm, 174,4950 mm): Pad 1 [VSYS] of C44 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(97,9025 mm, 174,4950 mm): Pad 1 [VSYS] of C44 on B.Cu
@@ -1127,7 +1127,7 @@
 [unconnected_items]: Missing connection between items
     Local override; error
     @(149,1111 mm, 87,9125 mm): PTH pad 2 [VSYS] of D16
-    @(155,9025 mm, 88,4950 mm): Pad 1 [VSYS] of C43 on B.Cu
+    @(155,9025 mm, 88,4950 mm): Pad 1 [VSYS] of C46 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(149,1111 mm, 173,9125 mm): PTH pad 2 [VSYS] of D36
@@ -1143,15 +1143,15 @@
 [unconnected_items]: Missing connection between items
     Local override; error
     @(154,6692 mm, 92,0959 mm): PTH pad 2 [VSYS] of D15
-    @(155,9025 mm, 88,4950 mm): Pad 1 [VSYS] of C43 on B.Cu
+    @(155,9025 mm, 88,4950 mm): Pad 1 [VSYS] of C46 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(154,6692 mm, 178,0959 mm): PTH pad 2 [VSYS] of D35
     @(149,1111 mm, 173,9125 mm): PTH pad 2 [VSYS] of D36
 [unconnected_items]: Missing connection between items
     Local override; error
-    @(155,9025 mm, 88,4950 mm): Pad 1 [VSYS] of C43 on B.Cu
     @(155,9025 mm, 88,4950 mm): Pad 1 [VSYS] of C46 on F.Cu
+    @(155,9025 mm, 88,4950 mm): Pad 1 [VSYS] of C43 on B.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(158,6900 mm, 117,3600 mm): Pad 2 [VSYS] of U14 on F.Cu
@@ -1195,7 +1195,7 @@
 [unconnected_items]: Missing connection between items
     Local override; error
     @(161,5575 mm, 91,1239 mm): PTH pad 2 [VSYS] of D14
-    @(155,9025 mm, 88,4950 mm): Pad 1 [VSYS] of C43 on B.Cu
+    @(155,9025 mm, 88,4950 mm): Pad 1 [VSYS] of C46 on F.Cu
 [unconnected_items]: Missing connection between items
     Local override; error
     @(161,5575 mm, 91,1239 mm): PTH pad 2 [VSYS] of D14

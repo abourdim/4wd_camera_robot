@@ -54346,6 +54346,90 @@
 		(layer "Edge.Cuts")
 		(uuid "a690c37a-4c69-416e-a691-dcabea9f29d2")
 	)
+	(gr_arc
+		(start 114 84)
+		(mid 114.292893 83.292893)
+		(end 115 83)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "022f74b7-31e2-46b2-8cca-644388eb1504")
+	)
+	(gr_line
+		(start 114 93)
+		(end 114 84)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "72f8877e-018d-413d-9e5b-eed5db2dc49a")
+	)
+	(gr_line
+		(start 115 83)
+		(end 141 83)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "815935a0-9d6e-4364-9cdc-73b0427a273e")
+	)
+	(gr_arc
+		(start 115 94)
+		(mid 114.292893 93.707107)
+		(end 114 93)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "f61216c4-120a-4da6-aef0-3da160ca6496")
+	)
+	(gr_arc
+		(start 141 83)
+		(mid 141.707107 83.292893)
+		(end 142 84)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "d7f065bb-b920-441a-a9fe-cfc5c053d487")
+	)
+	(gr_line
+		(start 141 94)
+		(end 115 94)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "65b883ce-3575-47e7-8ad4-2935bb71f94d")
+	)
+	(gr_line
+		(start 142 84)
+		(end 142 93)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "2f11aff4-1ce3-4075-9f3e-750a65fdeeb1")
+	)
+	(gr_arc
+		(start 142 93)
+		(mid 141.707107 93.707107)
+		(end 141 94)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "df4651f2-8880-41d9-a4d8-ab5f45f7b887")
+	)
 	(gr_text "ANTENNA KEEP-OUT"
 		(at 142 125.5 0)
 		(layer "Cmts.User")
