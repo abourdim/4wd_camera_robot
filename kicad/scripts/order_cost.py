@@ -217,6 +217,18 @@ def main():
             ('Per robot, everything', lambda q: rng((q['lo'] / q['n'], q['hi'] / q['n'])), 1),
             ('Per board, JLCPCB order only', lambda q: rng((q['jlc_lo'] / q['n'], q['jlc_hi'] / q['n'])), 0),
         ])
+    mid = lambda t: (t[0] + t[1]) / 2
+    def unit_cells(q):
+        n = q['n']
+        board = mid((q['jlc_lo'], q['jlc_hi'])) / n
+        tot = mid((q['lo'], q['hi'])) / n
+        return [str(n), money(board), money(q['pl'] / n), money(q['mo'] / n),
+                '<strong>%s</strong>' % money(tot), money(tot * (1 + VAT)),
+                '%s – %s' % (money(q['lo'] / n), money(q['hi'] / n))]
+    utable = ('<tr><th>Robots ordered</th><th>Board, assembled by JLCPCB<br>(PCB, assembly, parts, shipping)</th>'
+              '<th>Parts you solder</th><th>Modules, motors, battery</th><th>Price of one robot</th>'
+              '<th>With {:.0f} % VAT</th><th>Range (estimates)</th></tr>'.format(VAT * 100)
+              + ''.join(tr(unit_cells(q)) for q in qrows))
     short_li = ''.join('<li>%s %s (%s): %d needed for %d boards, %d in stock</li>' % (
         E(' '.join(x['refs'])), E(x['r']['Value']), x['code'], len(x['refs']) * nmax, nmax,
         (x['j'] or {}).get('stock', 0) if x in jlc_lines else (x['l'] or {}).get('stock', 0)) for x in short) or '<li>none</li>'
@@ -237,7 +249,16 @@ th{background:#f1efe8}tr.warn td{background:#fdecea}tr.total td{font-weight:600;
 <code>kicad/scripts/order_cost.py</code>; run it again for fresh prices. Plan: <strong>{PCBS} boards, {ASSEMBLED} assembled</strong>
 by JLCPCB Economic PCBA (top side only); bottom-side SMD parts, through-hole parts and modules are hand-soldered.</p>
 
-<h2>Cost by quantity</h2>
+<h2>Price of one robot</h2>
+<p>What a single robot costs, depending on how many you order. Every board is assembled by JLCPCB; you solder the
+through-hole and bottom-side parts and plug in the modules. Prices in US dollars without VAT unless stated; the
+"With VAT" column is what you pay in France.</p>
+<table>{utable}</table>
+<p>The bare PCB and shipping prices are estimates, so each price uses the middle of its range; the last column shows the
+full range. Ordering more spreads JLCPCB's fixed fees (setup, stencil, {len(ext_fee_lines)} Extended part types,
+{money(SETUP + STENCIL + EXT_FEE * len(ext_fee_lines) + CONFIRM)} per order) over more boards.</p>
+
+<h2>Total per order</h2>
 <p>Every board assembled by JLCPCB Economic PCBA (top side). Volume price breaks from JLCPCB and LCSC are applied per
 quantity; the setup, stencil and Extended-part fees are paid once per order, so the cost per board falls quickly.
 VAT (20 %) is not included.</p>

@@ -348,7 +348,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -776,7 +776,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -943,7 +943,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C386085"
+		(property "LCSC" "C15850"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -968,7 +968,7 @@
 				)
 			)
 		)
-		(property "MPN" "TMK212BBJ106KG-T 25 V, in stock"
+		(property "MPN" "CL21A106KAYNNNE 10 µF 25 V X5R (JLC Basic)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1122,7 +1122,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -1147,7 +1147,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2343,7 +2343,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C22373928"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -2355,7 +2355,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2368,7 +2368,7 @@
 				)
 			)
 		)
-		(property "MPN" "1x4 right-angle female header"
+		(property "MPN" "HC-PM254-8.5H-1x4PW 1x4 2.54 mm right-angle female header"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3119,7 +3119,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3298,7 +3298,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3920,7 +3920,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4266,7 +4266,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4292,7 +4292,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4695,7 +4695,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4720,7 +4720,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5135,7 +5135,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6318,7 +6318,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6485,7 +6485,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6510,7 +6510,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6664,7 +6664,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6689,7 +6689,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7262,7 +7262,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7732,7 +7732,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C386085"
+		(property "LCSC" "C15850"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -7757,7 +7757,7 @@
 				)
 			)
 		)
-		(property "MPN" "TMK212BBJ106KG-T 25 V, in stock"
+		(property "MPN" "CL21A106KAYNNNE 10 µF 25 V X5R (JLC Basic)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8520,7 +8520,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -8545,7 +8545,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8961,7 +8961,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8986,7 +8986,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9140,7 +9140,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C7496832"
+		(property "LCSC" "C2297"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9165,7 +9165,7 @@
 				)
 			)
 		)
-		(property "MPN" "green 0805, in stock"
+		(property "MPN" "KT-0805G green 0805 (JLC Basic)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9382,7 +9382,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10269,7 +10269,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -10294,7 +10294,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10709,7 +10709,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10888,7 +10888,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11316,7 +11316,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11853,7 +11853,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12020,7 +12020,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C386085"
+		(property "LCSC" "C15850"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12045,7 +12045,7 @@
 				)
 			)
 		)
-		(property "MPN" "TMK212BBJ106KG-T 25 V, in stock"
+		(property "MPN" "CL21A106KAYNNNE 10 µF 25 V X5R (JLC Basic)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12199,7 +12199,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C22436147"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12212,7 +12212,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12225,7 +12225,7 @@
 				)
 			)
 		)
-		(property "MPN" "1x6 2.54 mm right-angle female header; VL53L1X module bought separately"
+		(property "MPN" "HC-PM254-8.5H-1x6PW 1x6 2.54 mm right-angle female header; VL53L1X module bought separately"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13131,7 +13131,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13975,7 +13975,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14000,7 +14000,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14154,7 +14154,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -14179,7 +14179,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14334,7 +14334,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2337"
+		(property "LCSC" "C57369"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14346,7 +14346,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14359,7 +14359,7 @@
 				)
 			)
 		)
-		(property "MPN" "2.54 mm male header, cut from a 1x40 strip"
+		(property "MPN" "2.54-1*10P male header 1x10 (exact length, no cutting)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14684,7 +14684,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C386085"
+		(property "LCSC" "C15850"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14709,7 +14709,7 @@
 				)
 			)
 		)
-		(property "MPN" "TMK212BBJ106KG-T 25 V, in stock"
+		(property "MPN" "CL21A106KAYNNNE 10 µF 25 V X5R (JLC Basic)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16653,7 +16653,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17281,7 +17281,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -17306,7 +17306,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17709,7 +17709,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -17734,7 +17734,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18149,7 +18149,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19060,7 +19060,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19086,7 +19086,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19252,7 +19252,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19419,7 +19419,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19444,7 +19444,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19610,7 +19610,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20092,7 +20092,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21112,7 +21112,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C386085"
+		(property "LCSC" "C15850"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21137,7 +21137,7 @@
 				)
 			)
 		)
-		(property "MPN" "TMK212BBJ106KG-T 25 V, in stock"
+		(property "MPN" "CL21A106KAYNNNE 10 µF 25 V X5R (JLC Basic)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21303,7 +21303,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22098,7 +22098,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22929,7 +22929,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -22954,7 +22954,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23108,7 +23108,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -23133,7 +23133,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23811,7 +23811,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23836,7 +23836,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23990,7 +23990,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -24015,7 +24015,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -24392,7 +24392,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -24660,7 +24660,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -24685,7 +24685,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -24851,7 +24851,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25535,7 +25535,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -25560,7 +25560,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25714,7 +25714,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C386085"
+		(property "LCSC" "C15850"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -25739,7 +25739,7 @@
 				)
 			)
 		)
-		(property "MPN" "TMK212BBJ106KG-T 25 V, in stock"
+		(property "MPN" "CL21A106KAYNNNE 10 µF 25 V X5R (JLC Basic)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25894,7 +25894,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C95781"
+		(property "LCSC" "C17513"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -25919,7 +25919,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805FR-071KL, in stock"
+		(property "MPN" "0805W8F1001T5E 1k 1 % (JLC Basic)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26073,7 +26073,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -26098,7 +26098,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26266,7 +26266,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26279,7 +26279,7 @@
 				)
 			)
 		)
-		(property "MPN" "DEALON TC-1212DR-9.5H 12x12 THT (option A)"
+		(property "MPN" "DEALON TC-1212DR-9.5H 12x12 THT (option A, not fitted by default)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26295,7 +26295,7 @@
 		(path "/5ef66287-386f-4650-949d-dca9e2869bf0")
 		(sheetname "/")
 		(sheetfile "4wd_camera_robot.kicad_sch")
-		(attr through_hole)
+		(attr through_hole dnp)
 		(fp_line
 			(start 0.1 -3.65)
 			(end 12.4 -3.65)
@@ -26848,7 +26848,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27027,7 +27027,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27206,7 +27206,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27385,7 +27385,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27552,7 +27552,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C386085"
+		(property "LCSC" "C15850"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -27577,7 +27577,7 @@
 				)
 			)
 		)
-		(property "MPN" "TMK212BBJ106KG-T 25 V, in stock"
+		(property "MPN" "CL21A106KAYNNNE 10 µF 25 V X5R (JLC Basic)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27731,7 +27731,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -27756,7 +27756,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28226,7 +28226,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28405,7 +28405,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28821,7 +28821,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -28846,7 +28846,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29274,7 +29274,7 @@
 				)
 			)
 		)
-		(property "MPN" "S2B-PH-K-S, in stock; fit instead of BT1"
+		(property "MPN" "S2B-PH-K-S; LiPo option, not fitted by default (BT1 fitted)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29291,7 +29291,7 @@
 		(path "/fa06eb58-1223-40f3-bd31-1c268ea8cc36")
 		(sheetname "/")
 		(sheetfile "4wd_camera_robot.kicad_sch")
-		(attr through_hole)
+		(attr through_hole dnp)
 		(fp_line
 			(start -2.06 -1.46)
 			(end -2.06 6.36)
@@ -29953,7 +29953,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -29978,7 +29978,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30132,7 +30132,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C95781"
+		(property "LCSC" "C17513"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -30157,7 +30157,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805FR-071KL, in stock"
+		(property "MPN" "0805W8F1001T5E 1k 1 % (JLC Basic)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31056,7 +31056,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31223,7 +31223,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -31248,7 +31248,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31402,7 +31402,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -31427,7 +31427,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31593,7 +31593,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31939,7 +31939,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -31964,7 +31964,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32118,7 +32118,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -32143,7 +32143,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32795,7 +32795,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C386085"
+		(property "LCSC" "C15850"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -32820,7 +32820,7 @@
 				)
 			)
 		)
-		(property "MPN" "TMK212BBJ106KG-T 25 V, in stock"
+		(property "MPN" "CL21A106KAYNNNE 10 µF 25 V X5R (JLC Basic)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33236,7 +33236,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -33261,7 +33261,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33415,7 +33415,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -33440,7 +33440,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33856,7 +33856,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34203,7 +34203,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C344178"
+		(property "LCSC" "C28323"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -34228,7 +34228,7 @@
 				)
 			)
 		)
-		(property "MPN" "TCC0805X7R105K500DTS, in stock"
+		(property "MPN" "CL21B105KBFNNNE 1 µF 50 V X7R (JLC Basic)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34383,7 +34383,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C7496834"
+		(property "LCSC" "C84256"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -34408,7 +34408,7 @@
 				)
 			)
 		)
-		(property "MPN" "red 0805, in stock"
+		(property "MPN" "NCD0805R1 red 0805 (JLC Basic)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34625,7 +34625,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34804,7 +34804,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34971,7 +34971,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C27438"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -34983,7 +34983,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34996,7 +34996,7 @@
 				)
 			)
 		)
-		(property "MPN" "1x8 2.54 mm female header; GY-521 module bought separately"
+		(property "MPN" "2.54-1*8P female header 1x8 vertical; GY-521 module bought separately"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35339,7 +35339,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -35364,7 +35364,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35767,7 +35767,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -35792,7 +35792,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35946,7 +35946,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -35971,7 +35971,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36125,7 +36125,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -36150,7 +36150,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -36965,7 +36965,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C386085"
+		(property "LCSC" "C15850"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -36990,7 +36990,7 @@
 				)
 			)
 		)
-		(property "MPN" "TMK212BBJ106KG-T 25 V, in stock"
+		(property "MPN" "CL21A106KAYNNNE 10 µF 25 V X5R (JLC Basic)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -37877,7 +37877,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -37902,7 +37902,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -38068,7 +38068,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -38833,7 +38833,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -38858,7 +38858,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -39273,7 +39273,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -39440,7 +39440,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -39465,7 +39465,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -39881,7 +39881,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -40228,7 +40228,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -40253,7 +40253,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -40407,7 +40407,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -40432,7 +40432,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -40586,7 +40586,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C95781"
+		(property "LCSC" "C17513"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -40611,7 +40611,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805FR-071KL, in stock"
+		(property "MPN" "0805W8F1001T5E 1k 1 % (JLC Basic)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -40765,7 +40765,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -40790,7 +40790,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -41164,7 +41164,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C95781"
+		(property "LCSC" "C17513"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -41189,7 +41189,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805FR-071KL, in stock"
+		(property "MPN" "0805W8F1001T5E 1k 1 % (JLC Basic)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -41604,7 +41604,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -41950,7 +41950,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -41975,7 +41975,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -42655,7 +42655,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -42680,7 +42680,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -42834,7 +42834,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -42859,7 +42859,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -43013,7 +43013,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -43038,7 +43038,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -43192,7 +43192,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -43217,7 +43217,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -44877,7 +44877,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -45044,7 +45044,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -45069,7 +45069,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -45237,7 +45237,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -45894,7 +45894,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -46061,7 +46061,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -46086,7 +46086,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -46240,7 +46240,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -46265,7 +46265,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -47111,7 +47111,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -47136,7 +47136,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -47290,7 +47290,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C22373928"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -47302,7 +47302,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -47315,7 +47315,7 @@
 				)
 			)
 		)
-		(property "MPN" "1x4 right-angle female header"
+		(property "MPN" "HC-PM254-8.5H-1x4PW 1x4 2.54 mm right-angle female header"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49318,7 +49318,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49681,7 +49681,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49848,7 +49848,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -49873,7 +49873,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -50649,7 +50649,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -50828,7 +50828,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -51007,7 +51007,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -51436,7 +51436,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -51461,7 +51461,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -51902,7 +51902,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -51929,7 +51929,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -52089,7 +52089,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -52116,7 +52116,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -52289,7 +52289,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "out of stock"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -52303,7 +52303,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "MPD BH-18650-PC holder (LCSC often out of stock)"
+		(property "MPN" "MPD BH-18650-PC holder: out of stock at LCSC (Dec 2026), buy elsewhere (Mouser, Digikey, AliExpress)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -52528,7 +52528,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -52555,7 +52555,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -52715,7 +52715,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 0 0 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -52742,7 +52742,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
