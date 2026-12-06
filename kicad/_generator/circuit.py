@@ -7,8 +7,8 @@ C0805 = 'Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder'
 L0805 = 'LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder'
 SOT23 = 'Package_TO_SOT_SMD:SOT-23_Handsoldering'
 SOT236 = 'Package_TO_SOT_SMD:SOT-23-6_Handsoldering'
-SOD123 = '4_wd_robot:D_SOD-123_HandSolder'
-NR = '4_wd_robot:'
+SOD123 = '4wd_camera_robot:D_SOD-123_HandSolder'
+NR = '4wd_camera_robot:'
 
 # LCSC numbers. 'ok' = checked (stock lists of the earlier boards, or LCSC/JLCPCB listing);
 # 'check' = proposed, confirm on LCSC before ordering.
@@ -213,7 +213,7 @@ OLED_FP = 'Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Horizontal'
 # Module stands upright in front of the board, header at the bottom (picture turned 180 deg in firmware).
 # Seen from the front: SDA SCL VCC GND left to right, so socket pin 1 (robot's right end of each socket) is SDA.
 # I2C switch: both OLEDs keep the factory address 0x3C, one per channel
-P('U21', '4_wd_robot:PCA9546APW', 'PCA9546APW', NR + 'TSSOP-16_4.4x5mm_P0.65mm_HandSolder', ('C149507', 'ok', 'PCA9546APW,118 (NXP), I2C switch at 0x70'),
+P('U21', '4wd_camera_robot:PCA9546APW', 'PCA9546APW', NR + 'TSSOP-16_4.4x5mm_P0.65mm_HandSolder', ('C149507', 'ok', 'PCA9546APW,118 (NXP), I2C switch at 0x70'),
   {'1': 'GND', '2': 'GND', '13': 'GND', '3': 'MUX_RST_N', '8': 'GND', '16': '+3V3', '14': 'SCL', '15': 'SDA',
    '4': 'OLED_L_SDA', '5': 'OLED_L_SCL', '6': 'OLED_R_SDA', '7': 'OLED_R_SCL'}, 'mux', note='channels 2 and 3 spare')
 C('100nF', '+3V3', 'GND', 'mux')
@@ -264,7 +264,7 @@ for i, (m, side) in enumerate(chain):
     pins = {'1': 'VSYS', '3': 'GND', '4': din}
     if dout:
         pins['2'] = dout
-    P('D%d' % (40 + i), '4_wd_robot:NeoPixel_5050', 'XL-5050RGBC-2812B', NR + 'led_tx1812cxa_5050_hand_soldering',
+    P('D%d' % (40 + i), '4wd_camera_robot:NeoPixel_5050', 'XL-5050RGBC-2812B', NR + 'led_tx1812cxa_5050_hand_soldering',
       ('C2843785', 'ok', 'XL-5050RGBC-2812B'), pins, 'ring' + m, ringpos='c' if side == 'F' else 'bc')
     C('100nF', 'VSYS', 'GND', 'ring' + m, ringpos='cap' if side == 'F' else 'bcap')
     din = dout
@@ -291,7 +291,7 @@ for i, s in enumerate('LCR'):
 FET('N', 'IR_K', 'IR_EN', 'GND', 'bar_ir', board='bar', note='IR emitter switch')
 R('100k', 'IR_EN', 'GND', 'bar_ir', board='bar')
 for i in range(5):
-    P('U%d' % (16 + i), '4_wd_robot:TCRT5000', 'TCRT5000', 'OptoDevice:Vishay_TCRT5000', ('C2984661', 'ok', 'Vishay TCRT5000'),
+    P('U%d' % (16 + i), '4wd_camera_robot:TCRT5000', 'TCRT5000', 'OptoDevice:Vishay_TCRT5000', ('C2984661', 'ok', 'Vishay TCRT5000'),
       {'3': 'IR_A%d' % (i + 1), '4': 'IR_K', '1': '+3V3', '2': 'FLOOR%d' % (i + 1)}, 'floor', board='bar', floorpos=i)
     R('100R', '+3V3', 'IR_A%d' % (i + 1), 'floor%d' % i, board='bar')
     R('10k', 'FLOOR%d' % (i + 1), 'GND', 'floor%d' % i, board='bar')

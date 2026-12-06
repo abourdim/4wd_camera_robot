@@ -371,7 +371,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/dba59587-420b-48c2-a21d-2a136ad9a869")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -550,7 +550,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/4db6b281-df34-4ba9-9149-6050c40fa995")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 1.08)
@@ -799,7 +799,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/3e644f8d-2153-4107-9ab2-ab2d4a567f03")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -978,7 +978,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/f6bce9ac-9c8a-4d94-ba8a-6816a4f0d5e1")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -1157,7 +1157,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/2dd4f0b9-7462-41c9-b035-b2d320548af6")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -1336,7 +1336,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/d05630db-2a4c-4bcb-998f-de2036ef0e77")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -1492,7 +1492,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:D_SOD-123_HandSolder"
+	(footprint "4wd_camera_robot:D_SOD-123_HandSolder"
 		(layer "F.Cu")
 		(uuid "09258cd3-f08b-4d1c-9e15-02a52c1b008a")
 		(at 144.61 162.125 90)
@@ -1587,7 +1587,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/82449aec-4c79-48b7-b448-d291ddc67a60")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.36 -1)
@@ -1867,7 +1867,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/beab823c-b04d-4747-8492-0a90136dc0fb")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.38 -1.38)
@@ -2129,7 +2129,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/d8df719b-d2b2-4662-a58b-666d8199f536")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -2378,7 +2378,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/fd756dfc-4cef-4d40-8a4f-5872b9420795")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -10.09 8.95)
@@ -3142,7 +3142,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/669ac66f-ec69-465a-9730-604c64230927")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -3321,7 +3321,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/f52b57ce-fa5d-47a4-a6b5-af0c0fc72273")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -3407,7 +3407,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:TSSOP-16_4.4x5mm_P0.65mm_HandSolder"
+	(footprint "4wd_camera_robot:TSSOP-16_4.4x5mm_P0.65mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "19db8a9a-795d-4bcb-95d4-4d9d8c22334f")
 		(at 107.945 149.1225 90)
@@ -3500,7 +3500,7 @@
 		(property ki_fp_filters "TSSOP*4.4x5mm*P0.65mm*")
 		(path "/7f1ec536-4248-4e5b-8bc1-b887b87e6d4b")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.31 -2.735)
@@ -3943,7 +3943,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/befbd11b-9c42-4433-be9c-30918146eebe")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -4122,7 +4122,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/aaff1bd7-2eac-4cfd-89ec-261bb8ae03eb")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -4302,7 +4302,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b4efc61b-0d2b-486f-a186-0c88bc45a351")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -4481,7 +4481,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/d832a3c4-5a29-4b22-9425-a7a7e4265bc3")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 1.08)
@@ -4730,7 +4730,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/7700573a-d3e3-45b6-8a09-a1f13c7987a7")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -4909,7 +4909,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/4a188050-4c33-4e0f-878f-15dfe8a31cf8")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -5158,7 +5158,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/6926cce3-14da-4790-b41c-4ae69891bab7")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -5244,7 +5244,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:SW_SPST_Omron_B3FS-100xP_HandSolder"
+	(footprint "4wd_camera_robot:SW_SPST_Omron_B3FS-100xP_HandSolder"
 		(layer "F.Cu")
 		(uuid "219db355-efc0-4b43-b646-f06b64cd7bfa")
 		(at 145.06 133.31)
@@ -5338,7 +5338,7 @@
 		)
 		(path "/c40a0fe8-aee9-4e5d-8ab1-ca2a35732d98")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -5.1 -3.3)
@@ -5621,7 +5621,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:SK12D07VG4"
+	(footprint "4wd_camera_robot:SK12D07VG4"
 		(layer "F.Cu")
 		(uuid "2245c0a8-0766-463c-b734-9ff4fd06c680")
 		(at 154.64 187.295)
@@ -5711,7 +5711,7 @@
 		)
 		(path "/1d5bb32c-e7a8-4920-a18a-cb2f4da2ec42")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -4.4 -2.2)
@@ -5983,7 +5983,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d3778734-1f02-417f-b7cb-ae3fe202505f")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -6162,7 +6162,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/126bfa74-8f71-44f5-bfd9-fb9ab99f3711")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -6341,7 +6341,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b0f5e92e-938d-4fad-8ac7-5a64a492c881")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -6520,7 +6520,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/2cd8156b-56e4-4d9b-b059-6d3df30d4baf")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -6699,7 +6699,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/43c11719-684e-4c8c-8057-f0adcb99bfdc")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -6785,7 +6785,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:ESP32-CAM"
+	(footprint "4wd_camera_robot:ESP32-CAM"
 		(layer "F.Cu")
 		(uuid "279e879a-263a-4b93-ac2d-b2d494b9e49f")
 		(at 139.43 102.33 180)
@@ -6876,7 +6876,7 @@
 		)
 		(path "/6895fdb2-0559-4501-9b0d-3141f53a15c2")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 24.93 17.64)
@@ -7285,7 +7285,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/a70a0621-3213-4ecc-a70e-19e4510f3f2f")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -7466,7 +7466,7 @@
 		(property ki_fp_filters "SOT?23*")
 		(path "/1a83503b-ec43-4e8c-a2ef-2d2b3710b72e")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0.76 1.58)
@@ -7767,7 +7767,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/6b0eb266-fc05-4169-ace0-0eb9dc9a450e")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -7853,7 +7853,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:SW_ROCPU_DS037-01C_THT_Horizontal"
+	(footprint "4wd_camera_robot:SW_ROCPU_DS037-01C_THT_Horizontal"
 		(layer "F.Cu")
 		(uuid "2e5957ea-7d0f-4596-9ef1-d4c1ac0cd8b9")
 		(at 164.94 71.095 180)
@@ -7945,7 +7945,7 @@
 		)
 		(path "/677f1403-1e2a-4ae2-9a94-d0906aa38486")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 4.21 1.14)
@@ -8187,7 +8187,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:led_tx1812cxa_5050_hand_soldering"
+	(footprint "4wd_camera_robot:led_tx1812cxa_5050_hand_soldering"
 		(layer "F.Cu")
 		(uuid "30010794-dcfc-44b5-91a6-6ad5f9e61cb4")
 		(at 98.99 83.295)
@@ -8279,7 +8279,7 @@
 		)
 		(path "/5609c591-f677-4fc7-8f37-d154dfae9a66")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -1.49 -2.75)
@@ -8555,7 +8555,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/5537a5d0-0911-45fa-95c1-a4f905ebd8a4")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -8734,7 +8734,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/fb1d6683-e7c4-4899-99fe-294db0bfbec4")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.38 -1.38)
@@ -8996,7 +8996,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b3a17e6b-566f-46ba-9e19-6ad89338c4c7")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -9175,7 +9175,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/4e8a2b6e-a08d-4383-aa09-814ed4c4604c")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 1 -0.96)
@@ -9405,7 +9405,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/957f171e-415c-434c-9c2b-033f41147a76")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -9584,7 +9584,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/d4a26d04-09d0-49d7-a62b-dacc15a320c2")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 1.08)
@@ -9833,7 +9833,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/1e1b26d6-04a5-4b64-a8c8-357d6ae36733")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -9989,7 +9989,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:so-8_HandSolder"
+	(footprint "4wd_camera_robot:so-8_HandSolder"
 		(layer "F.Cu")
 		(uuid "3a208842-3aa5-4a63-81ff-47727a6d61fd")
 		(at 163.014 136.935 -90)
@@ -10080,7 +10080,7 @@
 		)
 		(path "/b196b390-0fb0-4a53-abe3-692e750c6847")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.413 -1.9455)
@@ -10304,7 +10304,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/d495e9b2-db58-43b8-bebd-166f6d84e0f8")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -10483,7 +10483,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/6d030525-0612-4c6c-a5a7-656d71ec2f58")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 1.08)
@@ -10732,7 +10732,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/8fe44296-db44-4836-9c25-e2f3d0944a24")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -10911,7 +10911,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/88b5007a-dd76-4ebe-8282-c37890b2987b")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -11090,7 +11090,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/1d032562-12d1-4add-93af-730473267f0a")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 1.08)
@@ -11339,7 +11339,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/160316ac-e2c1-444c-946f-2ca0fd18b6b8")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -11425,7 +11425,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:ESOP-8_EP_HandSolder"
+	(footprint "4wd_camera_robot:ESOP-8_EP_HandSolder"
 		(layer "F.Cu")
 		(uuid "4052466b-acf0-4f1c-92f9-ab0b0ff711e9")
 		(at 117.125 162.96)
@@ -11518,7 +11518,7 @@
 		(property ki_fp_filters "*SO*3.9x4.*P1.27mm*EP2.4*x3.3*mm*")
 		(path "/5ded34c0-695d-41d7-b280-800f1f9867ad")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.06 -2.56)
@@ -11876,7 +11876,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/5e9bec53-70a9-4198-88c9-5020cae688d0")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -12055,7 +12055,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b415a4d9-d132-4016-8087-3ee48af9db5c")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -12248,7 +12248,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/373ffe8c-9de9-40b5-8cd6-686fb9623234")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -10.09 14.03)
@@ -13154,7 +13154,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/587da778-4d32-4903-94a2-bfe63186c485")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -13333,7 +13333,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/ccc52d91-053b-4aad-aaeb-9091cd6e8964")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 1.08)
@@ -13489,7 +13489,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:N20_Bracket_Motor_Wheel43"
+	(footprint "4wd_camera_robot:N20_Bracket_Motor_Wheel43"
 		(layer "F.Cu")
 		(uuid "481a08a0-4844-4ad2-b481-91f0bd471764")
 		(at 166.04 169.045 180)
@@ -13761,7 +13761,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/726307ea-c9ba-463c-b44e-fb7b24e5c462")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 1.08)
@@ -14010,7 +14010,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/0ab8be77-2bc7-4af9-b926-a6da5485677c")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -14189,7 +14189,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/dfb7534d-282c-4679-8e5b-cafda6dffbda")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -14369,7 +14369,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/c2190410-330f-4ab4-9491-88c5e90749e2")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.38 24.24)
@@ -14719,7 +14719,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/4c4ea094-f31d-491b-8677-0e316c6ff082")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -14898,7 +14898,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/047760cd-4a7e-48a0-950d-b8fd0af59f98")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -15149,7 +15149,7 @@
 		(property ki_fp_filters "SOT?23*")
 		(path "/7d54135c-7699-4452-9edd-86e288186206")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.9 1.61)
@@ -15367,7 +15367,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:SOIC-16_3.9x9.9mm_P1.27mm_HandSolder"
+	(footprint "4wd_camera_robot:SOIC-16_3.9x9.9mm_P1.27mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "5545a6ed-7eda-4ee7-9564-a227800884ff")
 		(at 162.955 149.985 90)
@@ -15461,7 +15461,7 @@
 		(property ki_fp_filters "SOIC*7.5x10.3mm?P1.27mm*")
 		(path "/8bf751a9-d726-464f-9d73-a79c74faaa98")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 2.06 -5.06)
@@ -15851,7 +15851,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:SOIC-16_3.9x9.9mm_P1.27mm_HandSolder"
+	(footprint "4wd_camera_robot:SOIC-16_3.9x9.9mm_P1.27mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "577c66e3-7657-4052-ac2a-16ec58891645")
 		(at 144.555 145.295)
@@ -15944,7 +15944,7 @@
 		(property ki_fp_filters "SOIC*3.9x9.9mm*P1.27mm*")
 		(path "/e3c04dc7-5a31-4682-afb2-5309158ffd95")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.06 -5.06)
@@ -16427,7 +16427,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/9b1639fb-d794-4a65-b3fe-66afc6222858")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -16676,7 +16676,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/972c7d3b-0d67-417f-a708-93f7b410dbaf")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -16855,7 +16855,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/53592abc-d845-4d4d-a782-5f0a33108b8b")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -16941,7 +16941,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:D_SOD-123_HandSolder"
+	(footprint "4wd_camera_robot:D_SOD-123_HandSolder"
 		(layer "F.Cu")
 		(uuid "5af41c09-9e02-49ae-91f2-929b09764a13")
 		(at 108.56 187.875 -90)
@@ -17036,7 +17036,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/8435f74e-9197-41b6-b0d9-ac358833c33f")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.36 1)
@@ -17316,7 +17316,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/75169c60-7561-47d1-9132-ef93669ca958")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -17495,7 +17495,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/6c2db5b3-7ddb-4f1f-a3cc-56ba834091f4")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 1.08)
@@ -17744,7 +17744,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/a7663ec3-b5d6-46e9-b889-087c710e2184")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -17923,7 +17923,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/a93911a7-7e7b-4a8f-b6b5-99487d86ff96")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 1.08)
@@ -18172,7 +18172,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/e7c81538-a5fc-4070-bbaa-e182bd395822")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -18351,7 +18351,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/2a163975-291d-449d-bc6f-a1074f722665")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -18507,7 +18507,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:led_tx1812cxa_5050_hand_soldering"
+	(footprint "4wd_camera_robot:led_tx1812cxa_5050_hand_soldering"
 		(layer "F.Cu")
 		(uuid "6573d3ac-edd5-40f0-9750-26775736dc99")
 		(at 98.99 169.295)
@@ -18599,7 +18599,7 @@
 		)
 		(path "/bb8993eb-aa73-465a-b677-495fabcb7dbb")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -1.49 -2.75)
@@ -18782,7 +18782,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:so-8_HandSolder"
+	(footprint "4wd_camera_robot:so-8_HandSolder"
 		(layer "F.Cu")
 		(uuid "67a8fa0f-602d-468c-81bf-9eaa8d247a23")
 		(at 161.784 117.995 -90)
@@ -18873,7 +18873,7 @@
 		)
 		(path "/45d7ef84-0bdb-4b3f-8edf-ec688916873b")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.413 -1.9455)
@@ -19096,7 +19096,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/bc8f4c83-3aee-4cf1-9568-021fc17efd9c")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -19275,7 +19275,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/9503fc17-6b8a-45ab-ae36-f497f17484a1")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -19454,7 +19454,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/fce30021-7f90-4458-921d-f3549d3d3bb6")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -19633,7 +19633,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/9db165cb-9239-41e3-b4c3-3b5fc6d35675")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -19814,7 +19814,7 @@
 		(property ki_fp_filters "SOT?23*")
 		(path "/990d88b5-0cff-4877-8c75-0b424a7100c1")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0.76 1.58)
@@ -20115,7 +20115,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d06b7bf2-bb40-4234-86c6-628574c45c7e")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -20201,7 +20201,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:TSSOP-28_4.4x9.7mm_P0.65mm_HandSolder"
+	(footprint "4wd_camera_robot:TSSOP-28_4.4x9.7mm_P0.65mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "703a915b-d8fb-41bf-a33b-caad90b50310")
 		(at 126.155 145.4375 90)
@@ -20294,7 +20294,7 @@
 		(property ki_fp_filters "TSSOP*4.4x9.7mm*P0.65mm*")
 		(path "/2bce48cd-894a-4474-b9d6-8cb1d11ca158")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 2.31 -4.96)
@@ -20898,7 +20898,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/a243df79-2ea1-4603-947f-2e586390aec8")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -21147,7 +21147,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/bdd0462b-bdf7-4143-95d5-2dcb94bb7e69")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -21326,7 +21326,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/61da589e-f932-40d7-be2d-1b10fcb52aa7")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -21412,7 +21412,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:D_SOD-123_HandSolder"
+	(footprint "4wd_camera_robot:D_SOD-123_HandSolder"
 		(layer "F.Cu")
 		(uuid "794ffe2d-8637-4a8b-8dff-38f6efe50248")
 		(at 118.67 187.805 -90)
@@ -21507,7 +21507,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/6dba1be9-82fc-46ba-a595-769163192e59")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.36 1)
@@ -21694,7 +21694,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:SW_ROCPU_DS037-01C_THT_Horizontal"
+	(footprint "4wd_camera_robot:SW_ROCPU_DS037-01C_THT_Horizontal"
 		(layer "F.Cu")
 		(uuid "7ed5bb2e-bb52-4cd7-b8b2-3c72a2398db4")
 		(at 90.94 71.095 180)
@@ -21786,7 +21786,7 @@
 		)
 		(path "/05627e98-19fe-4137-a864-dd462e5ef322")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 4.21 1.14)
@@ -22121,7 +22121,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/ce2fe1b9-1767-4746-9d72-c7684148c250")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -22207,7 +22207,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:SW_ROCPU_DS037-01C_THT_Horizontal"
+	(footprint "4wd_camera_robot:SW_ROCPU_DS037-01C_THT_Horizontal"
 		(layer "F.Cu")
 		(uuid "8074270f-7b71-4284-b6d2-b2fe90ad8320")
 		(at 90.94 181.495)
@@ -22299,7 +22299,7 @@
 		)
 		(path "/35d8954d-f2a9-4f9f-a47a-da114454a96f")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -4.21 1.14)
@@ -22541,7 +22541,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:L_Changjiang_FXL0630"
+	(footprint "4wd_camera_robot:L_Changjiang_FXL0630"
 		(layer "F.Cu")
 		(uuid "80a09e89-e2a1-4afb-88ff-cff9907c0973")
 		(at 122.945 172.875)
@@ -22634,7 +22634,7 @@
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/bfa68ed9-4059-4594-be44-1d9d06da26e4")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -3.335 -3.41)
@@ -22964,7 +22964,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/6d6ad3cd-927d-4913-8283-84638551adac")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -23143,7 +23143,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/8432068e-3126-474a-a432-30e7b0b8c1a3")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -23322,7 +23322,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/8796a7a4-d652-48ad-9493-940684f22d91")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 1.08)
@@ -23478,7 +23478,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:led_tx1812cxa_5050_hand_soldering"
+	(footprint "4wd_camera_robot:led_tx1812cxa_5050_hand_soldering"
 		(layer "F.Cu")
 		(uuid "8378766f-af1c-4aa8-98ab-8636a3dc6896")
 		(at 156.99 169.295)
@@ -23570,7 +23570,7 @@
 		)
 		(path "/28ce4049-f2c3-47c7-9f1d-41a88102a276")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -1.49 -2.75)
@@ -23846,7 +23846,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/0ba838b0-8b30-47e5-bb80-b2ceb286dbad")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -24025,7 +24025,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/81f6d19c-61b0-4f39-aab2-2129255be2a1")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -24207,7 +24207,7 @@
 		(property ki_fp_filters "*Buzzer*")
 		(path "/1af6f2a9-7afd-4e5e-a1a1-1960d55b6f5a")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_arc
 			(start -3.9 1.499999)
@@ -24320,7 +24320,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:D_SOD-123_HandSolder"
+	(footprint "4wd_camera_robot:D_SOD-123_HandSolder"
 		(layer "F.Cu")
 		(uuid "868ed8c8-ba6d-48a5-9e32-7d0bc376fb3c")
 		(at 142.95 176.085 180)
@@ -24415,7 +24415,7 @@
 		(property ki_fp_filters "D*SOD?123*")
 		(path "/ff2db6ab-00e8-48a2-9cf5-d7809c4486dd")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.36 1)
@@ -24695,7 +24695,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/26805273-59ed-416d-8799-2ed0e4327458")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -24874,7 +24874,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/1cf91ee1-bf0b-47dc-9a00-6e789c325035")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -24960,7 +24960,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:Texas_DRC0010J_ThermalVias_HandSolder"
+	(footprint "4wd_camera_robot:Texas_DRC0010J_ThermalVias_HandSolder"
 		(layer "F.Cu")
 		(uuid "88d8c4e4-ffd1-43e2-ae1f-f80b1ed83768")
 		(at 115.145 172.025 180)
@@ -25055,7 +25055,7 @@
 		(property ki_fp_filters "Texas*DRC0010J*")
 		(path "/86a47e2b-35f3-4d1e-b2fe-12cac5feb0e2")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 1.61 1.38)
@@ -25570,7 +25570,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/2798c6e3-801f-4688-a47a-a1313f7b8abb")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -25749,7 +25749,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/462948fe-01e0-4388-bf8a-aaeb50e88bac")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -25929,7 +25929,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/341acb34-128c-4041-b15d-ae830a0b056e")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -26108,7 +26108,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/f1f1c522-b648-41df-8d50-ef58489842ed")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -26288,7 +26288,7 @@
 		)
 		(path "/5ef66287-386f-4650-949d-dca9e2869bf0")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 0.1 -3.65)
@@ -26622,7 +26622,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/2a70b9e6-6d59-47a4-a15e-2ff4be82cad3")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -26871,7 +26871,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/493b6107-301e-4158-9c62-e08d56117f4d")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -27050,7 +27050,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/f398c366-2368-4d21-9ade-6a31b607c7ce")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -27229,7 +27229,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/c06ac599-de72-44cc-b852-696a79ad5e39")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -27408,7 +27408,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/8507988d-e488-43eb-9860-f81f251bc11e")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -27587,7 +27587,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/20d4c3d9-3d51-4b5e-897d-8023af3f671c")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -27766,7 +27766,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/cabea815-6e28-40c4-85c4-6fc29092fa55")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -27948,7 +27948,7 @@
 		(property ki_fp_filters "SOT?23*")
 		(path "/a8b2f9df-66ef-413d-b5f7-e8b7fdf21d7f")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0.76 -1.58)
@@ -28249,7 +28249,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/f406dfe4-97f8-451a-bee4-5f129be9e6fa")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -28428,7 +28428,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/97bba8ca-c0a2-442e-bce3-b8e21b909979")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -28607,7 +28607,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/f69af37d-3131-4b3f-a70b-c4a2dec5c9bc")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 1.08)
@@ -28856,7 +28856,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/6f930d32-9c98-46ef-bb68-e2b7cd402207")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -29035,7 +29035,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/6e53d50e-4acd-4fcd-8e18-729b647f66f6")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -29284,7 +29284,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/fa06eb58-1223-40f3-bd31-1c268ea8cc36")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -2.06 -1.46)
@@ -29739,7 +29739,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/6f82704d-8562-4358-8a84-d5a90132b911")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -29988,7 +29988,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/90f0beb5-2452-47ed-a665-557152592339")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -30167,7 +30167,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/829d6f5f-6289-4db6-9d37-0caffe81eaa9")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -30253,7 +30253,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:SOIC-16_3.9x9.9mm_P1.27mm_HandSolder"
+	(footprint "4wd_camera_robot:SOIC-16_3.9x9.9mm_P1.27mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "a780ecf8-428d-4dfe-b560-9d5721ea7d5e")
 		(at 91.535 149.985 90)
@@ -30347,7 +30347,7 @@
 		(property ki_fp_filters "SOIC*7.5x10.3mm?P1.27mm*")
 		(path "/b7dda5c4-6c51-4646-9eec-89cd378fd183")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 2.06 -5.06)
@@ -30830,7 +30830,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/a6d69f81-330d-4f24-838f-4cd5bebf528d")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -31079,7 +31079,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b848d159-a150-4993-8da4-0126602e341a")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -31258,7 +31258,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/eae5cd31-6c22-4339-9ce5-af1ff81247e0")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -31437,7 +31437,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/0c3eaa73-7b30-43de-abb8-405cc0fcdf2d")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -31616,7 +31616,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/73c39228-461c-4e14-b46d-873f6199af38")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -31702,7 +31702,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:N20_Bracket_Motor_Wheel43"
+	(footprint "4wd_camera_robot:N20_Bracket_Motor_Wheel43"
 		(layer "F.Cu")
 		(uuid "ad694856-e1b3-41ce-bf17-1e43a1e618f6")
 		(at 89.965 168.885)
@@ -31974,7 +31974,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/19be0790-bbbf-4700-bc4a-01a11ab7f08e")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -32153,7 +32153,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/f6037325-a956-4cd4-ad18-21572c23cf08")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -32332,7 +32332,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/8e219362-5217-47c1-ae13-03af8267c61b")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 1.08)
@@ -32581,7 +32581,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/7866abfa-95fd-4e07-8c33-0752cb7f616c")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 1.08)
@@ -32830,7 +32830,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/088780a9-15f7-4925-be3c-29f0bd7c5008")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -33009,7 +33009,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/d020622f-d8ad-4143-b5d6-03fb22391070")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.38 -1.38)
@@ -33271,7 +33271,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/978a309f-41dd-416f-9082-1a6b73ad7c68")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -33450,7 +33450,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/389f942f-0f75-4ced-a4ce-4db882fd3dc1")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -33630,7 +33630,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/c6c8eb29-c164-41ce-80a8-bb552f9c10ea")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 1.08)
@@ -33879,7 +33879,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/2e786a09-186e-4937-bed6-93c714b6d628")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -34058,7 +34058,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/963f660d-a515-4897-95db-75000458e148")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -34238,7 +34238,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/d12fc91c-3e01-4d82-ae12-3653b208bf4c")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -34418,7 +34418,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/95af8701-9d64-4c4c-ad8c-be6b14808822")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 1 -0.96)
@@ -34648,7 +34648,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/cdcca22b-5c59-4bf7-94c9-51f0702bf971")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -34827,7 +34827,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/c1779096-4387-4487-8eb9-bed2e9b62062")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -34913,7 +34913,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:GY-521_MPU6050_PinSocket_1x08_Vertical"
+	(footprint "4wd_camera_robot:GY-521_MPU6050_PinSocket_1x08_Vertical"
 		(layer "F.Cu")
 		(uuid "bcfc26bf-03e1-4a4d-b025-c9ea04719812")
 		(at 106.585 125.665 -90)
@@ -35006,7 +35006,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/dbd123bd-1f3c-42e5-bf02-244a9328e827")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.33 19.11)
@@ -35374,7 +35374,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/0d12c32c-1bd9-4ae1-b212-fb7ce314874c")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -35553,7 +35553,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/ad4d7cd3-0b5f-4e4b-bd25-79cc8410f706")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -35802,7 +35802,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/6c4e11b2-c936-47e2-994c-6d5dcdf1b23e")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -35981,7 +35981,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/39703298-831b-4183-a8a2-4fd4efd971c3")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -36160,7 +36160,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/e49d25c9-41ce-4cdb-b891-8ad3f3a69881")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -36341,7 +36341,7 @@
 		(property ki_fp_filters "SOT?23*")
 		(path "/de2c47b1-ef4c-4096-b0b4-7b31eb12d45f")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0.76 -1.58)
@@ -36642,7 +36642,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/95e0e86b-aa39-4845-a945-cbe475337b6c")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -36728,7 +36728,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:N20_Bracket_Motor_Wheel43"
+	(footprint "4wd_camera_robot:N20_Bracket_Motor_Wheel43"
 		(layer "F.Cu")
 		(uuid "c3efee17-6bb2-4a1b-86cc-7e89a64f15c0")
 		(at 88.86 83.59)
@@ -37000,7 +37000,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/e4943260-3737-4522-acec-d50c1c1d7a34")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -37086,7 +37086,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:SOIC-16_3.9x9.9mm_P1.27mm_HandSolder"
+	(footprint "4wd_camera_robot:SOIC-16_3.9x9.9mm_P1.27mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "c5603cff-0188-4ee7-808d-a3bd19a011ab")
 		(at 159.735 106.875 90)
@@ -37180,7 +37180,7 @@
 		(property ki_fp_filters "SOIC*7.5x10.3mm?P1.27mm*")
 		(path "/4698ecca-2249-4c00-bf7c-1e42450699d3")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 2.06 -5.06)
@@ -37663,7 +37663,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/7dec4f05-270e-44cf-a563-e86cd24c5f34")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -37912,7 +37912,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/c2ccb8c2-4f5d-4e78-a862-82075d2eb35b")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -38091,7 +38091,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/795d946a-8c1d-4c32-aa6c-845001bf2225")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -38177,7 +38177,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:so-8_HandSolder"
+	(footprint "4wd_camera_robot:so-8_HandSolder"
 		(layer "F.Cu")
 		(uuid "cb7a33df-8798-45d8-bf81-653fb408cf5d")
 		(at 98.61 136.1775 -90)
@@ -38268,7 +38268,7 @@
 		)
 		(path "/70203139-2944-4467-a19d-63ebb3f3bb5b")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.413 -1.9455)
@@ -38398,7 +38398,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:SW_SPST_Omron_B3FS-100xP_HandSolder"
+	(footprint "4wd_camera_robot:SW_SPST_Omron_B3FS-100xP_HandSolder"
 		(layer "F.Cu")
 		(uuid "cc6f544f-f1dd-4747-84c5-80432df324e8")
 		(at 144.99 126)
@@ -38492,7 +38492,7 @@
 		)
 		(path "/8b2ae5f7-a646-4b1e-9f43-79538ff2e4a6")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -5.1 -3.3)
@@ -38868,7 +38868,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/28bde796-8207-478b-93d1-038b417aa8ae")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -39047,7 +39047,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/acd18984-305d-4fd5-a760-e4732da5fbc4")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 1.08)
@@ -39296,7 +39296,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/c55429e6-b307-4568-8754-a44299328135")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -39475,7 +39475,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/cc47e27a-ffa5-448f-a712-1530e14bba74")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -39655,7 +39655,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/91c97f48-4422-48eb-86ac-96135b5c2022")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 1.08)
@@ -39904,7 +39904,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/88cb952e-b170-401c-9ac7-29f8c8fc1987")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -40083,7 +40083,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/f205d1ba-fed2-4c1b-bb36-e35defd4e0eb")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -40263,7 +40263,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/8e75ecb6-2181-458f-bd66-d403360eb3cc")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -40442,7 +40442,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d561af09-23d3-4251-9f31-5a2c28eb8207")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -40621,7 +40621,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/e5e2c328-5966-4a27-8a73-2ddf961a4b13")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -40800,7 +40800,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/e7e2d870-6417-43ec-b2c9-2481af13fe43")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -40886,7 +40886,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:so-8_HandSolder"
+	(footprint "4wd_camera_robot:so-8_HandSolder"
 		(layer "F.Cu")
 		(uuid "db0500da-939c-48db-8760-4653d1856753")
 		(at 97.799 117.76 -90)
@@ -40977,7 +40977,7 @@
 		)
 		(path "/78eedf22-48b1-46d5-8b70-ce15aec70ef3")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.413 -1.9455)
@@ -41199,7 +41199,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d257bc5b-ca26-42c8-b1f5-e14704163e98")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -41378,7 +41378,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/d37bf74d-af46-4117-ad07-ea32e50c37d2")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -41627,7 +41627,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/1ebc3e4b-0f93-44cf-8b14-b9d342c55525")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -41713,7 +41713,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:N20_Bracket_Motor_Wheel43"
+	(footprint "4wd_camera_robot:N20_Bracket_Motor_Wheel43"
 		(layer "F.Cu")
 		(uuid "dc9a5531-84b3-4173-9771-62cd55f2d4fc")
 		(at 166.04 83.545 180)
@@ -41985,7 +41985,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/e7f507f3-a5ff-455c-b172-fbe8879ef578")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -42071,7 +42071,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:TSSOP-24_4.4x7.8mm_P0.65mm_HandSolder"
+	(footprint "4wd_camera_robot:TSSOP-24_4.4x7.8mm_P0.65mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "dd9df9e3-59b1-4123-9197-e920952b882b")
 		(at 125.27 130.38)
@@ -42164,7 +42164,7 @@
 		(property ki_fp_filters "TSSOP*4.4x7.8mm*P0.65mm*")
 		(path "/cedc8c69-1f9e-47c0-84e7-227e4b451721")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.31 -4.035)
@@ -42690,7 +42690,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/72239853-e8be-4c5f-8abd-b2190dd0e6eb")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -42869,7 +42869,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/f2289f34-f9c7-48dc-995c-8c86dbbd0ee4")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -43048,7 +43048,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/dc5c3c34-772c-48ad-a07b-99b715925e03")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -43227,7 +43227,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/2ec25fe8-d265-4896-84dc-6df3c1aeadf4")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -43408,7 +43408,7 @@
 		(property ki_fp_filters "SOT?23*")
 		(path "/4d1b7ab1-99ce-4648-93fc-5db924762b57")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.9 1.61)
@@ -43626,7 +43626,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:SOIC-16_3.9x9.9mm_P1.27mm_HandSolder"
+	(footprint "4wd_camera_robot:SOIC-16_3.9x9.9mm_P1.27mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "e30466a2-ee73-4322-bc4d-9cfeb44540cc")
 		(at 96.845 104.745 90)
@@ -43720,7 +43720,7 @@
 		(property ki_fp_filters "SOIC*7.5x10.3mm?P1.27mm*")
 		(path "/3a07b640-d1bb-4538-a352-7ed338663e1e")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 2.06 -5.06)
@@ -44110,7 +44110,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:CP_Elec_6.3x7.7_HandSolder"
+	(footprint "4wd_camera_robot:CP_Elec_6.3x7.7_HandSolder"
 		(layer "F.Cu")
 		(uuid "e4c42f63-5065-4edf-ab8c-3d1ac31c3997")
 		(at 131.6 171.565 -90)
@@ -44203,7 +44203,7 @@
 		(property ki_fp_filters "CP_*")
 		(path "/ba79b9a6-b0fb-4133-b780-e5f2092d6721")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.345563 3.41)
@@ -44542,7 +44542,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/aa5df2ea-fa89-4e92-b77b-e6b7fbb606f7")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -44721,7 +44721,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/e074ebc7-0657-4796-b084-8b30fa3ed209")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -44900,7 +44900,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/34ea5fe9-29ca-4464-beee-8d2c9f8a9412")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -45079,7 +45079,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b2b712ed-6013-44dc-86d2-af8f4efef862")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -45165,7 +45165,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:D_SOD-123_HandSolder"
+	(footprint "4wd_camera_robot:D_SOD-123_HandSolder"
 		(layer "F.Cu")
 		(uuid "e790317f-dbc9-447e-b61f-194fda52b207")
 		(at 142.95 173.545 180)
@@ -45260,7 +45260,7 @@
 		(property ki_fp_filters "D*SOD?123*")
 		(path "/996346b7-4a0a-47a9-bd99-3ee8921269ef")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.36 1)
@@ -45447,7 +45447,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:SW_SPST_Omron_B3FS-100xP_HandSolder"
+	(footprint "4wd_camera_robot:SW_SPST_Omron_B3FS-100xP_HandSolder"
 		(layer "F.Cu")
 		(uuid "e7e3c162-7635-4e3e-b4eb-dd675c56798c")
 		(at 159.09 126.05)
@@ -45541,7 +45541,7 @@
 		)
 		(path "/dce0238c-bc36-481b-affb-0dba2e713f43")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -5.1 -3.3)
@@ -45917,7 +45917,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/54f74fb9-4fb4-45d5-b850-99ea21b414f7")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -46096,7 +46096,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/087ba852-3e7e-4911-917a-efb30ab4c664")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -46275,7 +46275,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/c878952a-4a8a-4347-b06e-c8f9be7a4db9")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -46361,7 +46361,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:TSSOP-16_4.4x5mm_P0.65mm_HandSolder"
+	(footprint "4wd_camera_robot:TSSOP-16_4.4x5mm_P0.65mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "e9e2c7dc-1133-4123-b585-95ba52054a12")
 		(at 128.0775 103.775)
@@ -46453,7 +46453,7 @@
 		)
 		(path "/b2627d17-6cd1-40b1-be17-97f20182f076")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.31 -2.735)
@@ -46897,7 +46897,7 @@
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/3a8287c4-6796-437f-8038-e17ee914df5f")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.29 -1.236)
@@ -47146,7 +47146,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/8592cc98-86bf-40ce-b502-6f9967f4e15e")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -47325,7 +47325,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/22c53803-6b8e-46eb-9896-68aabe979708")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -10.09 8.95)
@@ -48091,7 +48091,7 @@
 		(property ki_fp_filters "SOT?23*")
 		(path "/553c24f8-f1aa-4473-944d-dce27d62173d")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0.76 1.58)
@@ -48392,7 +48392,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/f310da3d-bbed-4a3d-8199-c4ab639dbe5c")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -48573,7 +48573,7 @@
 		(property ki_fp_filters "SOT?23*")
 		(path "/07479bbf-e59c-4d59-be9b-b6a07b82f6f5")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0.76 -1.58)
@@ -48781,7 +48781,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:USB_C_Receptacle_HRO_TYPE-C-31-M-12_HandSolder"
+	(footprint "4wd_camera_robot:USB_C_Receptacle_HRO_TYPE-C-31-M-12_HandSolder"
 		(layer "F.Cu")
 		(uuid "f3e252a2-6a8f-4097-b5b2-666f858c27d0")
 		(at 126.44 187.355)
@@ -48876,7 +48876,7 @@
 		(property ki_fp_filters "USB*C*Receptacle*")
 		(path "/341f8824-782d-4cfc-9a51-8596dc1a8729")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -4.7 -1.87)
@@ -49246,7 +49246,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:USB_C_Receptacle_HRO_TYPE-C-31-M-17_HandSolder"
+	(footprint "4wd_camera_robot:USB_C_Receptacle_HRO_TYPE-C-31-M-17_HandSolder"
 		(layer "F.Cu")
 		(uuid "f45e65e2-4bdb-455d-9ecc-62f68ef03c50")
 		(at 101.79 188.305)
@@ -49341,7 +49341,7 @@
 		(property ki_fp_filters "USB*C*Receptacle*")
 		(path "/099785af-5717-467a-93c9-7bd7bf1310f3")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -4.58 -1.59)
@@ -49704,7 +49704,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/60ebc650-6053-4929-a686-cb7abd668d24")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -49883,7 +49883,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/96dcdbdf-2398-4128-9c3a-28b653b8f08a")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -49970,7 +49970,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:SW_ROCPU_DS037-01C_THT_Horizontal"
+	(footprint "4wd_camera_robot:SW_ROCPU_DS037-01C_THT_Horizontal"
 		(layer "F.Cu")
 		(uuid "f7c6ea8a-1297-4972-9102-09b65840ba2d")
 		(at 164.94 181.495)
@@ -50062,7 +50062,7 @@
 		)
 		(path "/ee5f665c-43f1-431f-b861-de3882f6f109")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -4.21 1.14)
@@ -50304,7 +50304,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:led_tx1812cxa_5050_hand_soldering"
+	(footprint "4wd_camera_robot:led_tx1812cxa_5050_hand_soldering"
 		(layer "F.Cu")
 		(uuid "f7fd35e4-c0b4-4569-90a7-d8e81c4b4025")
 		(at 156.99 83.295)
@@ -50396,7 +50396,7 @@
 		)
 		(path "/bbdd98c2-361f-4036-bd9b-330c5dd6dc6c")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -1.49 -2.75)
@@ -50672,7 +50672,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/7eb0f69e-51b7-4897-88f7-5de44d9d5cd8")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -50851,7 +50851,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/2aad811b-3f9f-4aa7-afbf-9f0ab80d2336")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -51030,7 +51030,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/774b40b8-098c-42bb-9291-dc4f99d0c6e1")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -51209,7 +51209,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/741cae66-0011-4279-8e63-8982b5f7ccd2")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.38 -1.38)
@@ -51471,7 +51471,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/732d635d-c196-4226-8128-e345efdc55a6")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -51557,7 +51557,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:led_tx1812cxa_5050_hand_soldering"
+	(footprint "4wd_camera_robot:led_tx1812cxa_5050_hand_soldering"
 		(layer "B.Cu")
 		(uuid "04bac573-7ec7-4620-af6a-30052e815023")
 		(at 156.89 83.295 180)
@@ -51656,7 +51656,7 @@
 		)
 		(path "/7307cb09-b828-4720-abe5-e4a9128d87b9")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -1.49 2.75)
@@ -51940,7 +51940,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/557c4aeb-d62f-474c-9d1b-9bc9fdec14a9")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -52127,7 +52127,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/4a34d6c3-574b-4763-898d-0fa71025297a")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -52214,7 +52214,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:BatteryHolder_18650_1x_THT"
+	(footprint "4wd_camera_robot:BatteryHolder_18650_1x_THT"
 		(layer "B.Cu")
 		(uuid "51a69a76-fdb1-4478-a07f-7bf9f2fe55d9")
 		(at 127.355 143.76)
@@ -52313,7 +52313,7 @@
 		)
 		(path "/56a803ed-2549-4de5-b452-3fd853db4706")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -40.2 2)
@@ -52566,7 +52566,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/05884790-4793-4307-9545-754db0073c57")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -52753,7 +52753,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/2bcf76cf-b16c-402a-ad47-cc6343a28ce7")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -52840,7 +52840,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:led_tx1812cxa_5050_hand_soldering"
+	(footprint "4wd_camera_robot:led_tx1812cxa_5050_hand_soldering"
 		(layer "B.Cu")
 		(uuid "91c202fb-fe29-461f-a48c-6c7a4354b27f")
 		(at 98.889999 83.295 180)
@@ -52939,7 +52939,7 @@
 		)
 		(path "/29f339c5-66eb-4f42-b996-42e1ed89b92f")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -1.49 2.75)
@@ -53123,7 +53123,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:led_tx1812cxa_5050_hand_soldering"
+	(footprint "4wd_camera_robot:led_tx1812cxa_5050_hand_soldering"
 		(layer "B.Cu")
 		(uuid "afdadf7a-efcf-4911-b83c-62f7d744285a")
 		(at 98.889999 169.295 180)
@@ -53222,7 +53222,7 @@
 		)
 		(path "/9c3f92c7-3614-4dff-aac0-2a95321af37e")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -1.49 2.75)
@@ -53406,7 +53406,7 @@
 			)
 		)
 	)
-	(footprint "4_wd_robot:led_tx1812cxa_5050_hand_soldering"
+	(footprint "4wd_camera_robot:led_tx1812cxa_5050_hand_soldering"
 		(layer "B.Cu")
 		(uuid "b37f902e-6a46-4fe6-b819-1f941fdf0f70")
 		(at 156.89 169.295 180)
@@ -53505,7 +53505,7 @@
 		)
 		(path "/d61fc900-0398-4b66-b811-bf3aa63977cb")
 		(sheetname "/")
-		(sheetfile "4_wd_robot.kicad_sch")
+		(sheetfile "4wd_camera_robot.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -1.49 2.75)

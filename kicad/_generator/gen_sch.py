@@ -1,11 +1,11 @@
-"""Generate 4_wd_robot.kicad_sch (+ project files, symbol library) from circuit.py."""
+"""Generate 4wd_camera_robot.kicad_sch (+ project files, symbol library) from circuit.py."""
 import copy, json, os, uuid
 from sexp import parse, dump, find, findall, Sym
 import symlib
 from circuit import parts
 
 PRJ = r'D:/work/dev/16_workshop/1000_share/01_new_design/kicad'
-NAME = '4_wd_robot'
+NAME = '4wd_camera_robot'
 U = lambda: str(uuid.uuid4())
 
 # ---------------------------------------------------------------- project symbol library
@@ -58,7 +58,7 @@ def make_custom():
            '(symbol "PCA9546APW_0_1" (rectangle (start -7.62 12.7) (end 7.62 -12.7) (stroke (width 0.254) (type default)) (fill (type background))))'
            '(symbol "PCA9546APW_1_1" %s))') % (F, F, ' '.join(pins))
     m = parse(txt)
-    m[1] = '4_wd_robot:PCA9546APW'
+    m[1] = '4wd_camera_robot:PCA9546APW'
     out['PCA9546APW'] = m
     lib = [Sym('kicad_symbol_lib'), [Sym('version'), Sym('20241209')], [Sym('generator'), 'kicad_symbol_editor'],
            [Sym('generator_version'), '9.0']]
@@ -73,8 +73,8 @@ def make_custom():
                 pr[2] = ''
         lib.append(s)
     os.makedirs(PRJ + '/kicad_parts/symbols', exist_ok=True)
-    open(PRJ + '/kicad_parts/symbols/4_wd_robot.kicad_sym', 'w', encoding='utf-8').write(dump(lib) + '\n')
-    symlib.PROJ_EXTRA = PRJ + '/kicad_parts/symbols/4_wd_robot.kicad_sym'
+    open(PRJ + '/kicad_parts/symbols/4wd_camera_robot.kicad_sym', 'w', encoding='utf-8').write(dump(lib) + '\n')
+    symlib.PROJ_EXTRA = PRJ + '/kicad_parts/symbols/4wd_camera_robot.kicad_sym'
 
 
 make_custom()
@@ -83,10 +83,10 @@ _lib_cache = {}
 
 def libsym(libid):
     if libid in RENAME:
-        libid = '4_wd_robot:' + RENAME[libid]
+        libid = '4wd_camera_robot:' + RENAME[libid]
     if libid not in _lib_cache:
-        if libid.startswith('4_wd_robot:'):
-            tree = parse(open(PRJ + '/kicad_parts/symbols/4_wd_robot.kicad_sym', encoding='utf-8').read())
+        if libid.startswith('4wd_camera_robot:'):
+            tree = parse(open(PRJ + '/kicad_parts/symbols/4wd_camera_robot.kicad_sym', encoding='utf-8').read())
             nm = libid.split(':')[1]
             s = copy.deepcopy([x for x in findall(tree, 'symbol') if x[1] == nm][0])
             s[1] = libid
@@ -618,9 +618,9 @@ pro = json.load(open(f'{PRJ}/{NAME}.kicad_pro')) if os.path.exists(f'{PRJ}/{NAME
 pro['sheets'] = [[root, 'Root']]
 json.dump(pro, open(f'{PRJ}/{NAME}.kicad_pro', 'w'), indent=2)
 open(f'{PRJ}/sym-lib-table', 'w').write(
-    '(sym_lib_table\n  (version 7)\n  (lib (name "4_wd_robot")(type "KiCad")(uri "${KIPRJMOD}/kicad_parts/symbols/4_wd_robot.kicad_sym")(options "")(descr "Project symbols"))\n)\n')
+    '(sym_lib_table\n  (version 7)\n  (lib (name "4wd_camera_robot")(type "KiCad")(uri "${KIPRJMOD}/kicad_parts/symbols/4wd_camera_robot.kicad_sym")(options "")(descr "Project symbols"))\n)\n')
 open(f'{PRJ}/fp-lib-table', 'w').write(
-    '(fp_lib_table\n  (version 7)\n  (lib (name "4_wd_robot")(type "KiCad")(uri "${KIPRJMOD}/kicad_parts/footprints/4_wd_robot.pretty")(options "")(descr "Copies from earlier boards + hand-solder variants"))\n)\n')
+    '(fp_lib_table\n  (version 7)\n  (lib (name "4wd_camera_robot")(type "KiCad")(uri "${KIPRJMOD}/kicad_parts/footprints/4wd_camera_robot.pretty")(options "")(descr "Copies from earlier boards + hand-solder variants"))\n)\n')
 
 # save the placement data for the PCB step
 json.dump([{k: v for k, v in p.items() if k not in ('_pins',)} for p in parts],
