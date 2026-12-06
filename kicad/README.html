@@ -1,0 +1,229 @@
+<!doctype html><html><head><meta charset="utf-8"><title>4WD camera robot (4wd_camera_robot): KiCad project, v1</title><style>body{font-family:system-ui,sans-serif;max-width:960px;margin:2em auto;padding:0 1em;line-height:1.55;color:#222;background:#fafaf7}
+h1,h2,h3{line-height:1.25}h2{border-bottom:1px solid #ddd;padding-bottom:.2em;margin-top:1.6em}
+table{border-collapse:collapse;margin:.6em 0}td,th{border:1px solid #ccc;padding:.3em .6em;vertical-align:top}th{background:#f1efe8;text-align:left}
+code{background:#f1efe8;padding:0 .25em;border-radius:3px}pre{background:#f1efe8;padding:.7em;overflow:auto;border-radius:6px}pre code{background:none;padding:0}
+a{color:#185fa5}img{max-width:100%}footer{margin-top:3em;font-size:.8em;color:#888}</style></head><body><h1 id="4wd-camera-robot-4wd_camera_robot-kicad-project-v1">4WD camera robot (4wd_camera_robot): KiCad project, v1</h1>
+<p>One 2-layer board, 84 × 130 mm, routed. Design intent and background are in the spec,
+<a href="../docs/4wd_camera_robot_spec.html">../docs/4wd_camera_robot_spec.html</a> (draft 0.27). The top-level
+overview is <a href="../README.html">../README.md</a>.</p>
+<h2 id="files">Files</h2>
+<table>
+<thead>
+<tr>
+<th>Path</th>
+<th>What</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>4wd_camera_robot.kicad_pro / .kicad_sch / .kicad_pcb</code></td>
+<td>KiCad 9 project. Open the <code>.kicad_pro</code></td>
+</tr>
+<tr>
+<td><code>fp-lib-table</code>, <code>sym-lib-table</code></td>
+<td>Project library tables (<code>4wd_camera_robot</code> symbol and footprint libraries)</td>
+</tr>
+<tr>
+<td><code>kicad_parts/</code></td>
+<td>Project symbols, footprints (copies from v5.2/v8 plus hand-solder variants) and 3D models</td>
+</tr>
+<tr>
+<td><code>outputs/4wd_camera_robot_schematic.pdf</code></td>
+<td>Schematic, one A0 sheet: a framed section per function, a dashed box per circuit group</td>
+</tr>
+<tr>
+<td><code>outputs/4wd_camera_robot_bom.csv</code></td>
+<td>BOM grouped by value, with <code>LCSC</code>, <code>LCSC status</code> (ok = checked, check = proposed) and <code>MPN / note</code>. <strong>Not yet refreshed for v1</strong> (still lists the removed sensor-bar parts)</td>
+</tr>
+<tr>
+<td><code>outputs/4wd_camera_robot.net</code></td>
+<td>Netlist</td>
+</tr>
+<tr>
+<td><code>outputs/erc.rpt</code>, <code>outputs/drc.rpt</code></td>
+<td>Check reports</td>
+</tr>
+<tr>
+<td><code>outputs/renders/</code></td>
+<td>3D renders: <code>routed_top.png</code>, <code>routed_bottom.png</code>, module and charge-port views</td>
+</tr>
+<tr>
+<td><code>scripts/</code></td>
+<td>Python scripts that generated the first schematic and board, plus helpers (see below)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-is-on-the-board-v1">What is on the board (v1)</h2>
+<table>
+<thead>
+<tr>
+<th>Function</th>
+<th>Parts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Brain</td>
+<td>ESP32-CAM (U1) on two 1 × 8 sockets, camera at the front</td>
+</tr>
+<tr>
+<td>USB and programming</td>
+<td>USB-C data port J3 (rear) → USBLC6-2SC6 (U2) → CH340C (U5); BOOT button SW1 on IO0. No EN pin on the ESP32-CAM header, so no reset or auto-boot: flashing needs a power cycle</td>
+</tr>
+<tr>
+<td>Charging</td>
+<td>Second USB-C J2 (charge only); each port feeds the TP4056 (U3) through its own B5819W; red CHG / green FULL LEDs</td>
+</tr>
+<tr>
+<td>Battery</td>
+<td>1 × 18650 holder BT1 (bottom) or LiPo on J1 (JST-PH); DW01A (U4) + 2 × AO3400A protection</td>
+</tr>
+<tr>
+<td>Power switching</td>
+<td>Soft power button SW2 or slide switch SW3 (fit one); AO3401A P-FETs for reverse block, load sharing and the main switch; power hold from the XL9535</td>
+</tr>
+<tr>
+<td>3.3 V</td>
+<td>TPS63001 buck-boost (U6, VSON-10) with 1.5 µH L1</td>
+</tr>
+<tr>
+<td>Motors</td>
+<td>4 × N20 on brackets M1–M4; 4 × L9110S drivers (U14, U15, U17, U18); motor pads J5, J6, J10, J11</td>
+</tr>
+<tr>
+<td>PWM</td>
+<td>PCA9685 (U8, 0x40): channels 0–7 drive the motors, 8–15 go to the PWM header J4</td>
+</tr>
+<tr>
+<td>I/O expander</td>
+<td>XL9535 (U13, 0x20): bumpers, user buttons, IMU interrupt, power sense and hold, ToF XSHUT; interrupt to IO13</td>
+</tr>
+<tr>
+<td>ADC</td>
+<td>ADS7830 (U7, 0x48): CH6 battery voltage, CH7 system voltage, CH0–CH5 free</td>
+</tr>
+<tr>
+<td>LED rings</td>
+<td>4 rings of 8 × 3 mm LEDs (yellow, yellow-green), each driven by its own PCF8574AM (U9–U12, 0x38–0x3B), 330 Ω per LED; LED → chip/pin map in <a href="../docs/ring_channels.csv">../docs/ring_channels.csv</a></td>
+</tr>
+<tr>
+<td>NeoPixels</td>
+<td>8 × XL-5050RGBC-2812B: one at each ring centre on top, one under it on the bottom; data from IO12</td>
+</tr>
+<tr>
+<td>Displays</td>
+<td>2 × 0.96" OLED (J7 left, J8 right, both 0x3C) behind a PCA9546A I²C switch (U16, 0x71)</td>
+</tr>
+<tr>
+<td>Sensors</td>
+<td>1 × VL53L1X time-of-flight on a right-angle socket at the front edge (J12, 0x29); GY-521 / MPU-6050 IMU (J9, 0x68); 4 × bumper micro switches (SW6–SW9)</td>
+</tr>
+<tr>
+<td>User I/O</td>
+<td>USER1/USER2 buttons (SW4, SW5), buzzer BZ1 on IO2</td>
+</tr>
+</tbody>
+</table>
+<p>ESP32-CAM pins: IO14 SDA, IO15 SCL, IO13 XL9535 interrupt, IO12 NeoPixel data, IO2 buzzer, IO0 boot,
+U0R/U0T to the CH340C. IO4 (flash LED) and IO16 (PSRAM) are left alone.</p>
+<h2 id="check-results">Check results</h2>
+<ul>
+<li><strong>ERC: 0 violations.</strong></li>
+<li><strong>DRC with schematic parity: 0 unconnected pads, 0 parity issues, 2 errors.</strong> The 2 errors are the
+  accepted courtyard overlaps J7/D8 and J8/D23 (the OLED sockets moved 6.4 mm outward to clear the VL53L1X).</li>
+<li><strong>143 warnings:</strong> silkscreen over copper, overlapping or past the board edge (the edge-mounted parts'
+  own outlines), 12 text-height warnings, and 8 dangling track or via stubs.</li>
+</ul>
+<h2 id="routing">Routing</h2>
+<ul>
+<li><strong>Net classes:</strong> Power (BAT±, VIN, VBUS, VSYS, motor outputs) 0.8–1.0 mm, 3V3 0.4 mm, USB pair 0.3 mm,
+  default 0.25 mm; clearance 0.2 mm; vias 0.6 mm / 0.3 mm drill. Board minimums 0.15 mm.</li>
+<li><strong>How:</strong> Freerouting in two passes (priority nets first), then scripts for the last connections, widening of
+  tracks Freerouting had narrowed, GND stitching vias and thermal spokes. About 2550 track segments and 558 vias.</li>
+<li><strong>GND:</strong> pours on F.Cu and B.Cu, refilled, joined by stitching vias. Four isolated GND islands were fixed:
+  U13 pin 21 (R28 moved 1 mm right to make room for a via), U16 pin 2, U1 pin 12, and U5 pin 1 / C7 pin 2.</li>
+<li><strong>Antenna:</strong> copper keep-out on both layers under the ESP32-CAM antenna, plus a board cut-out there.</li>
+<li><strong>Check by eye:</strong> some power tracks still have short 0.15 mm necks where nothing wider fits; look at VSYS
+  and the motor outputs before ordering.</li>
+</ul>
+<h2 id="hand-solder-footprints">Hand-solder footprints</h2>
+<ul>
+<li><strong>Passives and LEDs:</strong> 0805 <code>_HandSolder</code>.</li>
+<li><strong>Small transistors and chips:</strong> SOT-23 / SOT-23-6 <code>_Handsoldering</code>.</li>
+<li><strong>Driver, charger, USB-serial:</strong> so-8, ESOP-8 and SOIC-16 <code>_HandSolder</code>.</li>
+<li><strong>Made for this board</strong> (pads 0.7–0.9 mm longer outward): TSSOP-16/24/28 (ADS7830, PCA9546A, XL9535,
+  PCA9685); VSON-10 (TPS63001) with its thermal-pad vias enlarged to 0.3 mm drill / 0.6 mm pad; USB-C 16P; JST-SH.</li>
+<li><strong>Through-hole:</strong> everything else.</li>
+</ul>
+<h2 id="design-notes">Design notes</h2>
+<ol>
+<li><strong>No EN pin on the ESP32-CAM header.</strong> No reset button, no auto-reset, and (since v1) no auto-boot
+   transistor either: CH340C DTR/RTS are left unconnected. To flash, hold BOOT (or let the tool wait) and power-cycle.</li>
+<li><strong>I²C switch at 0x71.</strong> U16's A0 is tied to 3.3 V so the PCA9546A does not answer at 0x70, the PCA9685
+   all-call address. The firmware writes 0x01 (left OLED) or 0x02 (right OLED) to 0x71 before drawing.</li>
+<li><strong>One VL53L1X.</strong> It keeps the default address 0x29; its XSHUT is on XL9535 P11, so the firmware can still
+   reset it.</li>
+<li><strong>18650 holder crosswise on the bottom,</strong> between the front and rear motors; it does not fit lengthwise
+   (an N20 with gearbox is 29 mm long).</li>
+<li><strong>TPS63001 is leadless (VSON-10).</strong> It needs hot air, a hot plate, or solder fed through the back vias.</li>
+<li><strong>Battery protection uses 2 × AO3400A</strong> instead of an FS8205A, as on v5.2 (easier to hand-solder);
+   FS8205A (SOT-23-6) is a drop-in alternative.</li>
+<li><strong>Ring LED leads sit over the motors.</strong> Most ring LEDs have their through-hole leads above a motor body or
+   bracket: trim them flush.</li>
+<li><strong>Bottom NeoPixels sit over the gearboxes.</strong> Their 1.6 mm height is close to the gearbox top; check the gap
+   on the prototype.</li>
+<li><strong>Decoupling:</strong> 14 capacitors sit about 2 mm from their supply pins; C2 at the TP4056 stays at 5 mm (no room).
+   The TP4056 exposed pad has 6 GND vias for heat.</li>
+<li><strong>Two USB-C ports at the rear:</strong> J3 for data and programming, J2 for charging only. Each feeds the charger
+    through its own Schottky, so two sources never back-feed.</li>
+</ol>
+<h2 id="open-items">Open items</h2>
+<ul>
+<li><strong>No mounting holes</strong> on the v1 board yet.</li>
+<li><strong>BOM</strong> (<code>outputs/4wd_camera_robot_bom.csv</code>) and the schematic PDF need regenerating for v1.</li>
+<li><strong>IMU orientation:</strong> the socket is the v8 footprint (module standing up); the spec had it lying flat.</li>
+<li><strong>Courtyard overlaps</strong> J7/D8 and J8/D23 are accepted; check the OLED modules clear D8/D23 when fitted.</li>
+<li><strong>LCSC numbers</strong> still marked <code>check</code> in the BOM.</li>
+</ul>
+<h2 id="scripts-scripts">Scripts (<code>scripts/</code>)</h2>
+<p>The <code>gen_*.py</code> scripts built the first schematic and board from <code>circuit.py</code>. <strong>Do not rerun <code>run_all.sh</code>
+on the v1 files:</strong> the board and schematic have been edited by hand and by routing since, and a rebuild would
+overwrite that work. The scripts also still contain the Windows paths they were written with.</p>
+<table>
+<thead>
+<tr>
+<th>Script</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>circuit.py</code></td>
+<td>The circuit as Python data (parts, nets, LCSC numbers)</td>
+</tr>
+<tr>
+<td><code>gen_sch.py</code>, <code>gen_fp.py</code>, <code>gen_pcb.py</code></td>
+<td>Generate the schematic, project footprints and board</td>
+</tr>
+<tr>
+<td><code>place_opt.py</code>, <code>pinswap.json</code></td>
+<td>Placement optimiser and the pin swaps it chose</td>
+</tr>
+<tr>
+<td><code>route.py</code>, <code>textfit.py</code>, <code>silk.py</code>, <code>silkclip.py</code></td>
+<td>Schematic wiring, text placement, silkscreen placement and clipping</td>
+</tr>
+<tr>
+<td><code>fill_zones.py</code></td>
+<td>Refill the GND pours</td>
+</tr>
+<tr>
+<td><code>review.py</code>, <code>analyze.py</code></td>
+<td>Placement and board checks</td>
+</tr>
+<tr>
+<td><code>md2html.py</code></td>
+<td>Make the <code>.html</code> version of every Markdown doc. Run it after editing any <code>.md</code> file</td>
+</tr>
+</tbody>
+</table><footer>Generated from README.md by kicad/scripts/md2html.py. Edit the .md file, then run the script again.</footer></body></html>

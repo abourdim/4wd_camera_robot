@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conversation: explaining the 4WD camera robot hardware</title>
+<style>
+  :root{--ink:#1d2433;--muted:#5b6478;--bg:#f6f7fb;--line:#dfe3ec;--user:#20304f;--accent:#1a73e8}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,sans-serif}
+  header{background:linear-gradient(135deg,#20304f,#3a4f7a);color:#fff;padding:36px 20px 28px}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px}
+  header h1{margin:0 0 8px;font-size:1.9rem}
+  header p{margin:0;color:#cfd8ea}
+  nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:3}
+  nav .wrap{display:flex;gap:6px;overflow-x:auto;padding:8px 20px;white-space:nowrap}
+  nav a{font-size:.82rem;text-decoration:none;color:var(--ink);background:#eef1f7;border-radius:999px;padding:4px 10px}
+  nav a:hover{background:#dde3f0}
+  main{padding:24px 0 60px}
+  .turn{margin:26px 0}
+  .who{font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+  .user .bubble{background:var(--user);color:#fff;border-radius:16px 16px 4px 16px;padding:12px 16px;margin-left:auto;max-width:80%;width:fit-content}
+  .user .who{text-align:right}
+  .user img{display:block;max-width:100%;border-radius:8px;margin-top:8px;background:#fff}
+  .assistant .bubble{background:#fff;border:1px solid var(--line);border-radius:16px 16px 16px 4px;padding:16px 20px}
+  .bubble > :first-child{margin-top:0}
+  .bubble > :last-child{margin-bottom:0}
+  h3{font-size:1.05rem;margin:18px 0 6px}
+  table{border-collapse:collapse;width:100%;font-size:.9rem;margin:10px 0}
+  th,td{border:1px solid var(--line);padding:6px 9px;text-align:left;vertical-align:top}
+  th{background:#eef1f7}
+  code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.86em;background:#f1f3f8;border-radius:4px;padding:1px 5px}
+  pre{background:#1e2430;color:#e8ecf3;border-radius:10px;padding:14px 16px;overflow-x:auto;font-size:.82rem;line-height:1.45}
+  pre code{background:none;color:inherit;padding:0}
+  .done{background:#eef8f0;border-left:4px solid #2e8b3a;border-radius:8px;padding:8px 12px;margin:10px 0;font-size:.93rem}
+  .done b:first-child{color:#1f6a29}
+  .note{color:var(--muted);font-size:.9rem}
+  .pill{display:inline-block;font-size:.72rem;font-weight:700;color:#fff;border-radius:6px;padding:1px 7px;vertical-align:middle}
+  footer{color:var(--muted);font-size:.85rem;text-align:center;padding:10px 0 40px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Explaining the robot hardware: the conversation</h1><div class="v1-box" style="border:2px solid #d4a106;background:#fff8e1;border-radius:10px;padding:.8em 1.1em;margin:1.2em 0;font-size:.95em;color:#222"><strong>Updated 6 December 2026, v1 board.</strong> <strong>Historical page.</strong> This conversation explains why draft 0.26 split the robot into a main board and a sensor bar. In v1 the sensor bar is gone and everything sits on one board, so the reasons below no longer apply to the current design; the page is kept as a record.<ul style="margin:.4em 0 0 1.2em">
+<li><strong>One board.</strong> The sensor bar and its 14-wire cable are gone: no floor sensors (TCRT5000), no IR switch.</li>
+<li><strong>One laser distance sensor</strong> (VL53L1X) instead of three, at the front edge between the eyes, at its normal address 0x29.</li>
+<li><strong>LED rings:</strong> four PCF8574AM chips (one per ring, addresses 0x38–0x3B) instead of PCA9685 #2 and #3. Each ring LED is simply on or off.</li>
+<li><strong>Helper chip for buttons and bumpers:</strong> an XL9535, which works exactly like the XL9535 described here (same address 0x20).</li>
+<li><strong>The I²C switch for the eyes</strong> (PCA9546A) moved from 0x70 to 0x71.</li>
+<li><strong>No auto-boot:</strong> to load new firmware, hold BOOT while switching on.</li>
+</ul></div>
+  <p>How the student explainer page <code>robot_hardware_explained.html</code> was built, plus the questions about rails, the two boards, the reset pin and the cable. Project: <code>01_new_design</code> (4WD ESP32-CAM robot, KiCad).</p>
+</div></header>
+
+<nav><div class="wrap">
+  <a href="#t1">The request</a>
+  <a href="#t2">Block interactions</a>
+  <a href="#t3">What is a rail?</a>
+  <a href="#t5">Why 2 boards?</a>
+  <a href="#t7">EN: from where?</a>
+  <a href="#t8">No reset on ESP32</a>
+  <a href="#t10">Inputs &amp; outputs</a>
+  <a href="#t11">Board-to-board cable</a>
+  <a href="#t13">Is the bar screwed?</a>
+</div></nav>
+
+<main class="wrap">
+
+<!-- 0 -->
+<div class="turn user"><div class="who">You</div><div class="bubble">switch to <code>/home/abdelhak/Desktop/00_khedma/01_new_design</code></div></div>
+<div class="turn assistant"><div class="who">Claude</div><div class="bubble"><p>Done: the session moved to <code>01_new_design</code>.</p></div></div>
+
+<!-- 1 -->
+<div class="turn user" id="t1"><div class="who">You</div><div class="bubble">I need to explain the hardware to kids 14 years old and more. I need an HTML file describing each block, for example the power supply, the parts for that, their roles. Illustrations, diagrams…</div></div>
+<div class="turn assistant"><div class="who">Claude</div><div class="bubble">
+  <p>I read the circuit (<code>kicad/_generator/circuit.py</code>), the parts list, the README and the spec, then wrote <b><code>robot_hardware_explained.html</code></b>: one self-contained file with the 3D renders embedded, so it works offline and can be emailed.</p>
+  <div class="done"><b>Contents of the page</b></div>
+  <ul>
+    <li><b>The robot as a body:</b> power = heart, ESP32-CAM = brain, I²C = nerves, motors = muscles, sensors = senses, screens/LEDs/buzzer = face.</li>
+    <li><b>Electricity in 3 minutes:</b> water analogy for voltage, current and resistance; Ohm's law; ground.</li>
+    <li><b>Meet the parts:</b> resistor, capacitor, diode, LED, MOSFET, inductor, chip, switches, each with its schematic symbol and role.</li>
+    <li><b>One section per block</b> with diagrams:
+      <ul>
+        <li><b>Power:</b> power path, buck-boost graph, soft power button.</li>
+        <li><b>Brain:</b> the ESP32-CAM and its pins.</li>
+        <li><b>Nerves:</b> the I²C bus with addresses, and the I²C switch for the two OLEDs.</li>
+        <li><b>Muscles:</b> PWM waveforms, the H-bridge, skid steering.</li>
+        <li><b>Senses:</b> time of flight, IR floor sensors, bumpers, IMU, ADC, battery divider.</li>
+        <li><b>Face:</b> OLED eyes, LED rings, NeoPixels, buzzer.</li>
+      </ul></li>
+    <li><b>"Calculate it" boxes:</b> battery life, wheel speed, LED resistor, laser flight time.</li>
+    <li><b>The real board</b> with the top render, a clickable <b>quiz</b> and a <b>glossary</b>.</li>
+  </ul>
+  <p class="note">The folder was read-only at first, so the page was built in the scratchpad and copied in once you said the folder was writable.</p>
+</div></div>
+
+<!-- 2 -->
+<div class="turn user" id="t2"><div class="who">You</div><div class="bubble">do not forget to show how the blocks interact with each other</div></div>
+<div class="turn assistant"><div class="who">Claude</div><div class="bubble">
+  <div class="done"><b>Added "How the blocks work together"</b></div>
+  <ul>
+    <li><b>Wiring map:</b> every link between the six blocks: the system rail, 3.3 V, the I²C bus, the IO13 interrupt, the NeoPixel and buzzer pins, battery measurement and the "power hold" loop.</li>
+    <li><b>Table of every link:</b> from, to, what travels, through which wire or chip.</li>
+    <li><b>Five stories</b> as colour-coded steps: switching on, bumping into a chair, following a line (the control loop), low battery, plugging in USB.</li>
+    <li><b>A "Connects to…" box</b> at the end of each block's section.</li>
+  </ul>
+</div></div>
+
+<!-- 3 -->
+<div class="turn user" id="t3"><div class="who">You</div><div class="bubble">what is meant by the word rail</div></div>
+<div class="turn assistant"><div class="who">Claude</div><div class="bubble">
+  <p>A <b>rail</b> is a wire that carries one fixed supply voltage to many parts at once. On a printed board it's usually a wide copper track or a whole copper area, not a single thin wire.</p>
+  <p><b>Where the word comes from:</b> in old circuit drawings, the supply was drawn as a long horizontal line across the top of the page, with ground along the bottom. Every part hung between these two lines, like rungs on a ladder between its two rails.</p>
+<pre><code> +3.3 V ═══════╤═══════╤═══════╤═══════   ← the rail
+               │       │       │
+             chip    chip    sensor
+               │       │       │
+ GND    ═══════╧═══════╧═══════╧═══════   ← ground</code></pre>
+  <table>
+    <tr><th>Rail</th><th>Voltage</th><th>Who uses it</th></tr>
+    <tr><td><b>System rail (VSYS)</b></td><td>3.0–4.8 V. It follows the battery, or USB when plugged in.</td><td>Motors, LED rings, NeoPixels: need a lot of current, don't mind the voltage changing.</td></tr>
+    <tr><td><b>3.3 V rail (+3V3)</b></td><td>Always exactly 3.3 V</td><td>Brain and all the chips: sensitive, need a steady voltage.</td></tr>
+  </table>
+  <p><b>Water analogy:</b> a rail is like the main water pipe in a building. Every apartment connects to it at the same pressure. The voltage is the pressure, and each part is a tap.</p>
+  <p>"<b>Rail-to-rail</b>" means a signal can swing all the way from ground up to the supply. "<b>The rail dipped</b>" means the supply dropped for a moment, for example when the motors start. That's why the board has the big 470 µF capacitor.</p>
+</div></div>
+
+<!-- 4 -->
+<div class="turn user"><div class="who">You</div><div class="bubble">yes, and mention the system rail and 3.3 V rail</div></div>
+<div class="turn assistant"><div class="who">Claude</div><div class="bubble">
+  <div class="done"><b>Added "What is a rail?" to the power section</b></div>
+  <ul>
+    <li>Where the word comes from: the ladder in old circuit drawings.</li>
+    <li><b>Ladder drawing:</b> the system rail feeds motor drivers, ring LEDs and NeoPixels; the buck-boost sits between the rails; the 3.3 V rail feeds the ESP32-CAM, sensors and chips; ground runs along the bottom.</li>
+    <li><b>A card for each rail</b>, and <b>why two rails</b>: the motors make the system rail dip, and the buck-boost works like a pressure regulator so the brain doesn't restart.</li>
+    <li>The glossary entry now names both rails.</li>
+  </ul>
+</div></div>
+
+<!-- 5 -->
+<div class="turn user" id="t5"><div class="who">You</div><div class="bubble">why 2 boards</div></div>
+<div class="turn assistant"><div class="who">Claude</div><div class="bubble">
+  <p>The robot has a <b>main board</b> and a small <b>sensor bar</b>. They're separate mainly because the sensors have to face different ways from the main board.</p>
+  <h3>1. The main board lies flat</h3>
+  <p>It's also the chassis: the motors, wheels and battery hang under it. Every part on it faces <b>up</b>.</p>
+  <h3>2. The sensors can't face up</h3>
+  <ul>
+    <li>The <b>3 laser distance sensors (VL53L1X)</b> must look <b>forward</b> at obstacle height; the two side ones are turned 30° outward on small wedges.</li>
+    <li>The <b>5 floor sensors (TCRT5000)</b> must look <b>down</b> from 3–8 mm above the floor, and sit <b>ahead of the front wheels</b> so the robot sees a line or a table edge first.</li>
+  </ul>
+  <p>The sensor bar is mounted <b>standing up under the front edge</b>: its face carries the distance sensors, its bottom edge the floor sensors.</p>
+  <h3>3. The front of the robot stays clear</h3>
+  <p>The front edge holds the two OLED eyes with the camera above them. With the sensors on their own bar below, nothing blocks the eyes or the camera.</p>
+  <h3>4. One cable joins them</h3>
+  <p>A single 14-wire ribbon cable carries power, the I²C bus, the 5 floor signals, the 3 XSHUT wires and the IR on/off wire. This works because almost everything talks over the 2-wire I²C bus.</p>
+  <h3>5. Other practical reasons</h3>
+  <ul>
+    <li>The bar can be reworked or replaced on its own.</li>
+    <li>The main board keeps all its parts on the top side, which makes factory assembly cheaper.</li>
+  </ul>
+</div></div>
+<div class="turn user"><div class="who">You</div><div class="bubble">yes add</div></div>
+<div class="turn assistant"><div class="who">Claude</div><div class="bubble">
+  <div class="done"><b>Added "Why two boards?" to "The real board" section</b></div>
+  <p>A side-view drawing shows the flat main board with battery and motors under it, the OLED eye and camera at the front, and the sensor bar standing under the front edge. Its distance sensors look forward at an obstacle and its floor sensors look down at a black line. Four cards follow with the reasons.</p>
+</div></div>
+
+<!-- 7 -->
+<div class="turn user" id="t7"><div class="who">You</div><div class="bubble">
+  <img src="data:image/png;base64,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" alt="Schematic snippet: EN label, SW1 RESET switch to GND">
+  <div style="margin-top:8px">en? from where</div>
+</div></div>
+<div class="turn assistant"><div class="who">Claude</div><div class="bubble">
+  <p><b>EN</b> is a <b>net label</b>. Every pin in the schematic with the label "EN" is joined to every other one, even with no wire drawn between them. The EN net links four things:</p>
+  <table>
+    <tr><th>Part</th><th>Pin</th><th>Why it's on EN</th></tr>
+    <tr><td><b>SW1</b> (RESET button)</td><td>pin 1</td><td>Pressing it pulls EN to GND, which resets the ESP32.</td></tr>
+    <tr><td><b>Q1</b> (MMBT3904, auto-reset)</td><td>collector</td><td>The CH340C's RTS line drives Q1, so the computer can reset the ESP32 when you click "Upload".</td></tr>
+    <tr><td><b>R (10 kΩ pull-up)</b></td><td>to +3V3</td><td>Holds EN high, so the ESP32 runs normally.</td></tr>
+    <tr><td><b>J1 "EN wire"</b></td><td>test pad</td><td>Where the net leaves the board and goes to the ESP32-CAM.</td></tr>
+  </table>
+  <p><b>The catch:</b> the ESP32's EN pin is <b>not on the ESP32-CAM's 16-pin header</b>. On the module it only goes to its own small reset button. That's why there's <b>J1</b>, a 1.5 mm solder pad: you solder a short wire from J1 to the EN side of the module's reset button.</p>
+  <p><b>Without that wire:</b></p>
+  <ul>
+    <li>SW1 and the auto-reset do nothing.</li>
+    <li>Uploading still works through IO0 (Q2). You restart by switching the robot off and on.</li>
+    <li>Resetting by cutting the 3.3 V rail was rejected: the CH340C and the XL9535 (power hold) share it, so USB would drop and the robot would switch off.</li>
+  </ul>
+  <p class="note">The spec lists this as TO CONFIRM; it's design finding #1 in <code>kicad/README.md</code>.</p>
+</div></div>
+
+<!-- 8 -->
+<div class="turn user" id="t8"><div class="who">You</div><div class="bubble">no reset on esp32</div></div>
+<div class="turn assistant"><div class="who">Claude</div><div class="bubble">
+  <p>The usual AI-Thinker ESP32-CAM does have a reset, but not on the header pins: a small <b>RST push button on the back</b>. One of its legs is EN, the other GND. That leg is where the J1 wire was meant to go.</p>
+<pre><code> ESP32-CAM, back side
+ ┌──────────────────────┐
+ │ ○ 5V        3V3 ○   │
+ │ ○ GND       IO16 ○  │
+ │ ○ IO12      IO0  ○  │
+ │  ...  [RST] ...     │  ← button: one leg = EN, other leg = GND
+ └──────────────────────┘</code></pre>
+  <p>If your module has <b>no RST button at all</b>, the only other EN connection is a pin of the ESP32 chip under the metal shield, which isn't practical. Then it's better to <b>drop the reset feature</b>:</p>
+  <ul>
+    <li><b>Remove:</b> SW1, Q1 and its 10 kΩ base resistor, the 10 kΩ EN pull-up, and J1.</li>
+    <li><b>Keep:</b> SW2 (BOOT) and Q2; uploading still works.</li>
+    <li><b>To restart the brain:</b> switch the robot off and on.</li>
+  </ul>
+</div></div>
+<div class="turn user"><div class="who">You</div><div class="bubble">add to doc</div></div>
+<div class="turn assistant"><div class="who">Claude</div><div class="bubble">
+  <div class="done"><b>Added "A puzzle: the missing reset pin" to the brain section</b></div>
+  <ul>
+    <li>What EN is, and what a net label is.</li>
+    <li>A drawing of the EN net: pull-up, SW1, Q1 and pad J1, plus a hand-soldered wire to the RST button on the back of the module.</li>
+    <li>Two cards: <b>with</b> a RST button (solder the wire; multimeter tip to find the EN leg) and <b>without</b> (uploading still works, restart with the power button).</li>
+    <li>Why cutting the 3.3 V to reset was rejected.</li>
+  </ul>
+</div></div>
+
+<!-- 10 -->
+<div class="turn user" id="t10"><div class="who">You</div><div class="bubble">how blocks are connected between each other. show input signal, output…</div></div>
+<div class="turn assistant"><div class="who">Claude</div><div class="bubble">
+  <div class="done"><b>Added "Inputs and outputs of each block"</b></div>
+  <ul>
+    <li><b>The kinds of signal:</b> 8 cards with waveform drawings and the colour used in the diagrams: power, 3.3 V, digital, PWM, analog, I²C, fast serial data, outside world. Plus plain-words cards for digital, analog and PWM.</li>
+    <li><b>One "black box" diagram per block:</b> inputs on the left, outputs on the right, double arrows for both-way signals, each with its real signal name and where it comes from or goes to:
+      <table>
+        <tr><th>Block</th><th>Inputs</th><th>Outputs</th></tr>
+        <tr><td>Power</td><td>VBUS, battery, power button, <code>PWR_HOLD</code></td><td>VSYS, +3V3, <code>BAT_SENSE</code>, <code>VSYS_SENSE</code>, <code>PWR_SENSE</code>, USB data, charge LEDs</td></tr>
+        <tr><td>Brain</td><td>+3V3, USB data, <code>INT_N</code> (IO13), <code>EN</code>, <code>IO0</code>, camera</td><td>SDA, SCL, <code>NEO_DIN</code> (IO12), <code>BUZZ</code> (IO2), flash LED, Wi-Fi</td></tr>
+        <tr><td>Nerves (PCA9546A)</td><td>main bus SDA/SCL</td><td>left and right OLED buses</td></tr>
+        <tr><td>Muscles</td><td>I²C, VSYS, 3.3 V</td><td><code>MOT_xx_A/B</code> ×4, <code>PWM8–15</code></td></tr>
+        <tr><td>Senses</td><td>bumpers, buttons, power button, battery readings, distance, floor, motion</td><td>I²C answers, <code>INT_N</code>, <code>PWR_HOLD</code>, <code>XSHUT_L/C/R</code>, <code>IR_EN</code></td></tr>
+        <tr><td>Face</td><td>I²C, <code>NEO_DIN</code>, <code>BUZZ</code>, VSYS, 3.3 V</td><td>eyes, ring lights, colours, sound</td></tr>
+      </table></li>
+    <li><b>Every signal between the blocks:</b> a 26-row table with the output pin at one end and the input pin at the other, the voltages and the meaning. Pin numbers follow the final <code>pinswap.json</code>.</li>
+  </ul>
+</div></div>
+
+<!-- 11 -->
+<div class="turn user" id="t11"><div class="who">You</div><div class="bubble">how the 2 boards connect to each other</div></div>
+<div class="turn assistant"><div class="who">Claude</div><div class="bubble">
+  <p>One flat ribbon cable joins <b>J13</b> on the main board to <b>J14</b> on the sensor bar: 2 × 7 headers, 1.27 mm pitch. The plugs are <b>IDC</b> (they bite through the cable's insulation, no soldering) and keyed, so they only fit one way.</p>
+  <table>
+    <tr><th>Pin</th><th>Signal</th><th>Direction</th><th>What it's for</th></tr>
+    <tr><td>1</td><td><b>+3V3</b></td><td>main → bar</td><td>Power for all the sensors</td></tr>
+    <tr><td>2</td><td><b>GND</b></td><td>both</td><td>Ground</td></tr>
+    <tr><td>3</td><td><b>SDA</b></td><td>⇄</td><td>I²C data to and from the 3 VL53L1X</td></tr>
+    <tr><td>4</td><td><b>SCL</b></td><td>main → bar</td><td>I²C clock</td></tr>
+    <tr><td>5</td><td><b>IR_EN</b></td><td>main → bar</td><td>Floor IR LEDs on/off (XL9535 P12 → Q9)</td></tr>
+    <tr><td>6</td><td><b>XSHUT_L</b></td><td>main → bar</td><td>Wake left distance sensor (P13)</td></tr>
+    <tr><td>7</td><td><b>FLOOR2</b></td><td>bar → main</td><td>→ ADC CH2</td></tr>
+    <tr><td>8</td><td><b>FLOOR1</b></td><td>bar → main</td><td>Left floor sensor → ADC CH3</td></tr>
+    <tr><td>9</td><td><b>FLOOR3</b></td><td>bar → main</td><td>Middle floor sensor → ADC CH4</td></tr>
+    <tr><td>10</td><td><b>XSHUT_C</b></td><td>main → bar</td><td>Wake centre distance sensor (P11)</td></tr>
+    <tr><td>11</td><td><b>FLOOR4</b></td><td>bar → main</td><td>→ ADC CH1</td></tr>
+    <tr><td>12</td><td><b>XSHUT_R</b></td><td>main → bar</td><td>Wake right distance sensor (P10)</td></tr>
+    <tr><td>13</td><td><b>FLOOR5</b></td><td>bar → main</td><td>Right floor sensor → ADC CH0</td></tr>
+    <tr><td>14</td><td><b>GND</b></td><td>both</td><td>Second ground, for a solid return</td></tr>
+  </table>
+  <ul>
+    <li><b>Main → bar, 8 wires:</b> power, the I²C clock, 3 wake-up wires, 1 IR-on wire.</li>
+    <li><b>Bar → main, 5 wires:</b> the analog floor readings, 0–2.5 V each.</li>
+    <li><b>Both ways, 1 wire:</b> SDA.</li>
+  </ul>
+  <p>The sensor bar carries only simple parts: the sensor sockets, the 5 TCRT5000 with their resistors and capacitors, Q9, and a 10 µF + 100 nF energy tank. Everything it talks to (brain, ADS7830, XL9535) is on the main board, which is why 14 wires are enough.</p>
+</div></div>
+<div class="turn user"><div class="who">You</div><div class="bubble">yes</div></div>
+<div class="turn assistant"><div class="who">Claude</div><div class="bubble">
+  <div class="done"><b>Added "How the two boards connect: the 14-wire cable"</b></div>
+  <p>A colour-coded drawing of the 14 wires from J13 to J14, with direction arrows and what each pin connects to at both ends; a top view of the connector (odd and even rows, pin 1 square, notch and red stripe); and three cards for the wire directions.</p>
+</div></div>
+
+<!-- 13 -->
+<div class="turn user" id="t13"><div class="who">You</div><div class="bubble">the sensor board screwed to main board?</div></div>
+<div class="turn assistant"><div class="who">Claude</div><div class="bubble">
+  <p><b>No.</b> In the current design, nothing holds the sensor bar to the main board. The KiCad files show:</p>
+  <ul>
+    <li><b>Sensor bar:</b> 60 × 32 mm, <b>no mounting holes</b>. Its only link is the ribbon cable, which can't carry weight.</li>
+    <li><b>Main board:</b> 4 M3 holes, reserved in the spec "for the bumper bars and add-ons". Two are at the front: <b>H1</b> (x 17.5, y 4.5 mm) and <b>H2</b> (x 66.5, y 4.5 mm), 49 mm apart.</li>
+    <li><b>The spec</b> only says the bar sits "under the front edge"; how it's held isn't defined yet.</li>
+  </ul>
+  <p>So this is a gap in the design. The bar must be held firmly: the floor sensors only work 3–8 mm above the floor and the distance sensors must point straight ahead.</p>
+  <h3>The simplest fix: an L-bracket on H1 and H2</h3>
+<pre><code> side view, front →
+            M3 screw (H1 / H2)
+  main board ═══╤══════════╗
+                │ bracket  ║  ← horizontal arm screwed under the main board
+                └──────────╢
+                           ║  ← vertical arm
+                 M3 screw ─╫─ sensor bar (screwed to the vertical arm)
+                           ║
+                       floor sensors, 3–8 mm above the floor</code></pre>
+  <ul>
+    <li><b>Bracket:</b> 3D-printed or bent aluminium angle.</li>
+    <li><b>Sensor bar change:</b> add 2 × M3 holes near its top edge, 49 mm apart, at x 5.5 and 54.5 mm on the bar.</li>
+    <li><b>Height:</b> the bracket sets the floor-sensor height, so it can be tuned without redoing either board.</li>
+    <li><b>Shared holes:</b> the front bumper bar can share the same screws, or the bracket can carry it.</li>
+  </ul>
+  <p>The other option, soldering the bar at 90° onto the main board with a right-angle header, is stiffer but fixes the height and collides with J13 and the front bumpers.</p>
+  <p class="note">Adding the two holes needs a change to <code>gen_pcb.py</code> (BAR outline and holes) and a rebuild with KiCad 9's Python.</p>
+</div></div>
+
+<!-- 14 -->
+<div class="turn user"><div class="who">You</div><div class="bubble">this conversation in html well formatted</div></div>
+<div class="turn assistant"><div class="who">Claude</div><div class="bubble"><p>This page.</p></div></div>
+
+</main>
+<footer>Conversation about the "new_robot" KiCad project · 4 December 2026 · the explainer itself is <code>robot_hardware_explained.html</code></footer>
+</body>
+</html>

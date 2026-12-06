@@ -603,7 +603,7 @@ print('texts placed:', moved, '| texts with no clear spot (least overlap):', len
 
 libs = {p['lib'] for p in parts} | {'power:PWR_FLAG'} | {v[0] for v in POWER.values()}
 sch = header(root, PAPER, title_block('New 4WD camera robot - placement validation',
-                                      'Generated from new_robot_spec.html - not routed; nets join by labels'), libs) + items + \
+                                      'Generated from 4wd_camera_robot_spec.html - not routed; nets join by labels'), libs) + items + \
       [[Sym('sheet_instances'), [Sym('path'), '/', [Sym('page'), '1']]], [Sym('embedded_fonts'), Sym('no')]]
 os.makedirs(PRJ, exist_ok=True)
 open(f'{PRJ}/{NAME}.kicad_sch', 'w', encoding='utf-8').write(dump(sch) + chr(10))

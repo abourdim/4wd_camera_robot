@@ -1,6 +1,6 @@
 (export (version "E")
   (design
-    (source "/home/abdelhak/Desktop/00_khedma/01_new_design.2/01_new_design/kicad/4wd_camera_robot.kicad_sch")
+    (source "/home/abdelhak/Desktop/00_khedma/01_new_design.2/4wd_camera_robot/kicad/4wd_camera_robot.kicad_sch")
     (date "2026-12-05T16:16:43+0100")
     (tool "Eeschema 9.0.9-9.0.9~ubuntu22.04.1")
     (sheet (number "1") (name "/") (tstamps "/")
@@ -10,7 +10,7 @@
         (rev "draft 0.26")
         (date "2026-12-03")
         (source "4wd_camera_robot.kicad_sch")
-        (comment (number "1") (value "Generated from new_robot_spec.html - not routed; nets join by labels"))
+        (comment (number "1") (value "Generated from 4wd_camera_robot_spec.html - not routed; nets join by labels"))
         (comment (number "2") (value ""))
         (comment (number "3") (value ""))
         (comment (number "4") (value ""))
@@ -5064,7 +5064,7 @@
     (library (logical "Transistor_FET")
       (uri "/usr/share/kicad/symbols//Transistor_FET.kicad_sym"))
     (library (logical "4wd_camera_robot")
-      (uri "/home/abdelhak/Desktop/00_khedma/01_new_design.2/01_new_design/kicad/kicad_parts/symbols/4wd_camera_robot.kicad_sym")))
+      (uri "/home/abdelhak/Desktop/00_khedma/01_new_design.2/4wd_camera_robot/kicad/kicad_parts/symbols/4wd_camera_robot.kicad_sym")))
   (nets
     (net (code "1") (name "+3V3") (class "Default")
       (node (ref "C1") (pin "1") (pintype "passive"))
