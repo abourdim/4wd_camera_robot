@@ -1,10 +1,10 @@
-"""Build the project footprint library new_robot.pretty:
+"""Build the project footprint library 4_wd_robot.pretty:
 copies of footprints reused from earlier boards + generated hand-solder variants."""
 import os, shutil, re
 from sexp import parse, dump, find, findall, Sym
 
 PRJ = r'D:/work/dev/16_workshop/1000_share/01_new_design/kicad'
-OUT = PRJ + '/kicad_parts/footprints/new_robot.pretty'
+OUT = PRJ + '/kicad_parts/footprints/4_wd_robot.pretty'
 K = r'C:/Program Files/KiCad/9.0/share/kicad/footprints'
 V52 = r'D:/work/dev/16_workshop/01_kicad/2_esp32_cam_plugin/v5.2/kicad_parts/footprints'
 V8 = r'D:/work/dev/16_workshop/01_kicad/2_esp32_cam_plugin/v8/kicad_parts/footprints'

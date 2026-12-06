@@ -1,5 +1,5 @@
-** Drc report for new_robot.kicad_pcb **
-** Created on 2026-12-06T03:30:22+0100 **
+** Drc report for 4_wd_robot.kicad_pcb **
+** Created on 2026-12-06T03:47:15+0100 **
 ** Report includes: Errors, Warnings, Exclusions **
 
 ** Found 145 DRC violations **
@@ -41,8 +41,8 @@
     @(153,4958 mm, 74,9801 mm): Arc of D23 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(127,8487 mm, 107,5072 mm): Reference field of BZ1
     @(128,0775 mm, 108,1465 mm): Reference field of U16
+    @(127,8487 mm, 107,5072 mm): Reference field of BZ1
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
     @(128,0775 mm, 108,1465 mm): Reference field of U16

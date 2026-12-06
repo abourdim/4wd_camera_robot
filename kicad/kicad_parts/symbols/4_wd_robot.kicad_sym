@@ -1608,7 +1608,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:TSSOP-24_4.4x7.8mm_P0.65mm_HandSolder"
+		(property "Footprint" "4_wd_robot:TSSOP-24_4.4x7.8mm_P0.65mm_HandSolder"
 			(at 26.67 -25.4 0)
 			(effects
 				(font

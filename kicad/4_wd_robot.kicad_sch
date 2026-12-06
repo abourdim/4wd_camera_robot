@@ -8837,7 +8837,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "new_robot:DS037-01C-30-C"
+		(symbol "4_wd_robot:DS037-01C-30-C"
 			(pin_names
 				(offset 0.762)
 				(hide yes)
@@ -9059,7 +9059,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "new_robot:ESP32-CAM"
+		(symbol "4_wd_robot:ESP32-CAM"
 			(pin_names
 				(offset 1.016)
 			)
@@ -9486,7 +9486,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "new_robot:L9110S"
+		(symbol "4_wd_robot:L9110S"
 			(pin_names
 				(offset 1.016)
 			)
@@ -9841,7 +9841,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "new_robot:NeoPixel_5050"
+		(symbol "4_wd_robot:NeoPixel_5050"
 			(pin_names
 				(offset 1.016)
 			)
@@ -10145,7 +10145,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "new_robot:PCA9546APW"
+		(symbol "4_wd_robot:PCA9546APW"
 			(pin_names
 				(offset 1.016)
 			)
@@ -10500,7 +10500,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "new_robot:SK12D07VG4"
+		(symbol "4_wd_robot:SK12D07VG4"
 			(pin_names
 				(offset 1.016)
 			)
@@ -10705,7 +10705,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "new_robot:TCRT5000"
+		(symbol "4_wd_robot:TCRT5000"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -11177,7 +11177,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "new_robot:XL9535"
+		(symbol "4_wd_robot:XL9535"
 			(pin_names
 				(offset 1.016)
 			)
@@ -11200,7 +11200,7 @@
 					)
 				)
 			)
-			(property "Footprint" "new_robot:TSSOP-24_4.4x7.8mm_P0.65mm_HandSolder"
+			(property "Footprint" "4_wd_robot:TSSOP-24_4.4x7.8mm_P0.65mm_HandSolder"
 				(at 26.67 -25.4 0)
 				(effects
 					(font
@@ -18866,7 +18866,7 @@
 			(uuid "1c214091-6033-4c91-be64-41cad95c22b6")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0267")
 					(unit 1)
@@ -18930,7 +18930,7 @@
 			(uuid "b5ef1d2e-7396-431d-afde-99aa3479b2b2")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0273")
 					(unit 1)
@@ -18994,7 +18994,7 @@
 			(uuid "394dd65a-e4e3-4079-8fbf-593c13bac254")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0216")
 					(unit 1)
@@ -19058,7 +19058,7 @@
 			(uuid "3e55cd81-17ae-414c-9515-6fe43021f739")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR064")
 					(unit 1)
@@ -19122,7 +19122,7 @@
 			(uuid "05078314-7243-4c7d-8334-449d39bb0b9c")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR023")
 					(unit 1)
@@ -19186,7 +19186,7 @@
 			(uuid "563329d1-9df8-4176-a56a-ba8a53583602")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0131")
 					(unit 1)
@@ -19280,7 +19280,7 @@
 			(uuid "6e72ca0c-2c27-47a6-9b7e-b6dd67929d13")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D17")
 					(unit 1)
@@ -19344,7 +19344,7 @@
 			(uuid "b75db9ac-dc15-46dc-b687-e64dfc869ec2")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0260")
 					(unit 1)
@@ -19353,7 +19353,7 @@
 		)
 	)
 	(symbol
-		(lib_id "new_robot:DS037-01C-30-C")
+		(lib_id "4_wd_robot:DS037-01C-30-C")
 		(at 541.02 218.44 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -19377,7 +19377,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:SW_ROCPU_DS037-01C_THT_Horizontal"
+		(property "Footprint" "4_wd_robot:SW_ROCPU_DS037-01C_THT_Horizontal"
 			(at 541.02 218.44 0)
 			(effects
 				(font
@@ -19441,7 +19441,7 @@
 			(uuid "5349e33e-c11d-45b1-b392-cae82d90ed16")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "SW6")
 					(unit 1)
@@ -19505,7 +19505,7 @@
 			(uuid "1bc3b6ae-526c-44c4-8988-88a5fcc90421")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0146")
 					(unit 1)
@@ -19599,7 +19599,7 @@
 			(uuid "37c64517-3734-4791-a3f8-712d98dc7eec")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C44")
 					(unit 1)
@@ -19663,7 +19663,7 @@
 			(uuid "605d14b5-aca5-4ffd-9323-314742bc5e00")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0144")
 					(unit 1)
@@ -19760,7 +19760,7 @@
 			(uuid "99d5d4c1-5f0c-49d0-92ac-41c42be4ccf8")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "Q4")
 					(unit 1)
@@ -19854,7 +19854,7 @@
 			(uuid "d1edb82a-ef22-46bd-bba2-761be61eb501")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C21")
 					(unit 1)
@@ -19948,7 +19948,7 @@
 			(uuid "55c6da4d-f6aa-4932-90b6-296d2527c9b7")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C2")
 					(unit 1)
@@ -20012,7 +20012,7 @@
 			(uuid "c9679c28-f6a7-401f-86f9-dd12bc1f2718")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0148")
 					(unit 1)
@@ -20045,7 +20045,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:USB_C_Receptacle_HRO_TYPE-C-31-M-17_HandSolder"
+		(property "Footprint" "4_wd_robot:USB_C_Receptacle_HRO_TYPE-C-31-M-17_HandSolder"
 			(at 363.22 43.18 0)
 			(effects
 				(font
@@ -20121,7 +20121,7 @@
 			(uuid "e48badb1-f74f-48c2-911b-6bd77b3b3a5f")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "J2")
 					(unit 1)
@@ -20185,7 +20185,7 @@
 			(uuid "bdd8b93f-1dff-40c9-ae5f-fde4b03d7e21")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0190")
 					(unit 1)
@@ -20249,7 +20249,7 @@
 			(uuid "5d14b86d-401f-4f59-9dca-7585fdcd944a")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0114")
 					(unit 1)
@@ -20343,7 +20343,7 @@
 			(uuid "b875483e-c833-435d-893c-53f48d37ed16")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C31")
 					(unit 1)
@@ -20437,7 +20437,7 @@
 			(uuid "2c8903de-98a0-431d-b68f-ec7c72b8e30c")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R28")
 					(unit 1)
@@ -20501,7 +20501,7 @@
 			(uuid "38d3883d-29c8-4e26-b2b6-f7f76a3e880b")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0235")
 					(unit 1)
@@ -20565,7 +20565,7 @@
 			(uuid "17a60143-479b-4c3e-a803-fcd500c827b6")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0210")
 					(unit 1)
@@ -20659,7 +20659,7 @@
 			(uuid "3323954b-850e-4199-a4e6-abc17772d4e4")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R37")
 					(unit 1)
@@ -20753,7 +20753,7 @@
 			(uuid "c57f194d-4aea-4754-8a89-fd04fbc16efc")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R34")
 					(unit 1)
@@ -20817,7 +20817,7 @@
 			(uuid "0c57be71-f54f-4930-a427-b5858692a101")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR058")
 					(unit 1)
@@ -20881,7 +20881,7 @@
 			(uuid "998a0ccc-b637-4260-8bb5-647ef8539ea5")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0151")
 					(unit 1)
@@ -20945,7 +20945,7 @@
 			(uuid "d34e5b3f-0424-431b-b507-4cf32651d375")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0265")
 					(unit 1)
@@ -21009,7 +21009,7 @@
 			(uuid "b629273c-21f9-4a22-9777-82b8ea71270a")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0229")
 					(unit 1)
@@ -21073,7 +21073,7 @@
 			(uuid "e66c48be-86b3-4045-8e06-94c2c138c229")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR07")
 					(unit 1)
@@ -21137,7 +21137,7 @@
 			(uuid "1dfdc74d-a7e5-44e4-98ff-853ca9bcd6e2")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR033")
 					(unit 1)
@@ -21201,7 +21201,7 @@
 			(uuid "8bf71d64-8de2-42aa-97d2-745f0e122045")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR095")
 					(unit 1)
@@ -21265,7 +21265,7 @@
 			(uuid "5b13fc97-78d1-47ad-8898-42109e10388d")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0119")
 					(unit 1)
@@ -21329,7 +21329,7 @@
 			(uuid "ffe29f04-2996-4d7b-aa36-4aea2e0ac50c")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR073")
 					(unit 1)
@@ -21423,7 +21423,7 @@
 			(uuid "f9b91d04-c2d2-42cc-b2a4-71d8188ccf8b")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R15")
 					(unit 1)
@@ -21487,7 +21487,7 @@
 			(uuid "d4e3c4d1-cccd-4b7f-85db-8ae1e5cc9a94")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0110")
 					(unit 1)
@@ -21551,7 +21551,7 @@
 			(uuid "19048d78-9255-475e-a0af-4deffb92af0d")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0138")
 					(unit 1)
@@ -21615,7 +21615,7 @@
 			(uuid "7539bcd2-362b-4d0d-9d80-e035322ef0a4")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0128")
 					(unit 1)
@@ -21709,7 +21709,7 @@
 			(uuid "c51265f4-cd4c-427f-84d0-14af84648fa2")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R75")
 					(unit 1)
@@ -21773,7 +21773,7 @@
 			(uuid "f28f51f9-19b3-4bdb-a989-99866a901db5")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0157")
 					(unit 1)
@@ -21837,7 +21837,7 @@
 			(uuid "11b9ad54-4e5f-4000-b558-1a215d7bb6a9")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR025")
 					(unit 1)
@@ -21931,7 +21931,7 @@
 			(uuid "fd1bcb64-edb6-40d9-ae46-52bde1dda40e")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C5")
 					(unit 1)
@@ -21995,7 +21995,7 @@
 			(uuid "52ae7cf0-09b3-4578-a283-e16fa8847026")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0254")
 					(unit 1)
@@ -22092,7 +22092,7 @@
 			(uuid "3b698356-714e-458c-8971-5e228e67446f")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "Q3")
 					(unit 1)
@@ -22156,7 +22156,7 @@
 			(uuid "0cae1575-86d6-43b5-b763-5130bd7e38a8")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0214")
 					(unit 1)
@@ -22250,7 +22250,7 @@
 			(uuid "88e4e079-092c-4967-abf6-f538048fe71a")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "BZ1")
 					(unit 1)
@@ -22314,7 +22314,7 @@
 			(uuid "9fbb88a4-8c57-4501-b64a-2f452a75efd4")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0109")
 					(unit 1)
@@ -22378,7 +22378,7 @@
 			(uuid "f5f4594c-b3fd-4488-ab00-9b08c05a8da4")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0100")
 					(unit 1)
@@ -22472,7 +22472,7 @@
 			(uuid "0d4d6b7a-9f60-4843-a29f-e7a7d999cbd8")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R68")
 					(unit 1)
@@ -22566,7 +22566,7 @@
 			(uuid "bcf61b4c-3873-445d-be21-ad6d7ba8b2f2")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D16")
 					(unit 1)
@@ -22575,7 +22575,7 @@
 		)
 	)
 	(symbol
-		(lib_id "new_robot:SK12D07VG4")
+		(lib_id "4_wd_robot:SK12D07VG4")
 		(at 906.78 48.26 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -22599,7 +22599,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:SK12D07VG4"
+		(property "Footprint" "4_wd_robot:SK12D07VG4"
 			(at 906.78 48.26 0)
 			(effects
 				(font
@@ -22663,7 +22663,7 @@
 			(uuid "524ece76-f7e3-40d1-939b-bc99ca2bb719")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "SW3")
 					(unit 1)
@@ -22727,7 +22727,7 @@
 			(uuid "33b05fce-b591-4142-ad8f-fb2e02b5b91b")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0116")
 					(unit 1)
@@ -22791,7 +22791,7 @@
 			(uuid "6d9b8ee0-26b1-4129-ad65-27a8415d5a91")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0183")
 					(unit 1)
@@ -22885,7 +22885,7 @@
 			(uuid "3ccc8878-0aad-4dba-8110-70097e4306bc")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D37")
 					(unit 1)
@@ -22979,7 +22979,7 @@
 			(uuid "0d9214bc-fdaf-4fb7-b71e-9e0003854251")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R4")
 					(unit 1)
@@ -23043,7 +23043,7 @@
 			(uuid "429591df-b270-4040-99bf-a5ea865ae153")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR01")
 					(unit 1)
@@ -23107,7 +23107,7 @@
 			(uuid "8a875f7a-e7db-4cf6-96ac-51cf100632cf")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0237")
 					(unit 1)
@@ -23171,7 +23171,7 @@
 			(uuid "8410148b-af09-48c4-b6cc-5da1f2ebbc7b")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0142")
 					(unit 1)
@@ -23265,7 +23265,7 @@
 			(uuid "844d3c94-b3a1-46fe-bfd4-a0055bc9f683")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C8")
 					(unit 1)
@@ -23365,7 +23365,7 @@
 			(uuid "b60716f5-e65c-4449-b847-ab5908066318")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "J8")
 					(unit 1)
@@ -23429,7 +23429,7 @@
 			(uuid "2a22094f-e40e-40ef-ac17-74ee7189c307")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0172")
 					(unit 1)
@@ -23493,7 +23493,7 @@
 			(uuid "84e4c86e-c081-4706-b007-99bea10529c4")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR091")
 					(unit 1)
@@ -23557,7 +23557,7 @@
 			(uuid "0b71b043-19cc-4d7c-93d4-300a74bbab58")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0181")
 					(unit 1)
@@ -23651,7 +23651,7 @@
 			(uuid "f384ea85-7690-48d5-b147-77eb763bffe8")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R39")
 					(unit 1)
@@ -23715,7 +23715,7 @@
 			(uuid "778532c3-ae74-4b24-aade-9029fb1e2e51")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0179")
 					(unit 1)
@@ -23779,7 +23779,7 @@
 			(uuid "fbde3557-dc0f-4f22-ae09-db891ab1c2b6")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0153")
 					(unit 1)
@@ -23873,7 +23873,7 @@
 			(uuid "5a6ea579-5208-4438-b436-9212365cd11c")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R57")
 					(unit 1)
@@ -23967,7 +23967,7 @@
 			(uuid "8f6a63e7-d9ae-42a1-97c1-54e241952043")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R13")
 					(unit 1)
@@ -23976,7 +23976,7 @@
 		)
 	)
 	(symbol
-		(lib_id "new_robot:NeoPixel_5050")
+		(lib_id "4_wd_robot:NeoPixel_5050")
 		(at 784.86 534.67 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -24000,7 +24000,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:led_tx1812cxa_5050_hand_soldering"
+		(property "Footprint" "4_wd_robot:led_tx1812cxa_5050_hand_soldering"
 			(at 784.86 534.67 0)
 			(effects
 				(font
@@ -24067,7 +24067,7 @@
 			(uuid "a6e91af9-f9d4-4c97-9613-a2723cd350e3")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D44")
 					(unit 1)
@@ -24131,7 +24131,7 @@
 			(uuid "8d3c8a9b-16ca-4136-bd88-8205e68826e3")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#FLG05")
 					(unit 1)
@@ -24140,7 +24140,7 @@
 		)
 	)
 	(symbol
-		(lib_id "new_robot:NeoPixel_5050")
+		(lib_id "4_wd_robot:NeoPixel_5050")
 		(at 985.52 414.02 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -24164,7 +24164,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:led_tx1812cxa_5050_hand_soldering"
+		(property "Footprint" "4_wd_robot:led_tx1812cxa_5050_hand_soldering"
 			(at 985.52 414.02 0)
 			(effects
 				(font
@@ -24231,7 +24231,7 @@
 			(uuid "d4a71741-9ac4-4b59-938c-e220cc1a172c")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D25")
 					(unit 1)
@@ -24325,7 +24325,7 @@
 			(uuid "0fb6f5ba-389d-4782-a297-f07843210018")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D32")
 					(unit 1)
@@ -24419,7 +24419,7 @@
 			(uuid "a4b98b73-4640-43dd-ac08-32420b2c900b")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D28")
 					(unit 1)
@@ -24483,7 +24483,7 @@
 			(uuid "5b0accf0-7a41-4117-87a6-013a1e3b18cd")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0276")
 					(unit 1)
@@ -24577,7 +24577,7 @@
 			(uuid "128cfcd6-c8ca-4c87-a8ec-865fb9ac9be7")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R49")
 					(unit 1)
@@ -24641,7 +24641,7 @@
 			(uuid "350eabb8-d51c-45fd-8092-10a7a8b72480")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR08")
 					(unit 1)
@@ -24674,7 +24674,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:TSSOP-28_4.4x9.7mm_P0.65mm_HandSolder"
+		(property "Footprint" "4_wd_robot:TSSOP-28_4.4x9.7mm_P0.65mm_HandSolder"
 			(at 304.8 246.38 0)
 			(effects
 				(font
@@ -24813,7 +24813,7 @@
 			(uuid "9230a96b-7493-4f1c-b187-17539dcb3fca")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "U8")
 					(unit 1)
@@ -24907,7 +24907,7 @@
 			(uuid "7062fe64-153e-4db6-9e10-ecd5cc833d29")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C35")
 					(unit 1)
@@ -24971,7 +24971,7 @@
 			(uuid "4a04201f-7cec-4998-9720-9645578ced52")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0226")
 					(unit 1)
@@ -25035,7 +25035,7 @@
 			(uuid "9da7488f-aaa1-45df-993c-478384b5fd41")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0115")
 					(unit 1)
@@ -25129,7 +25129,7 @@
 			(uuid "f5d59280-8009-4869-bb09-d24232f3a89f")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R29")
 					(unit 1)
@@ -25193,7 +25193,7 @@
 			(uuid "a29699f9-9e32-43a0-961f-bb24243be7b1")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0222")
 					(unit 1)
@@ -25257,7 +25257,7 @@
 			(uuid "b5223c67-c41b-4d3b-b7dc-471b1d116ccb")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR010")
 					(unit 1)
@@ -25351,7 +25351,7 @@
 			(uuid "60317d3c-0c13-4c29-92f7-fa33bd20b33e")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C25")
 					(unit 1)
@@ -25445,7 +25445,7 @@
 			(uuid "fe453ddb-26f4-4071-97aa-7d3fb3fd3deb")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R18")
 					(unit 1)
@@ -25539,7 +25539,7 @@
 			(uuid "373e98ea-89be-4620-bc2e-d78a39748bed")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C9")
 					(unit 1)
@@ -25603,7 +25603,7 @@
 			(uuid "1a0b32a5-559a-4eaf-a179-84362e28095f")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0103")
 					(unit 1)
@@ -25667,7 +25667,7 @@
 			(uuid "010d4253-ceb2-4c3e-a3f6-c8bdf0d466f7")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0259")
 					(unit 1)
@@ -25731,7 +25731,7 @@
 			(uuid "c0183a9b-5b4a-40fe-bee2-03b95071fdb9")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR063")
 					(unit 1)
@@ -25795,7 +25795,7 @@
 			(uuid "a21cddf6-1a49-432e-a75e-45bbef0ba1f6")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0204")
 					(unit 1)
@@ -25859,7 +25859,7 @@
 			(uuid "f904a793-527f-4d6c-a1a4-58c25ce736da")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0173")
 					(unit 1)
@@ -25923,7 +25923,7 @@
 			(uuid "b7ec3416-9745-4f1a-a230-2754f388a0e3")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0191")
 					(unit 1)
@@ -26017,7 +26017,7 @@
 			(uuid "2bf92a3c-55f4-4449-804e-177a557d05c3")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R20")
 					(unit 1)
@@ -26050,7 +26050,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:USB_C_Receptacle_HRO_TYPE-C-31-M-12_HandSolder"
+		(property "Footprint" "4_wd_robot:USB_C_Receptacle_HRO_TYPE-C-31-M-12_HandSolder"
 			(at 238.76 50.8 0)
 			(effects
 				(font
@@ -26156,7 +26156,7 @@
 			(uuid "4d9a98f2-3442-4079-a23b-b36845169de3")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "J3")
 					(unit 1)
@@ -26250,7 +26250,7 @@
 			(uuid "a0a1c688-594b-4daf-82c1-8a1a4a82b5f8")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R48")
 					(unit 1)
@@ -26314,7 +26314,7 @@
 			(uuid "57491890-5f5c-428a-9b4d-06b98b5103b7")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0136")
 					(unit 1)
@@ -26378,7 +26378,7 @@
 			(uuid "db13dc86-6853-4c1b-a8b8-05f7c3cddb31")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0180")
 					(unit 1)
@@ -26387,7 +26387,7 @@
 		)
 	)
 	(symbol
-		(lib_id "new_robot:DS037-01C-30-C")
+		(lib_id "4_wd_robot:DS037-01C-30-C")
 		(at 655.32 218.44 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -26411,7 +26411,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:SW_ROCPU_DS037-01C_THT_Horizontal"
+		(property "Footprint" "4_wd_robot:SW_ROCPU_DS037-01C_THT_Horizontal"
 			(at 655.32 218.44 0)
 			(effects
 				(font
@@ -26475,7 +26475,7 @@
 			(uuid "d48118be-e8ff-42d7-b208-14a5d218bc62")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "SW8")
 					(unit 1)
@@ -26539,7 +26539,7 @@
 			(uuid "b44cb803-143f-40c1-8472-ee094075ce95")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0176")
 					(unit 1)
@@ -26603,7 +26603,7 @@
 			(uuid "775f19fb-8e38-4cef-afb8-e7a195d7bc00")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR017")
 					(unit 1)
@@ -26718,7 +26718,7 @@
 			(uuid "0282a554-3ee1-4ad6-b0e4-5514b6472265")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "J12")
 					(unit 1)
@@ -26782,7 +26782,7 @@
 			(uuid "d2afaba7-82a3-4382-a39f-487c2bb94271")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR077")
 					(unit 1)
@@ -26876,7 +26876,7 @@
 			(uuid "8e57eb66-faaf-40d5-bc36-6c5ac7214176")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C39")
 					(unit 1)
@@ -26940,7 +26940,7 @@
 			(uuid "97aadb57-d9de-4aa9-be2d-c121220b5049")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0205")
 					(unit 1)
@@ -27034,7 +27034,7 @@
 			(uuid "58e055da-573d-4029-a29c-d7c0272fe74c")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R16")
 					(unit 1)
@@ -27069,7 +27069,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "new_robot:SOIC-16_3.9x9.9mm_P1.27mm_HandSolder"
+		(property "Footprint" "4_wd_robot:SOIC-16_3.9x9.9mm_P1.27mm_HandSolder"
 			(at 862.33 246.38 0)
 			(effects
 				(font
@@ -27178,7 +27178,7 @@
 			(uuid "8c989ae8-aba4-4e81-8e76-0ec082a551cb")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "U10")
 					(unit 1)
@@ -27272,7 +27272,7 @@
 			(uuid "36cddaf4-2fd2-4542-a1f1-7817f818125c")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D33")
 					(unit 1)
@@ -27336,7 +27336,7 @@
 			(uuid "ba330f56-15b4-4e00-8367-2f19453c4645")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR042")
 					(unit 1)
@@ -27400,7 +27400,7 @@
 			(uuid "0919c3ef-3d69-484b-b8a1-98fc8f98f2dc")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0278")
 					(unit 1)
@@ -27464,7 +27464,7 @@
 			(uuid "4045c79f-d9f4-40c2-bee1-10e60606ec00")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0117")
 					(unit 1)
@@ -27528,7 +27528,7 @@
 			(uuid "141f9c6e-5129-4e90-8157-5ec7e7addbec")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR036")
 					(unit 1)
@@ -27592,7 +27592,7 @@
 			(uuid "e9d91177-4dff-4788-9856-9157e200716e")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#FLG01")
 					(unit 1)
@@ -27686,7 +27686,7 @@
 			(uuid "4de2d062-69fd-4128-98f2-da4ffb54e82d")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R17")
 					(unit 1)
@@ -27750,7 +27750,7 @@
 			(uuid "6681704a-3d0c-4654-b95d-704b91fabaa4")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR090")
 					(unit 1)
@@ -27814,7 +27814,7 @@
 			(uuid "86165fd4-6906-4f8c-b83e-c2818192fc03")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0139")
 					(unit 1)
@@ -27878,7 +27878,7 @@
 			(uuid "1c57f1e6-f612-4a94-93fb-7b42e2e04fad")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0244")
 					(unit 1)
@@ -27942,7 +27942,7 @@
 			(uuid "4e4d8663-75ca-4fb8-8ad1-7260c24a8ee9")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0158")
 					(unit 1)
@@ -28036,7 +28036,7 @@
 			(uuid "c767349a-6c95-4e9d-8692-c53c212d8c9b")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C33")
 					(unit 1)
@@ -28100,7 +28100,7 @@
 			(uuid "9c63c0c0-1cf0-4fbb-996e-f51ca60761f7")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0135")
 					(unit 1)
@@ -28164,7 +28164,7 @@
 			(uuid "f157f83e-adad-4d4a-bfb9-3da4cb51cc61")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR079")
 					(unit 1)
@@ -28228,7 +28228,7 @@
 			(uuid "01429a29-f345-4df6-86b6-bb8003999db7")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR035")
 					(unit 1)
@@ -28237,7 +28237,7 @@
 		)
 	)
 	(symbol
-		(lib_id "new_robot:L9110S")
+		(lib_id "4_wd_robot:L9110S")
 		(at 308.61 361.95 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -28261,7 +28261,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:so-8_HandSolder"
+		(property "Footprint" "4_wd_robot:so-8_HandSolder"
 			(at 308.61 361.95 0)
 			(effects
 				(font
@@ -28340,7 +28340,7 @@
 			(uuid "63f84ccf-926b-4409-95eb-9b3c657c46c3")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "U14")
 					(unit 1)
@@ -28434,7 +28434,7 @@
 			(uuid "10070451-9c41-40d2-a04b-58a501281c60")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C40")
 					(unit 1)
@@ -28469,7 +28469,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "new_robot:SOIC-16_3.9x9.9mm_P1.27mm_HandSolder"
+		(property "Footprint" "4_wd_robot:SOIC-16_3.9x9.9mm_P1.27mm_HandSolder"
 			(at 1012.19 246.38 0)
 			(effects
 				(font
@@ -28578,7 +28578,7 @@
 			(uuid "4359ac40-460b-4d9e-97ec-18344bf597e3")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "U12")
 					(unit 1)
@@ -28642,7 +28642,7 @@
 			(uuid "3c2c29ab-9935-49ba-8fc8-7e3f456ac22c")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0125")
 					(unit 1)
@@ -28736,7 +28736,7 @@
 			(uuid "41f943c1-f56b-43ae-93de-0eaf1ffd1afc")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R47")
 					(unit 1)
@@ -28800,7 +28800,7 @@
 			(uuid "d0d9339b-42c1-4290-a98e-25b342e3f885")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0112")
 					(unit 1)
@@ -28864,7 +28864,7 @@
 			(uuid "e00e7403-c26c-417f-8ff7-3ed54824a1b7")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR015")
 					(unit 1)
@@ -28958,7 +28958,7 @@
 			(uuid "00bde700-3386-43d4-b1bc-134df00dde52")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D31")
 					(unit 1)
@@ -29052,7 +29052,7 @@
 			(uuid "60780937-15ce-43f8-a282-707e83f59e93")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C32")
 					(unit 1)
@@ -29116,7 +29116,7 @@
 			(uuid "db325fa1-d4b5-4d21-a352-c49215039e11")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0206")
 					(unit 1)
@@ -29210,7 +29210,7 @@
 			(uuid "bb368642-2c07-4e0c-bed7-e490da0c6446")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C29")
 					(unit 1)
@@ -29316,7 +29316,7 @@
 			(uuid "dc3a5c1b-a3d1-46c0-8299-ac103dcfad2f")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "U2")
 					(unit 1)
@@ -29380,7 +29380,7 @@
 			(uuid "9e4207aa-288a-43f1-966f-224c675e4eda")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0198")
 					(unit 1)
@@ -29474,7 +29474,7 @@
 			(uuid "d0bcbca2-37d7-49f8-abf6-2cf46ef381a2")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D23")
 					(unit 1)
@@ -29538,7 +29538,7 @@
 			(uuid "383abda5-eeb2-42ec-ab77-38655772f8d3")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR032")
 					(unit 1)
@@ -29602,7 +29602,7 @@
 			(uuid "f9c8e08f-99a8-4afd-836b-c4d3bdaf5361")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0241")
 					(unit 1)
@@ -29696,7 +29696,7 @@
 			(uuid "b0586c8a-8211-4e6d-8207-115bc9393223")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D6")
 					(unit 1)
@@ -29760,7 +29760,7 @@
 			(uuid "05bf2689-96b8-4837-a916-0cccf8b79d0b")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR055")
 					(unit 1)
@@ -29824,7 +29824,7 @@
 			(uuid "b2823830-13e0-4029-81b8-de6cc2e459b6")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#FLG03")
 					(unit 1)
@@ -29888,7 +29888,7 @@
 			(uuid "7a56ccef-415c-46a7-bf09-88e583e70f84")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0266")
 					(unit 1)
@@ -29952,7 +29952,7 @@
 			(uuid "104a0c4c-001d-4aca-871b-a38a1ed147be")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0243")
 					(unit 1)
@@ -30016,7 +30016,7 @@
 			(uuid "4477a071-d9b0-459c-88d1-5e3c2cd033f4")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0274")
 					(unit 1)
@@ -30080,7 +30080,7 @@
 			(uuid "2c919e9c-a54d-4587-b7d8-2846746cdcb6")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR075")
 					(unit 1)
@@ -30174,7 +30174,7 @@
 			(uuid "dccd86d6-a6a7-4920-8d53-179ebddb10a5")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R21")
 					(unit 1)
@@ -30238,7 +30238,7 @@
 			(uuid "9a2bc565-e938-42aa-84c4-ce337411a13f")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0166")
 					(unit 1)
@@ -30302,7 +30302,7 @@
 			(uuid "8e26fbfb-7759-43eb-8534-2acd8dd71929")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR031")
 					(unit 1)
@@ -30366,7 +30366,7 @@
 			(uuid "85c286b1-2123-40b2-856a-51c9c4e08658")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0215")
 					(unit 1)
@@ -30460,7 +30460,7 @@
 			(uuid "2f5d8958-8591-4bab-993c-c856a02665df")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R70")
 					(unit 1)
@@ -30554,7 +30554,7 @@
 			(uuid "cf978b43-9d1d-4957-a39a-4faca86eca0c")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R38")
 					(unit 1)
@@ -30651,7 +30651,7 @@
 			(uuid "4c69d046-66c7-4684-85d0-1f8a7b9f8385")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "Q1")
 					(unit 1)
@@ -30715,7 +30715,7 @@
 			(uuid "b564a495-3108-4987-b43f-a78c6699ca91")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR043")
 					(unit 1)
@@ -30809,7 +30809,7 @@
 			(uuid "0645dcb3-1a68-4045-8d83-b9b50d0a1b10")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C43")
 					(unit 1)
@@ -30873,7 +30873,7 @@
 			(uuid "88a6fd58-f26e-4bd9-89d8-f43728b8082a")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0185")
 					(unit 1)
@@ -30937,7 +30937,7 @@
 			(uuid "b41aff49-52d9-46e6-a281-41cd982bd960")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0263")
 					(unit 1)
@@ -30946,7 +30946,7 @@
 		)
 	)
 	(symbol
-		(lib_id "new_robot:NeoPixel_5050")
+		(lib_id "4_wd_robot:NeoPixel_5050")
 		(at 927.1 414.02 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -30970,7 +30970,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:led_tx1812cxa_5050_hand_soldering"
+		(property "Footprint" "4_wd_robot:led_tx1812cxa_5050_hand_soldering"
 			(at 927.1 414.02 0)
 			(effects
 				(font
@@ -31037,7 +31037,7 @@
 			(uuid "7b8a93a4-d950-4c61-925d-b6bd68cae613")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D24")
 					(unit 1)
@@ -31101,7 +31101,7 @@
 			(uuid "f3c72989-bdfa-4574-b045-f8953c7b1820")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR054")
 					(unit 1)
@@ -31165,7 +31165,7 @@
 			(uuid "5b8eba4b-8597-4837-8452-d35fa2dc9102")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR047")
 					(unit 1)
@@ -31198,7 +31198,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:BatteryHolder_18650_1x_THT"
+		(property "Footprint" "4_wd_robot:BatteryHolder_18650_1x_THT"
 			(at 459.74 50.8 0)
 			(effects
 				(font
@@ -31259,7 +31259,7 @@
 			(uuid "a88fc993-b31d-4d5d-a3e6-be72550944b3")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "BT1")
 					(unit 1)
@@ -31323,7 +31323,7 @@
 			(uuid "95035e89-90e4-4323-8f2e-ff88d6ce5dac")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0143")
 					(unit 1)
@@ -31387,7 +31387,7 @@
 			(uuid "681e9ebc-550b-4ad9-a1fe-96b6414dd933")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0137")
 					(unit 1)
@@ -31451,7 +31451,7 @@
 			(uuid "7018d60a-cd8b-45ca-ad14-f22f60a9f313")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR014")
 					(unit 1)
@@ -31515,7 +31515,7 @@
 			(uuid "cb06f0f9-5254-47e8-a243-3f74015c291c")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0118")
 					(unit 1)
@@ -31609,7 +31609,7 @@
 			(uuid "8f422b2d-b675-41d9-9a2e-74972eb0b779")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R63")
 					(unit 1)
@@ -31673,7 +31673,7 @@
 			(uuid "43efb396-cd6e-43f3-9883-9c0e062b5c11")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0248")
 					(unit 1)
@@ -31737,7 +31737,7 @@
 			(uuid "b782267f-8d32-41c3-9b4e-9db9cc18dc65")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0197")
 					(unit 1)
@@ -31801,7 +31801,7 @@
 			(uuid "880096a3-db50-4737-84fa-6a2aa1f70773")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0108")
 					(unit 1)
@@ -31865,7 +31865,7 @@
 			(uuid "437d5c05-114c-4d39-827d-52bb0b41a2d8")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR011")
 					(unit 1)
@@ -31929,7 +31929,7 @@
 			(uuid "0728b107-ab6c-471f-a25b-1e3d498ea516")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0249")
 					(unit 1)
@@ -31993,7 +31993,7 @@
 			(uuid "84479a39-2962-4fea-9246-cd2b993d0e29")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR082")
 					(unit 1)
@@ -32026,7 +32026,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:ESOP-8_EP_HandSolder"
+		(property "Footprint" "4_wd_robot:ESOP-8_EP_HandSolder"
 			(at 622.3 53.34 0)
 			(effects
 				(font
@@ -32108,7 +32108,7 @@
 			(uuid "c10c1f66-3ef9-4fc3-9c0f-c36aacd10668")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "U3")
 					(unit 1)
@@ -32172,7 +32172,7 @@
 			(uuid "74f5466e-4c12-4f74-8e02-017dc634c080")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0159")
 					(unit 1)
@@ -32266,7 +32266,7 @@
 			(uuid "d354af27-1733-4430-9b3f-bfdfa0d749dd")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R55")
 					(unit 1)
@@ -32360,7 +32360,7 @@
 			(uuid "98e945e7-31bb-4b7a-8e2f-5ef28c511889")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "SW2")
 					(unit 1)
@@ -32424,7 +32424,7 @@
 			(uuid "ac34465c-fc7c-45d3-b7b6-af392dc24d5a")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0218")
 					(unit 1)
@@ -32488,7 +32488,7 @@
 			(uuid "4b44fb07-03d7-4af1-84ef-e6b4dd6b9ff7")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR074")
 					(unit 1)
@@ -32552,7 +32552,7 @@
 			(uuid "fa3c995c-684b-48c7-9df3-b95dcff86b01")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR072")
 					(unit 1)
@@ -32646,7 +32646,7 @@
 			(uuid "543c8515-7bd5-4a69-914c-62bc8b0282fe")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R24")
 					(unit 1)
@@ -32740,7 +32740,7 @@
 			(uuid "c3207f0e-2d6e-495d-909f-6420107055e0")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R50")
 					(unit 1)
@@ -32804,7 +32804,7 @@
 			(uuid "1e2b1607-b51e-4a25-b036-bc4871ce1a07")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR056")
 					(unit 1)
@@ -32868,7 +32868,7 @@
 			(uuid "dca9c601-c5b2-47d1-a21f-250122caf2b5")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0171")
 					(unit 1)
@@ -32932,7 +32932,7 @@
 			(uuid "a38478be-0c13-46ad-8e08-3c5e5b885944")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR05")
 					(unit 1)
@@ -32996,7 +32996,7 @@
 			(uuid "67b731f8-8c13-4bca-a2ce-7255729409eb")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0258")
 					(unit 1)
@@ -33090,7 +33090,7 @@
 			(uuid "89776ed5-937c-443e-9bca-7effaaf82623")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R71")
 					(unit 1)
@@ -33154,7 +33154,7 @@
 			(uuid "5a14edf4-4819-4bef-b3e4-9fd30046df94")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0231")
 					(unit 1)
@@ -33218,7 +33218,7 @@
 			(uuid "56f3ef19-ee3a-47a5-8819-b70778eb124f")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0101")
 					(unit 1)
@@ -33282,7 +33282,7 @@
 			(uuid "87d68aa0-3ee4-407d-808a-06068f67101e")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0238")
 					(unit 1)
@@ -33291,7 +33291,7 @@
 		)
 	)
 	(symbol
-		(lib_id "new_robot:DS037-01C-30-C")
+		(lib_id "4_wd_robot:DS037-01C-30-C")
 		(at 596.9 218.44 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -33315,7 +33315,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:SW_ROCPU_DS037-01C_THT_Horizontal"
+		(property "Footprint" "4_wd_robot:SW_ROCPU_DS037-01C_THT_Horizontal"
 			(at 596.9 218.44 0)
 			(effects
 				(font
@@ -33379,7 +33379,7 @@
 			(uuid "22c714ca-cc77-4842-b06f-cfd6d2aed983")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "SW7")
 					(unit 1)
@@ -33443,7 +33443,7 @@
 			(uuid "1107d790-d40b-4c2a-b26d-f9a1fa31ee65")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0178")
 					(unit 1)
@@ -33452,7 +33452,7 @@
 		)
 	)
 	(symbol
-		(lib_id "new_robot:ESP32-CAM")
+		(lib_id "4_wd_robot:ESP32-CAM")
 		(at 33.02 35.56 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -33476,7 +33476,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:ESP32-CAM"
+		(property "Footprint" "4_wd_robot:ESP32-CAM"
 			(at 33.02 35.56 0)
 			(effects
 				(font
@@ -33579,7 +33579,7 @@
 			(uuid "02313b8b-0ba1-449e-8ff4-6f53882597b5")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "U1")
 					(unit 1)
@@ -33643,7 +33643,7 @@
 			(uuid "e2d321f1-4ed5-4b6b-8a8e-aa0bda292095")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0163")
 					(unit 1)
@@ -33737,7 +33737,7 @@
 			(uuid "17694c37-5dba-4e5d-a7e4-d65214bccf1e")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R3")
 					(unit 1)
@@ -33801,7 +33801,7 @@
 			(uuid "7f6d8317-72de-4d78-a663-f5ac796d2030")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR062")
 					(unit 1)
@@ -33865,7 +33865,7 @@
 			(uuid "fd983abd-e109-434c-bd5c-de91036f7df3")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0223")
 					(unit 1)
@@ -33929,7 +33929,7 @@
 			(uuid "57f3cb55-8b0c-4d3e-9af1-463ad9656e66")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR022")
 					(unit 1)
@@ -34023,7 +34023,7 @@
 			(uuid "9fb9ff7a-3fc3-498b-aa84-87c353559aff")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C34")
 					(unit 1)
@@ -34087,7 +34087,7 @@
 			(uuid "d67e65a2-4bdd-4099-93a5-3b4ca4aeb4c9")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0213")
 					(unit 1)
@@ -34151,7 +34151,7 @@
 			(uuid "65fdbb9b-ff13-4627-b45c-b6d981dae170")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR044")
 					(unit 1)
@@ -34215,7 +34215,7 @@
 			(uuid "baf37fb7-536a-4616-a4a0-b0d29eefadce")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0193")
 					(unit 1)
@@ -34309,7 +34309,7 @@
 			(uuid "88de1385-869e-4efa-824f-039187de0469")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D39")
 					(unit 1)
@@ -34403,7 +34403,7 @@
 			(uuid "253f7a04-96b1-484f-8c04-c3f1bbc5cfaf")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R36")
 					(unit 1)
@@ -34467,7 +34467,7 @@
 			(uuid "208767cb-92a4-492e-aa58-7e073f03f32a")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0129")
 					(unit 1)
@@ -34561,7 +34561,7 @@
 			(uuid "53e32548-177a-4673-826c-0aecef20b723")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D40")
 					(unit 1)
@@ -34655,7 +34655,7 @@
 			(uuid "4d15cf7b-30dd-491e-ab6f-9d99c6f5f834")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R27")
 					(unit 1)
@@ -34688,7 +34688,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:D_SOD-123_HandSolder"
+		(property "Footprint" "4_wd_robot:D_SOD-123_HandSolder"
 			(at 321.31 35.56 0)
 			(effects
 				(font
@@ -34749,7 +34749,7 @@
 			(uuid "a165d3c9-1dc4-4337-bb76-fd93b4f0be0e")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D1")
 					(unit 1)
@@ -34813,7 +34813,7 @@
 			(uuid "8de149b0-fbea-4418-ab89-5758cfb8fdfa")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0264")
 					(unit 1)
@@ -34907,7 +34907,7 @@
 			(uuid "eb5d4561-f601-4870-a6b8-0bd9df2a279a")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D12")
 					(unit 1)
@@ -34971,7 +34971,7 @@
 			(uuid "2a1c367f-77fb-4d30-a1b9-cc35770f67a8")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0106")
 					(unit 1)
@@ -35035,7 +35035,7 @@
 			(uuid "98e2fded-3fa7-4349-ba83-0f6455a17b70")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0236")
 					(unit 1)
@@ -35099,7 +35099,7 @@
 			(uuid "327c7c59-76b5-421f-ae27-12a20eded881")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0160")
 					(unit 1)
@@ -35163,7 +35163,7 @@
 			(uuid "c3988e03-5618-4de6-b5c6-1a78540706d5")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0272")
 					(unit 1)
@@ -35257,7 +35257,7 @@
 			(uuid "55b59b12-b585-47d2-8256-9fc9ff0c1d3c")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D8")
 					(unit 1)
@@ -35351,7 +35351,7 @@
 			(uuid "e6bc31f9-98cb-4015-9249-28060cc44298")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C45")
 					(unit 1)
@@ -35415,7 +35415,7 @@
 			(uuid "1da1ea5a-62a8-47c8-b047-7cf018b9a561")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0105")
 					(unit 1)
@@ -35424,7 +35424,7 @@
 		)
 	)
 	(symbol
-		(lib_id "new_robot:L9110S")
+		(lib_id "4_wd_robot:L9110S")
 		(at 425.45 420.37 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -35448,7 +35448,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:so-8_HandSolder"
+		(property "Footprint" "4_wd_robot:so-8_HandSolder"
 			(at 425.45 420.37 0)
 			(effects
 				(font
@@ -35527,7 +35527,7 @@
 			(uuid "91be31d9-7c93-4744-a352-3c9b4063a0c8")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "U18")
 					(unit 1)
@@ -35591,7 +35591,7 @@
 			(uuid "fa42f773-cd17-4db0-8366-d1524845ca63")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR030")
 					(unit 1)
@@ -35655,7 +35655,7 @@
 			(uuid "08f3a207-4379-405a-9051-699fe0bf6235")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR083")
 					(unit 1)
@@ -35719,7 +35719,7 @@
 			(uuid "46848889-769f-42b0-82de-52f17c7d024f")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0262")
 					(unit 1)
@@ -35813,7 +35813,7 @@
 			(uuid "ecdd7dd8-47d8-4437-9d1b-2c22e7d5cb67")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R26")
 					(unit 1)
@@ -35907,7 +35907,7 @@
 			(uuid "a6996d07-ad19-4ab1-95ff-cf12260fbdfb")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D15")
 					(unit 1)
@@ -35971,7 +35971,7 @@
 			(uuid "97e61dbc-316e-41b4-8970-cebf5d40a796")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0245")
 					(unit 1)
@@ -35980,7 +35980,7 @@
 		)
 	)
 	(symbol
-		(lib_id "new_robot:NeoPixel_5050")
+		(lib_id "4_wd_robot:NeoPixel_5050")
 		(at 784.86 415.29 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -36004,7 +36004,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:led_tx1812cxa_5050_hand_soldering"
+		(property "Footprint" "4_wd_robot:led_tx1812cxa_5050_hand_soldering"
 			(at 784.86 415.29 0)
 			(effects
 				(font
@@ -36071,7 +36071,7 @@
 			(uuid "f774028f-5b52-4342-a4c5-76884ef5116d")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D26")
 					(unit 1)
@@ -36165,7 +36165,7 @@
 			(uuid "8c8626df-e6e0-478e-bfea-05c282764293")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C22")
 					(unit 1)
@@ -36259,7 +36259,7 @@
 			(uuid "736e7fe8-a969-44e5-98bf-4fb51abdf422")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R46")
 					(unit 1)
@@ -36323,7 +36323,7 @@
 			(uuid "a203810d-f1c0-441d-8eb1-fe251964f98d")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR04")
 					(unit 1)
@@ -36417,7 +36417,7 @@
 			(uuid "e284d272-ee2f-4fc0-bcd5-2beafacb9615")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "J11")
 					(unit 1)
@@ -36481,7 +36481,7 @@
 			(uuid "2e11d5e3-4634-4bae-b030-1542181a5838")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR085")
 					(unit 1)
@@ -36545,7 +36545,7 @@
 			(uuid "aafb0286-0ad6-4cc0-9533-66cae5355724")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR026")
 					(unit 1)
@@ -36639,7 +36639,7 @@
 			(uuid "9a55dea4-a8bb-4e7d-9a06-c7a18a97ac6a")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C41")
 					(unit 1)
@@ -36703,7 +36703,7 @@
 			(uuid "1af614cf-c459-49b0-a598-4a59c9b9a4d0")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR039")
 					(unit 1)
@@ -36767,7 +36767,7 @@
 			(uuid "d9c507af-13e1-4121-9115-02ba25e27133")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0220")
 					(unit 1)
@@ -36831,7 +36831,7 @@
 			(uuid "b7dc98ff-d00b-446d-b408-ad402fcd8c20")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0192")
 					(unit 1)
@@ -36925,7 +36925,7 @@
 			(uuid "1c08a0cb-bcf3-482a-a834-36d35cd21f6a")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R6")
 					(unit 1)
@@ -37019,7 +37019,7 @@
 			(uuid "00747379-62d8-4175-9ccf-7527cc359c16")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R44")
 					(unit 1)
@@ -37113,7 +37113,7 @@
 			(uuid "9510496f-9557-4e6a-bf1e-89dcd275dcb5")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D43")
 					(unit 1)
@@ -37122,7 +37122,7 @@
 		)
 	)
 	(symbol
-		(lib_id "new_robot:L9110S")
+		(lib_id "4_wd_robot:L9110S")
 		(at 425.45 361.95 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -37146,7 +37146,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:so-8_HandSolder"
+		(property "Footprint" "4_wd_robot:so-8_HandSolder"
 			(at 425.45 361.95 0)
 			(effects
 				(font
@@ -37225,7 +37225,7 @@
 			(uuid "9ca29abf-d116-4193-8009-17f4ed4cb3d1")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "U15")
 					(unit 1)
@@ -37319,7 +37319,7 @@
 			(uuid "b6b7b4af-cb6b-4a73-9859-8d80a90ab6c5")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R60")
 					(unit 1)
@@ -37383,7 +37383,7 @@
 			(uuid "670d3435-3c3e-42d6-a09a-33667f5f4eed")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0219")
 					(unit 1)
@@ -37489,7 +37489,7 @@
 			(uuid "49d5e1dc-7545-4285-94df-7dd2f352f578")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "U4")
 					(unit 1)
@@ -37583,7 +37583,7 @@
 			(uuid "dbac5c72-25db-4743-b774-89299052de0d")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D9")
 					(unit 1)
@@ -37647,7 +37647,7 @@
 			(uuid "d71adcab-ce6a-4c68-8e6d-87c428c3ec06")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0256")
 					(unit 1)
@@ -37741,7 +37741,7 @@
 			(uuid "edaa5612-1e19-4898-ac84-0cb6af691cdf")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R73")
 					(unit 1)
@@ -37774,7 +37774,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:TSSOP-16_4.4x5mm_P0.65mm_HandSolder"
+		(property "Footprint" "4_wd_robot:TSSOP-16_4.4x5mm_P0.65mm_HandSolder"
 			(at 182.88 236.22 0)
 			(effects
 				(font
@@ -37877,7 +37877,7 @@
 			(uuid "75eade04-2043-425f-8510-d95c2c976515")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "U7")
 					(unit 1)
@@ -37941,7 +37941,7 @@
 			(uuid "6ffe9fc8-8873-49f4-9f7f-c8a6d82bccaa")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR080")
 					(unit 1)
@@ -38005,7 +38005,7 @@
 			(uuid "fe4fb695-e85e-4639-b6b1-91fb14b70e89")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0224")
 					(unit 1)
@@ -38069,7 +38069,7 @@
 			(uuid "5e7f448a-d4a3-4958-8f0f-ab921df380e4")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0164")
 					(unit 1)
@@ -38133,7 +38133,7 @@
 			(uuid "a6f850d9-96f3-46e0-8815-08631eb03e56")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0234")
 					(unit 1)
@@ -38227,7 +38227,7 @@
 			(uuid "c5996632-488c-4096-95b0-a01f74cf83df")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C36")
 					(unit 1)
@@ -38260,7 +38260,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:D_SOD-123_HandSolder"
+		(property "Footprint" "4_wd_robot:D_SOD-123_HandSolder"
 			(at 600.71 101.6 0)
 			(effects
 				(font
@@ -38321,7 +38321,7 @@
 			(uuid "304c06a3-ea68-48ef-a684-7e91cc1287b7")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D7")
 					(unit 1)
@@ -38415,7 +38415,7 @@
 			(uuid "e0311c51-503f-4b77-927f-a281da6bc40a")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R22")
 					(unit 1)
@@ -38479,7 +38479,7 @@
 			(uuid "07e1c3e9-3251-4af4-95ef-42c359e56948")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR084")
 					(unit 1)
@@ -38573,7 +38573,7 @@
 			(uuid "e136f541-02ee-4b48-af96-53c52c6a9eb7")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R33")
 					(unit 1)
@@ -38606,7 +38606,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:D_SOD-123_HandSolder"
+		(property "Footprint" "4_wd_robot:D_SOD-123_HandSolder"
 			(at 412.75 35.56 0)
 			(effects
 				(font
@@ -38667,7 +38667,7 @@
 			(uuid "127e569f-10e4-461e-a405-d32f03e9f0f2")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D2")
 					(unit 1)
@@ -38761,7 +38761,7 @@
 			(uuid "896f89d3-477a-43fc-ab76-8e1873176223")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R76")
 					(unit 1)
@@ -38825,7 +38825,7 @@
 			(uuid "c646f388-aab1-49bc-be2b-8c0d311fa85d")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR046")
 					(unit 1)
@@ -38919,7 +38919,7 @@
 			(uuid "a2c9e3bd-bd15-493d-9444-cfb189922e04")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R11")
 					(unit 1)
@@ -38952,7 +38952,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:Texas_DRC0010J_ThermalVias_HandSolder"
+		(property "Footprint" "4_wd_robot:Texas_DRC0010J_ThermalVias_HandSolder"
 			(at 744.22 147.32 0)
 			(effects
 				(font
@@ -39040,7 +39040,7 @@
 			(uuid "f98f6f9f-df42-438c-8512-27b3be77123d")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "U6")
 					(unit 1)
@@ -39104,7 +39104,7 @@
 			(uuid "7fce98e9-b237-490e-afec-ef904ba96753")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR065")
 					(unit 1)
@@ -39198,7 +39198,7 @@
 			(uuid "74bde296-df3e-400a-bb3c-a8eaeed30d83")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D22")
 					(unit 1)
@@ -39292,7 +39292,7 @@
 			(uuid "e3459092-1acb-448a-ad7f-b551698cf3b4")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R41")
 					(unit 1)
@@ -39386,7 +39386,7 @@
 			(uuid "e4b02a54-9772-4c24-a6b3-1149da6510be")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R66")
 					(unit 1)
@@ -39450,7 +39450,7 @@
 			(uuid "28d5811c-2273-4fd3-ae4f-4690b6af85e8")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR078")
 					(unit 1)
@@ -39514,7 +39514,7 @@
 			(uuid "418323a3-6c82-419b-9dee-2bac39c3d7c7")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR038")
 					(unit 1)
@@ -39547,7 +39547,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:SW_SPST_Omron_B3FS-100xP_HandSolder"
+		(property "Footprint" "4_wd_robot:SW_SPST_Omron_B3FS-100xP_HandSolder"
 			(at 172.72 35.56 0)
 			(effects
 				(font
@@ -39608,7 +39608,7 @@
 			(uuid "8995c097-ea5d-42b5-af9c-859a02bcdf9f")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "SW1")
 					(unit 1)
@@ -39672,7 +39672,7 @@
 			(uuid "b680f0a6-9606-4fe5-9918-fb10a8376577")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR071")
 					(unit 1)
@@ -39707,7 +39707,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "new_robot:SOIC-16_3.9x9.9mm_P1.27mm_HandSolder"
+		(property "Footprint" "4_wd_robot:SOIC-16_3.9x9.9mm_P1.27mm_HandSolder"
 			(at 937.26 246.38 0)
 			(effects
 				(font
@@ -39816,7 +39816,7 @@
 			(uuid "d2a4d82b-ac3c-4c5c-9c48-9a6317dd63a4")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "U11")
 					(unit 1)
@@ -39910,7 +39910,7 @@
 			(uuid "e191e14d-43dc-47c3-b634-491ff8fa0300")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D18")
 					(unit 1)
@@ -40004,7 +40004,7 @@
 			(uuid "fb2ba3e6-930c-44f3-9575-971e024b0949")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C15")
 					(unit 1)
@@ -40068,7 +40068,7 @@
 			(uuid "88f82fce-c3a8-4e99-adc4-0cb30cb15dae")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR066")
 					(unit 1)
@@ -40132,7 +40132,7 @@
 			(uuid "c173e773-dec9-4154-9cc4-33d324a8c3e9")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0208")
 					(unit 1)
@@ -40196,7 +40196,7 @@
 			(uuid "979940db-f663-483e-a01e-583014b6d902")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0255")
 					(unit 1)
@@ -40290,7 +40290,7 @@
 			(uuid "5f62ef6d-cb12-4813-9310-f54579e35bca")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R52")
 					(unit 1)
@@ -40384,7 +40384,7 @@
 			(uuid "0429bbbc-c065-40b4-945d-8fd939252515")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C28")
 					(unit 1)
@@ -40478,7 +40478,7 @@
 			(uuid "3f04fd32-3b69-4193-a610-f7a920c03e18")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D41")
 					(unit 1)
@@ -40542,7 +40542,7 @@
 			(uuid "ae913f8e-93b8-46ab-a54a-9b19d863a221")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR06")
 					(unit 1)
@@ -40606,7 +40606,7 @@
 			(uuid "37fef5fc-98c7-4485-b601-3d679dfede04")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR098")
 					(unit 1)
@@ -40670,7 +40670,7 @@
 			(uuid "cbb80c7b-701e-4011-98fe-6cca807e2f40")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0124")
 					(unit 1)
@@ -40764,7 +40764,7 @@
 			(uuid "5d7994f3-5a72-4c98-ac44-d1252baec1d9")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R77")
 					(unit 1)
@@ -40858,7 +40858,7 @@
 			(uuid "a77a6c30-18d3-4c6b-a92e-fa2374bfcd1c")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R72")
 					(unit 1)
@@ -40952,7 +40952,7 @@
 			(uuid "846cf53a-a19d-45f3-b9c2-56c862040533")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D5")
 					(unit 1)
@@ -41046,7 +41046,7 @@
 			(uuid "404a9de1-1554-4a2d-8473-f8e85573c3f3")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C11")
 					(unit 1)
@@ -41140,7 +41140,7 @@
 			(uuid "f64b3c7e-3289-443e-bb5a-05ab18e4838d")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R12")
 					(unit 1)
@@ -41204,7 +41204,7 @@
 			(uuid "fe28f377-a850-4700-98dd-a3e8d222c4ea")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR096")
 					(unit 1)
@@ -41298,7 +41298,7 @@
 			(uuid "7565e3b5-8acb-4816-ac51-b01541bc2d2d")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C37")
 					(unit 1)
@@ -41362,7 +41362,7 @@
 			(uuid "72f0b4b7-9611-4018-85c3-081b6f476d6e")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR051")
 					(unit 1)
@@ -41456,7 +41456,7 @@
 			(uuid "f9d746bf-8c5f-4342-ba41-158324a34d66")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R65")
 					(unit 1)
@@ -41520,7 +41520,7 @@
 			(uuid "07015a00-6a1a-4ac4-9efb-70f50b2cd0ab")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0261")
 					(unit 1)
@@ -41614,7 +41614,7 @@
 			(uuid "bd95a234-7a99-4209-a158-7432f85487ae")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R32")
 					(unit 1)
@@ -41708,7 +41708,7 @@
 			(uuid "3ad2295c-75c1-499b-a0f5-f58f58ee9409")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R43")
 					(unit 1)
@@ -41772,7 +41772,7 @@
 			(uuid "d5f6b1aa-2385-4750-b0bd-74cfc5175ffb")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0102")
 					(unit 1)
@@ -41869,7 +41869,7 @@
 			(uuid "d0e9285a-3be3-456b-9be9-a2595914a895")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "Q2")
 					(unit 1)
@@ -41933,7 +41933,7 @@
 			(uuid "89e498ca-721c-4f4c-84b2-816aaa71dac6")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0187")
 					(unit 1)
@@ -41966,7 +41966,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:D_SOD-123_HandSolder"
+		(property "Footprint" "4_wd_robot:D_SOD-123_HandSolder"
 			(at 768.35 35.56 0)
 			(effects
 				(font
@@ -42027,7 +42027,7 @@
 			(uuid "ffbc54b0-e52b-4c12-acc4-3ecfb57cbe1c")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D3")
 					(unit 1)
@@ -42091,7 +42091,7 @@
 			(uuid "5f5aa7b5-bc5d-4f9e-a95b-eb1b219f4420")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR09")
 					(unit 1)
@@ -42185,7 +42185,7 @@
 			(uuid "ce947571-05bf-4db9-8a30-5fb8d4002f7a")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D13")
 					(unit 1)
@@ -42249,7 +42249,7 @@
 			(uuid "734fedb7-7d08-4372-b9e2-c561ddfdde38")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#FLG04")
 					(unit 1)
@@ -42313,7 +42313,7 @@
 			(uuid "e9f53675-85e7-4ed1-a3ee-5a3659d5eac9")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0225")
 					(unit 1)
@@ -42322,7 +42322,7 @@
 		)
 	)
 	(symbol
-		(lib_id "new_robot:NeoPixel_5050")
+		(lib_id "4_wd_robot:NeoPixel_5050")
 		(at 929.64 537.21 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -42346,7 +42346,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:led_tx1812cxa_5050_hand_soldering"
+		(property "Footprint" "4_wd_robot:led_tx1812cxa_5050_hand_soldering"
 			(at 929.64 537.21 0)
 			(effects
 				(font
@@ -42413,7 +42413,7 @@
 			(uuid "79909ad3-3e66-49de-b758-5331ae9e3487")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D46")
 					(unit 1)
@@ -42477,7 +42477,7 @@
 			(uuid "c412d9b5-48ac-43c0-ab6b-80fceca73f42")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR024")
 					(unit 1)
@@ -42571,7 +42571,7 @@
 			(uuid "2f268385-8981-40aa-8c8e-2e631dec134c")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R45")
 					(unit 1)
@@ -42635,7 +42635,7 @@
 			(uuid "5ba8e948-3d01-41f7-852b-4549b4dbb22b")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0111")
 					(unit 1)
@@ -42699,7 +42699,7 @@
 			(uuid "500cff4a-e3b1-4667-b6a4-2a0b14fdee82")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR028")
 					(unit 1)
@@ -42763,7 +42763,7 @@
 			(uuid "297b05d2-b1a2-47e2-a490-6a6a79353a74")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0227")
 					(unit 1)
@@ -42827,7 +42827,7 @@
 			(uuid "3dd19812-9c07-4409-a572-655316447160")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0195")
 					(unit 1)
@@ -42891,7 +42891,7 @@
 			(uuid "046b9339-86e2-4f92-8053-d3295f0f225c")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0201")
 					(unit 1)
@@ -42955,7 +42955,7 @@
 			(uuid "0b3d1bbf-7c98-4bf9-b01a-afdadd101169")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR037")
 					(unit 1)
@@ -43019,7 +43019,7 @@
 			(uuid "d5f95963-9436-4168-9b79-e0f2d98b68f4")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0232")
 					(unit 1)
@@ -43113,7 +43113,7 @@
 			(uuid "9ea063bc-7715-43ec-8710-029d919a74fe")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D14")
 					(unit 1)
@@ -43177,7 +43177,7 @@
 			(uuid "b8627096-3d38-4cc3-a6fd-8b9411e19256")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0182")
 					(unit 1)
@@ -43241,7 +43241,7 @@
 			(uuid "fe909fb0-154d-4b08-b027-bdc720198168")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR029")
 					(unit 1)
@@ -43305,7 +43305,7 @@
 			(uuid "32555a5b-82e9-4727-9936-d51a066ae5a9")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0189")
 					(unit 1)
@@ -43369,7 +43369,7 @@
 			(uuid "9bade9aa-f7fe-4b25-8c50-ef8f2171de12")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0126")
 					(unit 1)
@@ -43433,7 +43433,7 @@
 			(uuid "a5945ef4-90bd-4b0c-8601-83fa7c1e4b59")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0120")
 					(unit 1)
@@ -43527,7 +43527,7 @@
 			(uuid "0fc9bba5-0452-4f4a-b4f0-26380000a5c3")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D29")
 					(unit 1)
@@ -43591,7 +43591,7 @@
 			(uuid "1912ce14-85d0-4e16-a30a-ca0234487c33")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR067")
 					(unit 1)
@@ -43685,7 +43685,7 @@
 			(uuid "c174931e-4fad-40df-9c84-73540865a386")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R42")
 					(unit 1)
@@ -43749,7 +43749,7 @@
 			(uuid "03d55954-c32e-4baa-8786-73e89907a978")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0196")
 					(unit 1)
@@ -43843,7 +43843,7 @@
 			(uuid "56b890be-13a1-4cff-829b-7e1c5e9d8fe6")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R5")
 					(unit 1)
@@ -43907,7 +43907,7 @@
 			(uuid "047b7059-0f90-4abe-838f-d37488f72f3d")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR097")
 					(unit 1)
@@ -43971,7 +43971,7 @@
 			(uuid "a7d46760-5fd2-4ce9-9a62-86b37d159aa3")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0154")
 					(unit 1)
@@ -44035,7 +44035,7 @@
 			(uuid "536306f8-b8b1-4d78-9f04-3d8b1e275a3d")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0199")
 					(unit 1)
@@ -44132,7 +44132,7 @@
 			(uuid "93a03a0f-55ca-4bc9-967f-0e2215424b34")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "Q5")
 					(unit 1)
@@ -44226,7 +44226,7 @@
 			(uuid "b8526a8d-2821-4144-b71b-10f4e6d6e516")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D19")
 					(unit 1)
@@ -44320,7 +44320,7 @@
 			(uuid "4f3c95dd-da4f-4010-947d-dc0920d32d9d")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C10")
 					(unit 1)
@@ -44384,7 +44384,7 @@
 			(uuid "c8991beb-7bac-402e-8b2a-70b1ef634b6b")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0270")
 					(unit 1)
@@ -44478,7 +44478,7 @@
 			(uuid "babbdc58-435a-40b0-a531-949af17fa260")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R1")
 					(unit 1)
@@ -44542,7 +44542,7 @@
 			(uuid "5344b9f9-fef8-4861-8a02-f4546d2e500a")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0233")
 					(unit 1)
@@ -44606,7 +44606,7 @@
 			(uuid "3f87a04e-60ab-4d2b-907e-742e3cf9a4df")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0251")
 					(unit 1)
@@ -44670,7 +44670,7 @@
 			(uuid "4543abe2-6fb3-44d1-8107-8ea6478ed3e3")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR02")
 					(unit 1)
@@ -44764,7 +44764,7 @@
 			(uuid "b19fb0cc-741f-4641-8d23-c5af7c0c5e1d")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D21")
 					(unit 1)
@@ -44858,7 +44858,7 @@
 			(uuid "1f5c4e86-a07a-450d-a1cc-d60cb354abfa")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D30")
 					(unit 1)
@@ -44922,7 +44922,7 @@
 			(uuid "8d6bc42d-3cb7-45e8-b41b-cc5f5e3292bc")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0107")
 					(unit 1)
@@ -44986,7 +44986,7 @@
 			(uuid "6fd80b6f-84fa-4d74-8d19-f28103b19440")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0275")
 					(unit 1)
@@ -45050,7 +45050,7 @@
 			(uuid "1ad34a7c-f1d2-4fd3-9e1e-f44ef0f84d38")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR099")
 					(unit 1)
@@ -45144,7 +45144,7 @@
 			(uuid "367cd5f6-81e5-43b5-b47e-cde1ee44eed1")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R64")
 					(unit 1)
@@ -45208,7 +45208,7 @@
 			(uuid "d4e6a3d1-addc-41b6-8954-1f65237cdd35")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR021")
 					(unit 1)
@@ -45217,7 +45217,7 @@
 		)
 	)
 	(symbol
-		(lib_id "new_robot:L9110S")
+		(lib_id "4_wd_robot:L9110S")
 		(at 308.61 420.37 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -45241,7 +45241,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:so-8_HandSolder"
+		(property "Footprint" "4_wd_robot:so-8_HandSolder"
 			(at 308.61 420.37 0)
 			(effects
 				(font
@@ -45320,7 +45320,7 @@
 			(uuid "ca7ce596-f75d-4b38-8777-ddf5d6baead9")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "U17")
 					(unit 1)
@@ -45329,7 +45329,7 @@
 		)
 	)
 	(symbol
-		(lib_id "new_robot:PCA9546APW")
+		(lib_id "4_wd_robot:PCA9546APW")
 		(at 45.72 378.46 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -45353,7 +45353,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:TSSOP-16_4.4x5mm_P0.65mm_HandSolder"
+		(property "Footprint" "4_wd_robot:TSSOP-16_4.4x5mm_P0.65mm_HandSolder"
 			(at 45.72 378.46 0)
 			(effects
 				(font
@@ -45456,7 +45456,7 @@
 			(uuid "efa7190f-3cbd-4957-bbd1-79b48934013e")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "U16")
 					(unit 1)
@@ -45550,7 +45550,7 @@
 			(uuid "33418f98-a498-4b8c-aa8e-ca8cec0ee782")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C20")
 					(unit 1)
@@ -45614,7 +45614,7 @@
 			(uuid "af35a188-4980-4f53-9e9c-e27ea394c7c0")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0155")
 					(unit 1)
@@ -45708,7 +45708,7 @@
 			(uuid "d200d031-0b6f-42fb-9a98-eaae65dec718")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C26")
 					(unit 1)
@@ -45802,7 +45802,7 @@
 			(uuid "f99a26af-e219-4179-ae51-eb312bce8d61")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C27")
 					(unit 1)
@@ -45896,7 +45896,7 @@
 			(uuid "2a8bfc63-36d2-4b93-89fb-74ff1bd4bf47")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C19")
 					(unit 1)
@@ -45960,7 +45960,7 @@
 			(uuid "be892ce6-a2eb-4aaa-963e-89390ea31671")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0140")
 					(unit 1)
@@ -46024,7 +46024,7 @@
 			(uuid "00361c61-fc22-40d3-b661-80c4546b86b7")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0257")
 					(unit 1)
@@ -46088,7 +46088,7 @@
 			(uuid "68ff78e9-99f2-4d6c-89d2-37cc11ae8944")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0211")
 					(unit 1)
@@ -46152,7 +46152,7 @@
 			(uuid "5503ff72-a3fb-4a2e-a710-8d7ab93820fc")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0168")
 					(unit 1)
@@ -46216,7 +46216,7 @@
 			(uuid "c85d5409-d5d9-4528-93b3-081a48ea6de4")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0174")
 					(unit 1)
@@ -46251,7 +46251,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "new_robot:SOIC-16_3.9x9.9mm_P1.27mm_HandSolder"
+		(property "Footprint" "4_wd_robot:SOIC-16_3.9x9.9mm_P1.27mm_HandSolder"
 			(at 787.4 246.38 0)
 			(effects
 				(font
@@ -46360,7 +46360,7 @@
 			(uuid "b26efeca-dccd-4308-a458-f6d7d04779e8")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "U9")
 					(unit 1)
@@ -46454,7 +46454,7 @@
 			(uuid "74c1c908-129a-4bfe-85cb-175891848cce")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R14")
 					(unit 1)
@@ -46518,7 +46518,7 @@
 			(uuid "fbeeb579-7bfd-44ef-9147-b595fcbe8b28")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0152")
 					(unit 1)
@@ -46582,7 +46582,7 @@
 			(uuid "fb192af8-c225-424c-831e-cf160c1baf8b")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0246")
 					(unit 1)
@@ -46646,7 +46646,7 @@
 			(uuid "73cf6165-1218-4fe0-8923-5ac4c1dc5b0f")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0203")
 					(unit 1)
@@ -46710,7 +46710,7 @@
 			(uuid "792637f4-371e-43f7-849b-72d39c1815ef")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR057")
 					(unit 1)
@@ -46743,7 +46743,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:CP_Elec_6.3x7.7_HandSolder"
+		(property "Footprint" "4_wd_robot:CP_Elec_6.3x7.7_HandSolder"
 			(at 840.74 146.05 0)
 			(effects
 				(font
@@ -46804,7 +46804,7 @@
 			(uuid "a6e63ae7-4519-4b29-82c0-d55b7779efd7")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C12")
 					(unit 1)
@@ -46868,7 +46868,7 @@
 			(uuid "070247de-50ad-4a05-b1f2-9b259bc3fdb1")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0175")
 					(unit 1)
@@ -46932,7 +46932,7 @@
 			(uuid "623e88d4-cac2-446a-90b5-1310542a2ce7")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR068")
 					(unit 1)
@@ -46941,7 +46941,7 @@
 		)
 	)
 	(symbol
-		(lib_id "new_robot:NeoPixel_5050")
+		(lib_id "4_wd_robot:NeoPixel_5050")
 		(at 982.98 537.21 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -46965,7 +46965,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:led_tx1812cxa_5050_hand_soldering"
+		(property "Footprint" "4_wd_robot:led_tx1812cxa_5050_hand_soldering"
 			(at 982.98 537.21 0)
 			(effects
 				(font
@@ -47032,7 +47032,7 @@
 			(uuid "79bb5952-7808-4be5-bd3a-c4a0fadc3ee8")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D47")
 					(unit 1)
@@ -47041,7 +47041,7 @@
 		)
 	)
 	(symbol
-		(lib_id "new_robot:NeoPixel_5050")
+		(lib_id "4_wd_robot:NeoPixel_5050")
 		(at 840.74 415.29 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -47065,7 +47065,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:led_tx1812cxa_5050_hand_soldering"
+		(property "Footprint" "4_wd_robot:led_tx1812cxa_5050_hand_soldering"
 			(at 840.74 415.29 0)
 			(effects
 				(font
@@ -47132,7 +47132,7 @@
 			(uuid "38be8fdb-ecb9-4d85-ae56-2f8d036bcc97")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D27")
 					(unit 1)
@@ -47196,7 +47196,7 @@
 			(uuid "793ecdc0-d004-433c-92a3-20c1762afc2e")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR094")
 					(unit 1)
@@ -47260,7 +47260,7 @@
 			(uuid "b22ded76-1c4a-49e1-a135-f4b35d19959f")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR016")
 					(unit 1)
@@ -47354,7 +47354,7 @@
 			(uuid "bcaf61bd-76fd-4303-a9e9-adaa83d3ff31")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C18")
 					(unit 1)
@@ -47448,7 +47448,7 @@
 			(uuid "651ce7a8-db01-4642-b89f-a9a058e6aacf")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C38")
 					(unit 1)
@@ -47512,7 +47512,7 @@
 			(uuid "f7db4b12-87c8-424a-adb3-6404c86ece28")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR076")
 					(unit 1)
@@ -47606,7 +47606,7 @@
 			(uuid "90a1045b-bc1b-496d-bb82-dffa6a983a6e")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "J6")
 					(unit 1)
@@ -47700,7 +47700,7 @@
 			(uuid "1f8b3ee5-987d-4543-a024-bec24f22948f")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R53")
 					(unit 1)
@@ -47733,7 +47733,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:L_Changjiang_FXL0630"
+		(property "Footprint" "4_wd_robot:L_Changjiang_FXL0630"
 			(at 730.25 147.32 0)
 			(effects
 				(font
@@ -47794,7 +47794,7 @@
 			(uuid "a4eac2a4-ce20-4957-b165-d87df9d9f740")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "L1")
 					(unit 1)
@@ -47888,7 +47888,7 @@
 			(uuid "1ad330f0-08fc-4d69-a7c2-d6a34ceced76")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R59")
 					(unit 1)
@@ -47952,7 +47952,7 @@
 			(uuid "05b55a9e-cf34-46ce-b109-9f5f0b0f0166")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0184")
 					(unit 1)
@@ -48046,7 +48046,7 @@
 			(uuid "34a53c16-fe9a-4a57-bd34-b172353febee")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R7")
 					(unit 1)
@@ -48164,7 +48164,7 @@
 			(uuid "b558b5a2-b3de-4d4f-a596-eec6099e8eba")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "J4")
 					(unit 1)
@@ -48228,7 +48228,7 @@
 			(uuid "bf7604d6-77fb-4194-b931-736c394a3109")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0134")
 					(unit 1)
@@ -48292,7 +48292,7 @@
 			(uuid "3a1c1de6-c578-40b6-8dff-ba4e5fb6f900")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0268")
 					(unit 1)
@@ -48386,7 +48386,7 @@
 			(uuid "232909f5-44a8-4166-a378-de19f2ac9792")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R40")
 					(unit 1)
@@ -48450,7 +48450,7 @@
 			(uuid "7c3c5875-69b7-4291-9f9c-284140c7b94a")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR081")
 					(unit 1)
@@ -48483,7 +48483,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:SW_SPST_Omron_B3FS-100xP_HandSolder"
+		(property "Footprint" "4_wd_robot:SW_SPST_Omron_B3FS-100xP_HandSolder"
 			(at 38.1 132.08 0)
 			(effects
 				(font
@@ -48544,7 +48544,7 @@
 			(uuid "d3bb9311-0083-4d39-9755-66a19cf94568")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "SW4")
 					(unit 1)
@@ -48638,7 +48638,7 @@
 			(uuid "7eaf9022-248b-447d-ad81-ff182a719a12")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R69")
 					(unit 1)
@@ -48702,7 +48702,7 @@
 			(uuid "add82e53-f1bb-4b06-8f46-80cd117d6954")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR069")
 					(unit 1)
@@ -48796,7 +48796,7 @@
 			(uuid "ea2a1d55-3a0b-4866-bc66-95ed1c16619f")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D42")
 					(unit 1)
@@ -48860,7 +48860,7 @@
 			(uuid "01394851-baf9-465f-a837-7fabdcbb58d0")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0212")
 					(unit 1)
@@ -48924,7 +48924,7 @@
 			(uuid "c4da748d-b82e-45f5-829c-b8214b3a5c1d")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#FLG02")
 					(unit 1)
@@ -48988,7 +48988,7 @@
 			(uuid "acd0581e-0fd2-4e8a-9a1e-3863cb34c35d")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR03")
 					(unit 1)
@@ -49082,7 +49082,7 @@
 			(uuid "8dc28d9a-b586-400e-96a9-f0f6d97ec081")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C42")
 					(unit 1)
@@ -49146,7 +49146,7 @@
 			(uuid "49e9b596-89ad-4fd4-ad1e-6d9340c99def")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0209")
 					(unit 1)
@@ -49210,7 +49210,7 @@
 			(uuid "642d7469-c3c4-4151-a885-2b709df2072c")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0186")
 					(unit 1)
@@ -49304,7 +49304,7 @@
 			(uuid "a5b3cff8-65b9-4b4d-86b6-f7adf3ce8d44")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C13")
 					(unit 1)
@@ -49398,7 +49398,7 @@
 			(uuid "83dc4eb0-d0e5-4594-8768-0b16bdad5daa")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C16")
 					(unit 1)
@@ -49462,7 +49462,7 @@
 			(uuid "17eb3a09-763d-4b96-9b10-e8bda1097e7b")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR070")
 					(unit 1)
@@ -49556,7 +49556,7 @@
 			(uuid "eeaad9e8-8201-4c1a-8ebf-7072625340b4")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D36")
 					(unit 1)
@@ -49620,7 +49620,7 @@
 			(uuid "73198f00-67d4-4b1c-92bc-19dcaf4e8e43")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR053")
 					(unit 1)
@@ -49684,7 +49684,7 @@
 			(uuid "51e76976-dde5-4611-8985-b773730a372d")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR013")
 					(unit 1)
@@ -49748,7 +49748,7 @@
 			(uuid "ce8cb64d-633a-414d-84d7-9ab328d06172")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0145")
 					(unit 1)
@@ -49842,7 +49842,7 @@
 			(uuid "6fc342ee-c541-4df3-842b-6f256ac3a91f")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R56")
 					(unit 1)
@@ -49936,7 +49936,7 @@
 			(uuid "17025cfb-1db4-4b8b-bcbd-c05a07445703")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R61")
 					(unit 1)
@@ -50000,7 +50000,7 @@
 			(uuid "9b90967c-5390-42d2-aa57-816389ae3361")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0161")
 					(unit 1)
@@ -50009,7 +50009,7 @@
 		)
 	)
 	(symbol
-		(lib_id "new_robot:XL9535")
+		(lib_id "4_wd_robot:XL9535")
 		(at 48.26 248.92 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -50033,7 +50033,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:TSSOP-24_4.4x7.8mm_P0.65mm_HandSolder"
+		(property "Footprint" "4_wd_robot:TSSOP-24_4.4x7.8mm_P0.65mm_HandSolder"
 			(at 48.26 248.92 0)
 			(effects
 				(font
@@ -50160,7 +50160,7 @@
 			(uuid "b701edc0-903e-41c1-82a7-51eee9e33453")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "U13")
 					(unit 1)
@@ -50224,7 +50224,7 @@
 			(uuid "aa8f67fb-0c95-4a97-8a94-4507440b8171")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0121")
 					(unit 1)
@@ -50288,7 +50288,7 @@
 			(uuid "49b77dc1-0ced-4bbb-aa3b-1e05fbe530e5")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0149")
 					(unit 1)
@@ -50382,7 +50382,7 @@
 			(uuid "a78217e4-d24d-4c02-98b0-dddd8193addf")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "J10")
 					(unit 1)
@@ -50476,7 +50476,7 @@
 			(uuid "2dc3ad26-2cbb-449c-b3dc-f55e4e5e94a8")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D34")
 					(unit 1)
@@ -50570,7 +50570,7 @@
 			(uuid "9d74e3aa-81af-4839-ad05-1a265bfb805a")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R54")
 					(unit 1)
@@ -50634,7 +50634,7 @@
 			(uuid "6a1b1adc-4d2f-41cf-a666-163057dd64d2")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR018")
 					(unit 1)
@@ -50698,7 +50698,7 @@
 			(uuid "d9524dd3-f04a-4241-bc1f-44ad906ff400")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0170")
 					(unit 1)
@@ -50792,7 +50792,7 @@
 			(uuid "293d151d-c65d-451d-9ff5-cb3d8030079e")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C24")
 					(unit 1)
@@ -50886,7 +50886,7 @@
 			(uuid "b480921d-653b-4b85-b23b-f432b017170e")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R8")
 					(unit 1)
@@ -50950,7 +50950,7 @@
 			(uuid "e95c69af-4671-498c-b875-9526799a0806")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR034")
 					(unit 1)
@@ -51014,7 +51014,7 @@
 			(uuid "2971ca81-dcc2-435b-93af-bd8b8ff104c1")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0230")
 					(unit 1)
@@ -51108,7 +51108,7 @@
 			(uuid "e32b00da-861b-4c9b-9044-801ce36bdc4d")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R19")
 					(unit 1)
@@ -51202,7 +51202,7 @@
 			(uuid "d8faf52b-ef32-4c89-82ff-181fa3623cec")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D11")
 					(unit 1)
@@ -51266,7 +51266,7 @@
 			(uuid "8e80d36c-d180-44ea-9324-bb4cbd6a3109")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0253")
 					(unit 1)
@@ -51360,7 +51360,7 @@
 			(uuid "f003c1d7-f927-4701-b3a9-57c4b3dabe60")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C17")
 					(unit 1)
@@ -51454,7 +51454,7 @@
 			(uuid "e60fcf26-07b0-48f8-baf2-68cb6adc3352")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D20")
 					(unit 1)
@@ -51518,7 +51518,7 @@
 			(uuid "fcc1b70f-567c-4387-baa8-aebe827ee22f")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0147")
 					(unit 1)
@@ -51612,7 +51612,7 @@
 			(uuid "2f2ec4ea-64db-4719-ba40-5d11cdfdba1f")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R35")
 					(unit 1)
@@ -51621,7 +51621,7 @@
 		)
 	)
 	(symbol
-		(lib_id "new_robot:NeoPixel_5050")
+		(lib_id "4_wd_robot:NeoPixel_5050")
 		(at 840.74 534.67 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -51645,7 +51645,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:led_tx1812cxa_5050_hand_soldering"
+		(property "Footprint" "4_wd_robot:led_tx1812cxa_5050_hand_soldering"
 			(at 840.74 534.67 0)
 			(effects
 				(font
@@ -51712,7 +51712,7 @@
 			(uuid "dd7c1dfa-ac94-491a-8db6-5f56f07e26b6")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D45")
 					(unit 1)
@@ -51776,7 +51776,7 @@
 			(uuid "ef51b306-c2af-4e06-90b1-0fb4f8aa96ee")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0271")
 					(unit 1)
@@ -51870,7 +51870,7 @@
 			(uuid "6b2373ff-744c-449e-b18b-ef0b1d6cecd3")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D35")
 					(unit 1)
@@ -51934,7 +51934,7 @@
 			(uuid "f8f62961-3f50-4120-854d-386c53d0879f")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0207")
 					(unit 1)
@@ -52028,7 +52028,7 @@
 			(uuid "ee5e06a2-142f-48ec-998d-4f527ebd39a4")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D10")
 					(unit 1)
@@ -52092,7 +52092,7 @@
 			(uuid "32e71114-e94f-4ec7-a08d-d72720b84277")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0247")
 					(unit 1)
@@ -52156,7 +52156,7 @@
 			(uuid "cbed8e43-0952-465e-a24e-07b064e2737e")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR048")
 					(unit 1)
@@ -52220,7 +52220,7 @@
 			(uuid "d506aa93-2644-4e9f-bbfd-ec6b2ddd48cc")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0141")
 					(unit 1)
@@ -52284,7 +52284,7 @@
 			(uuid "87144df9-f602-4f55-bcff-9da5d9f77d4f")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0122")
 					(unit 1)
@@ -52348,7 +52348,7 @@
 			(uuid "428617ef-2156-49e3-a0ca-cfe2cecf6fea")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0123")
 					(unit 1)
@@ -52412,7 +52412,7 @@
 			(uuid "30e9f641-6d93-4f12-abf6-2e844268fa88")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0130")
 					(unit 1)
@@ -52506,7 +52506,7 @@
 			(uuid "0d0aaf01-69ae-4449-b36c-00224bfc7fe6")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R51")
 					(unit 1)
@@ -52539,7 +52539,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:GY-521_MPU6050_PinSocket_1x08_Vertical"
+		(property "Footprint" "4_wd_robot:GY-521_MPU6050_PinSocket_1x08_Vertical"
 			(at 154.94 365.76 0)
 			(effects
 				(font
@@ -52618,7 +52618,7 @@
 			(uuid "22d85d61-bba5-47c3-a98e-f2ad79983d14")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "J9")
 					(unit 1)
@@ -52712,7 +52712,7 @@
 			(uuid "d94a9b5b-2671-4813-a99c-7440c882d45e")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C30")
 					(unit 1)
@@ -52776,7 +52776,7 @@
 			(uuid "7de007ba-61c2-41e6-a2f0-5f6d96dfc419")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0177")
 					(unit 1)
@@ -52809,7 +52809,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:SW_SPST_Omron_B3FS-100xP_HandSolder"
+		(property "Footprint" "4_wd_robot:SW_SPST_Omron_B3FS-100xP_HandSolder"
 			(at 68.58 132.08 0)
 			(effects
 				(font
@@ -52870,7 +52870,7 @@
 			(uuid "62923532-1bf8-40b9-83cd-9df02620b042")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "SW5")
 					(unit 1)
@@ -52934,7 +52934,7 @@
 			(uuid "f54c771b-6868-46e8-b10a-432f21c3b81b")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0202")
 					(unit 1)
@@ -53031,7 +53031,7 @@
 			(uuid "fda166ee-edb2-4798-b12f-a6485abbcb21")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "Q6")
 					(unit 1)
@@ -53125,7 +53125,7 @@
 			(uuid "6837f4f0-7398-4914-a41d-e01c551de82f")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C14")
 					(unit 1)
@@ -53189,7 +53189,7 @@
 			(uuid "04d96496-04b8-43dd-b093-95fc70a3c816")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0165")
 					(unit 1)
@@ -53283,7 +53283,7 @@
 			(uuid "da45e331-583f-414d-9e69-f26e3adcefe9")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R23")
 					(unit 1)
@@ -53347,7 +53347,7 @@
 			(uuid "30426ce6-9f04-479e-bb0d-d141860d626a")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR060")
 					(unit 1)
@@ -53411,7 +53411,7 @@
 			(uuid "9a3b8642-b8c2-4c8e-8dc2-113c0148acec")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0162")
 					(unit 1)
@@ -53475,7 +53475,7 @@
 			(uuid "7c58a674-527a-4f23-863e-50c45b7d2fd0")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR086")
 					(unit 1)
@@ -53508,7 +53508,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:SOIC-16_3.9x9.9mm_P1.27mm_HandSolder"
+		(property "Footprint" "4_wd_robot:SOIC-16_3.9x9.9mm_P1.27mm_HandSolder"
 			(at 248.92 137.16 0)
 			(effects
 				(font
@@ -53611,7 +53611,7 @@
 			(uuid "9dcc31df-e986-4986-b287-15e917e6aaa5")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "U5")
 					(unit 1)
@@ -53675,7 +53675,7 @@
 			(uuid "313b51c9-1d8d-4ebd-af54-f6d95f8fd357")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0150")
 					(unit 1)
@@ -53769,7 +53769,7 @@
 			(uuid "1f9c7f9f-de58-4079-99a9-9580ca58a526")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C1")
 					(unit 1)
@@ -53863,7 +53863,7 @@
 			(uuid "74e11acc-8fb0-4f41-aae1-01e3c61aea2f")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C4")
 					(unit 1)
@@ -53927,7 +53927,7 @@
 			(uuid "ec37ea33-350e-4457-809a-0c1ffa87425c")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0132")
 					(unit 1)
@@ -54021,7 +54021,7 @@
 			(uuid "8ff5aa71-a593-43c4-99f9-241de44f122b")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R9")
 					(unit 1)
@@ -54085,7 +54085,7 @@
 			(uuid "4b390706-afd3-4be8-bfef-c06b840a6907")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0169")
 					(unit 1)
@@ -54149,7 +54149,7 @@
 			(uuid "611dcd31-3800-43c8-a226-7f9c45d49ee1")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR040")
 					(unit 1)
@@ -54243,7 +54243,7 @@
 			(uuid "1c1c1d74-ecd7-4fef-9afe-460876f143e2")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R58")
 					(unit 1)
@@ -54337,7 +54337,7 @@
 			(uuid "105566a7-bf0c-478e-afa8-9c3716f656c3")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C7")
 					(unit 1)
@@ -54431,7 +54431,7 @@
 			(uuid "932111ec-86e5-42d2-8c37-b6f3e2b61f10")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R31")
 					(unit 1)
@@ -54495,7 +54495,7 @@
 			(uuid "64f5ce9d-5dfc-43ee-866b-fd4ecebefd4b")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0252")
 					(unit 1)
@@ -54559,7 +54559,7 @@
 			(uuid "0345fdfd-8e5b-4b64-b2ac-d9362619fccb")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0113")
 					(unit 1)
@@ -54623,7 +54623,7 @@
 			(uuid "ea8f171c-0c88-4bff-8b9e-5bf10e9f28c8")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR092")
 					(unit 1)
@@ -54717,7 +54717,7 @@
 			(uuid "c7465c7c-ee76-4535-894b-6da840103d02")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C46")
 					(unit 1)
@@ -54781,7 +54781,7 @@
 			(uuid "17a095ad-b5c0-4064-98eb-44213e856e9b")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0221")
 					(unit 1)
@@ -54845,7 +54845,7 @@
 			(uuid "a49113ae-d31b-45e6-b381-d307ca9958e7")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR027")
 					(unit 1)
@@ -54909,7 +54909,7 @@
 			(uuid "595290ab-b136-4cd4-903e-6c1caaa6bbc1")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0167")
 					(unit 1)
@@ -54918,7 +54918,7 @@
 		)
 	)
 	(symbol
-		(lib_id "new_robot:DS037-01C-30-C")
+		(lib_id "4_wd_robot:DS037-01C-30-C")
 		(at 711.2 218.44 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -54942,7 +54942,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:SW_ROCPU_DS037-01C_THT_Horizontal"
+		(property "Footprint" "4_wd_robot:SW_ROCPU_DS037-01C_THT_Horizontal"
 			(at 711.2 218.44 0)
 			(effects
 				(font
@@ -55006,7 +55006,7 @@
 			(uuid "299580af-4246-4b35-b0c5-5c411628c818")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "SW9")
 					(unit 1)
@@ -55070,7 +55070,7 @@
 			(uuid "b699a6dd-2850-4c17-85b3-5af74c9433dd")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0239")
 					(unit 1)
@@ -55134,7 +55134,7 @@
 			(uuid "916e1d16-da96-4b12-9af0-c6d6a2a51f8c")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0104")
 					(unit 1)
@@ -55198,7 +55198,7 @@
 			(uuid "beb29729-6555-4a3d-9336-418585f8b748")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR093")
 					(unit 1)
@@ -55262,7 +55262,7 @@
 			(uuid "56cbf520-42c9-4769-b77c-f9c1b6353f9b")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR089")
 					(unit 1)
@@ -55326,7 +55326,7 @@
 			(uuid "28525e96-041e-41b2-94ce-c8aac0eebb4e")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR019")
 					(unit 1)
@@ -55390,7 +55390,7 @@
 			(uuid "b9f1c496-5b9c-4d29-be9d-1250be0e9c19")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR012")
 					(unit 1)
@@ -55454,7 +55454,7 @@
 			(uuid "474f9b6f-6294-4e51-b59a-9e474b660537")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR061")
 					(unit 1)
@@ -55548,7 +55548,7 @@
 			(uuid "3a43fced-0993-4d69-a813-6b5a509d8266")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R30")
 					(unit 1)
@@ -55642,7 +55642,7 @@
 			(uuid "999f2578-0417-4b06-8665-47ce9d416753")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R2")
 					(unit 1)
@@ -55736,7 +55736,7 @@
 			(uuid "968c8a02-d574-42e0-8cf1-b71b1bc1d987")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C6")
 					(unit 1)
@@ -55800,7 +55800,7 @@
 			(uuid "19718bf1-722b-405d-841d-a4a1087f4488")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0127")
 					(unit 1)
@@ -55864,7 +55864,7 @@
 			(uuid "152028f2-e796-47b8-81ec-8bab07dc2c81")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR052")
 					(unit 1)
@@ -55928,7 +55928,7 @@
 			(uuid "3c3a74dd-7ee8-48e7-ad8d-1ebd1d200daf")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0242")
 					(unit 1)
@@ -55992,7 +55992,7 @@
 			(uuid "fa54ca9b-55a2-461e-9857-ddc58c3828e2")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR049")
 					(unit 1)
@@ -56086,7 +56086,7 @@
 			(uuid "7ae8f8ed-32aa-4720-af62-2467937929ea")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R10")
 					(unit 1)
@@ -56180,7 +56180,7 @@
 			(uuid "e014f400-bb53-4327-beb0-bdfde318e453")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R62")
 					(unit 1)
@@ -56274,7 +56274,7 @@
 			(uuid "6073f8a6-d7bf-4af6-9fed-434f59647240")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R74")
 					(unit 1)
@@ -56368,7 +56368,7 @@
 			(uuid "5a8fa2fc-64e7-48b0-9c1f-b001d9697a73")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R67")
 					(unit 1)
@@ -56462,7 +56462,7 @@
 			(uuid "c5a783cd-7471-460c-b18d-345c7bc5aee9")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C23")
 					(unit 1)
@@ -56526,7 +56526,7 @@
 			(uuid "e6232cc7-2c7a-4e2d-9d6c-0f019b76787b")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0200")
 					(unit 1)
@@ -56590,7 +56590,7 @@
 			(uuid "a299622e-c9c3-4b92-a626-c110129992ac")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0228")
 					(unit 1)
@@ -56684,7 +56684,7 @@
 			(uuid "197c2638-d766-4bcd-a712-0cf4422c9175")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D38")
 					(unit 1)
@@ -56778,7 +56778,7 @@
 			(uuid "04754887-df90-4b31-b577-dbe8d714ee6b")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "C3")
 					(unit 1)
@@ -56842,7 +56842,7 @@
 			(uuid "803ef790-67b7-4716-8d08-e3fb1d202c8a")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0194")
 					(unit 1)
@@ -56906,7 +56906,7 @@
 			(uuid "7ecf5035-01d5-4195-b147-31c0f1a64739")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0277")
 					(unit 1)
@@ -56970,7 +56970,7 @@
 			(uuid "8413586c-2a90-4e27-aa58-e4b54240f589")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0269")
 					(unit 1)
@@ -57034,7 +57034,7 @@
 			(uuid "ddddcde9-ad78-44af-acc7-bed0e72de638")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR087")
 					(unit 1)
@@ -57098,7 +57098,7 @@
 			(uuid "ea2f5027-27b9-4564-b671-0dcb727f9749")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0250")
 					(unit 1)
@@ -57162,7 +57162,7 @@
 			(uuid "3a9ed514-6c7a-43fb-aa2a-a1483543347e")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR050")
 					(unit 1)
@@ -57226,7 +57226,7 @@
 			(uuid "db3313a3-67d3-4873-934d-d4f2aa0bb60b")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0156")
 					(unit 1)
@@ -57290,7 +57290,7 @@
 			(uuid "c6884d54-310d-47b7-9a38-c2163a088245")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0217")
 					(unit 1)
@@ -57384,7 +57384,7 @@
 			(uuid "d71dbdf7-5709-490a-a227-79fb56f8e2b8")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "J1")
 					(unit 1)
@@ -57448,7 +57448,7 @@
 			(uuid "c5c75e53-1de9-4684-abad-643f87184064")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR059")
 					(unit 1)
@@ -57512,7 +57512,7 @@
 			(uuid "4d5ffb99-cf4b-431b-91ca-0468f3aa7592")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR041")
 					(unit 1)
@@ -57576,7 +57576,7 @@
 			(uuid "43b0be8b-4cd7-4e46-bb55-409ccb15fef4")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0188")
 					(unit 1)
@@ -57670,7 +57670,7 @@
 			(uuid "5d6f57e3-97ef-4697-be23-145fb2c0415b")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "J5")
 					(unit 1)
@@ -57734,7 +57734,7 @@
 			(uuid "a492ab4e-19e0-4cfd-bf0f-1aaa3d92ffe4")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR088")
 					(unit 1)
@@ -57798,7 +57798,7 @@
 			(uuid "a5ecccae-5ae9-4df0-9df9-605da35ec108")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0240")
 					(unit 1)
@@ -57862,7 +57862,7 @@
 			(uuid "48e165b0-fab9-4ae0-828d-69d67bb39b33")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR020")
 					(unit 1)
@@ -57956,7 +57956,7 @@
 			(uuid "10f3643f-181f-4614-9279-eee6d979edc4")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R25")
 					(unit 1)
@@ -58020,7 +58020,7 @@
 			(uuid "66707b8b-523e-46b9-9e21-886e759ef93f")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0133")
 					(unit 1)
@@ -58120,7 +58120,7 @@
 			(uuid "57522486-4366-4eeb-9f47-37844a529986")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "J7")
 					(unit 1)
@@ -58184,7 +58184,7 @@
 			(uuid "1757cbf3-e8e7-44f4-8285-42de3423b878")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR045")
 					(unit 1)
@@ -58217,7 +58217,7 @@
 				)
 			)
 		)
-		(property "Footprint" "new_robot:D_SOD-123_HandSolder"
+		(property "Footprint" "4_wd_robot:D_SOD-123_HandSolder"
 			(at 801.37 35.56 0)
 			(effects
 				(font
@@ -58278,7 +58278,7 @@
 			(uuid "2e71b5a9-47e5-4cfb-8758-a993df9e77ef")
 		)
 		(instances
-			(project "new_robot"
+			(project "4_wd_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D4")
 					(unit 1)

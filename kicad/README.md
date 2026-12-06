@@ -6,12 +6,12 @@ Generated from `new_robot_spec.html` draft 0.26. This is a **placement check onl
 
 | File | What |
 |---|---|
-| `new_robot.kicad_pro / .kicad_sch / .kicad_pcb` | KiCad 9 project (file formats of KiCad 9.0; opens in 9.0.x and later) |
-| `new_robot_schematic.pdf` | Schematic, one A0 sheet: a framed section per function, and inside it a dashed box with a title for each circuit group |
-| `new_robot_bom.csv` | BOM grouped by value, with `LCSC`, `LCSC status` (ok = checked, check = proposed) and `MPN / note` |
+| `4_wd_robot.kicad_pro / .kicad_sch / .kicad_pcb` | KiCad 9 project (file formats of KiCad 9.0; opens in 9.0.x and later) |
+| `4_wd_robot_schematic.pdf` | Schematic, one A0 sheet: a framed section per function, and inside it a dashed box with a title for each circuit group |
+| `4_wd_robot_bom.csv` | BOM grouped by value, with `LCSC`, `LCSC status` (ok = checked, check = proposed) and `MPN / note` |
 | `render_top.png`, `render_bottom.png`, `render_iso.png` | 3D renders |
 | `erc.rpt`, `drc.rpt` | Check reports |
-| `kicad_parts/` | Project symbol library and footprint library `new_robot` (copies from v5.2/v8, plus generated hand-solder variants), plus 3D models |
+| `kicad_parts/` | Project symbol library and footprint library `4_wd_robot` (copies from v5.2/v8, plus generated hand-solder variants), plus 3D models |
 | `_generator/` | Python scripts that rebuild everything: `circuit.py` (the circuit), `gen_fp.py`, `gen_sch.py`, `gen_pcb.py`, with `place_opt.py` (placement optimiser), `fill_zones.py` (GND pour fill), `silk.py` (reference placement) and `silkclip.py` (footprint silk kept off pads) (run with KiCad 9 python; they read the KiCad 9.0 symbol and footprint libraries) |
 
 ## Check results
