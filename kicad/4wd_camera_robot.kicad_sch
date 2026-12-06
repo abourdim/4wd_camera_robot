@@ -19564,7 +19564,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 868.68 539.75 0)
 			(effects
 				(font
@@ -19582,7 +19582,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 868.68 539.75 0)
 			(effects
 				(font
@@ -19819,7 +19819,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 622.3 229.87 0)
 			(effects
 				(font
@@ -19837,7 +19837,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 622.3 229.87 0)
 			(effects
 				(font
@@ -19913,7 +19913,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C386085"
+		(property "LCSC" "C15850"
 			(at 655.32 46.99 0)
 			(effects
 				(font
@@ -19931,7 +19931,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "TMK212BBJ106KG-T 25 V, in stock"
+		(property "MPN" "CL21A106KAYNNNE 10 µF 25 V X5R (JLC Basic)"
 			(at 655.32 46.99 0)
 			(effects
 				(font
@@ -20080,7 +20080,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 363.22 43.18 0)
 			(effects
 				(font
@@ -20308,7 +20308,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 477.52 372.11 0)
 			(effects
 				(font
@@ -20326,7 +20326,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 477.52 372.11 0)
 			(effects
 				(font
@@ -20402,7 +20402,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 106.68 227.33 0)
 			(effects
 				(font
@@ -20420,7 +20420,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 106.68 227.33 0)
 			(effects
 				(font
@@ -20624,7 +20624,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 80.01 256.54 0)
 			(effects
 				(font
@@ -20642,7 +20642,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 80.01 256.54 0)
 			(effects
 				(font
@@ -20718,7 +20718,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 373.38 229.87 0)
 			(effects
 				(font
@@ -20736,7 +20736,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 373.38 229.87 0)
 			(effects
 				(font
@@ -21683,7 +21683,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 824.23 505.46 0)
 			(effects
 				(font
@@ -21896,7 +21896,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 22.86 95.25 0)
 			(effects
 				(font
@@ -21914,7 +21914,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 22.86 95.25 0)
 			(effects
 				(font
@@ -22446,7 +22446,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 783.59 482.6 0)
 			(effects
 				(font
@@ -22953,7 +22953,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 88.9 46.99 0)
 			(effects
 				(font
@@ -23230,7 +23230,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C386085"
+		(property "LCSC" "C15850"
 			(at 769.62 146.05 0)
 			(effects
 				(font
@@ -23248,7 +23248,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "TMK212BBJ106KG-T 25 V, in stock"
+		(property "MPN" "CL21A106KAYNNNE 10 µF 25 V X5R (JLC Basic)"
 			(at 769.62 146.05 0)
 			(effects
 				(font
@@ -23324,7 +23324,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C22373928"
 			(at 213.36 360.68 0)
 			(effects
 				(font
@@ -23333,7 +23333,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 213.36 360.68 0)
 			(effects
 				(font
@@ -23342,7 +23342,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "1x4 right-angle female header"
+		(property "MPN" "HC-PM254-8.5H-1x4PW 1x4 2.54 mm right-angle female header"
 			(at 213.36 360.68 0)
 			(effects
 				(font
@@ -23616,7 +23616,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 292.1 318.77 0)
 			(effects
 				(font
@@ -23634,7 +23634,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 292.1 318.77 0)
 			(effects
 				(font
@@ -23838,7 +23838,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 31.75 375.92 0)
 			(effects
 				(font
@@ -23856,7 +23856,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 31.75 375.92 0)
 			(effects
 				(font
@@ -23932,7 +23932,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 119.38 49.53 0)
 			(effects
 				(font
@@ -23950,7 +23950,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 119.38 49.53 0)
 			(effects
 				(font
@@ -24551,7 +24551,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 867.41 360.68 0)
 			(effects
 				(font
@@ -24872,7 +24872,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 812.8 420.37 0)
 			(effects
 				(font
@@ -24890,7 +24890,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 812.8 420.37 0)
 			(effects
 				(font
@@ -25094,7 +25094,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 116.84 227.33 0)
 			(effects
 				(font
@@ -25112,7 +25112,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 116.84 227.33 0)
 			(effects
 				(font
@@ -25316,7 +25316,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 78.74 367.03 0)
 			(effects
 				(font
@@ -25334,7 +25334,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 78.74 367.03 0)
 			(effects
 				(font
@@ -25419,7 +25419,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 636.27 55.88 0)
 			(effects
 				(font
@@ -25504,7 +25504,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 779.78 146.05 0)
 			(effects
 				(font
@@ -25522,7 +25522,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 779.78 146.05 0)
 			(effects
 				(font
@@ -25982,7 +25982,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C95781"
+		(property "LCSC" "C17513"
 			(at 491.49 106.68 0)
 			(effects
 				(font
@@ -26000,7 +26000,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0805FR-071KL, in stock"
+		(property "MPN" "0805W8F1001T5E 1k 1 % (JLC Basic)"
 			(at 491.49 106.68 0)
 			(effects
 				(font
@@ -26224,7 +26224,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 824.23 360.68 0)
 			(effects
 				(font
@@ -26662,7 +26662,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C22436147"
 			(at 127 601.98 0)
 			(effects
 				(font
@@ -26671,7 +26671,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 127 601.98 0)
 			(effects
 				(font
@@ -26680,7 +26680,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "1x6 2.54 mm right-angle female header; VL53L1X module bought separately"
+		(property "MPN" "HC-PM254-8.5H-1x6PW 1x6 2.54 mm right-angle female header; VL53L1X module bought separately"
 			(at 127 601.98 0)
 			(effects
 				(font
@@ -26841,7 +26841,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 457.2 425.45 0)
 			(effects
 				(font
@@ -26859,7 +26859,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 457.2 425.45 0)
 			(effects
 				(font
@@ -26999,7 +26999,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 519.43 50.8 0)
 			(effects
 				(font
@@ -27017,7 +27017,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 519.43 50.8 0)
 			(effects
 				(font
@@ -27660,7 +27660,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 551.18 52.07 0)
 			(effects
 				(font
@@ -28001,7 +28001,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 1013.46 419.1 0)
 			(effects
 				(font
@@ -28019,7 +28019,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 1013.46 419.1 0)
 			(effects
 				(font
@@ -28399,7 +28399,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C386085"
+		(property "LCSC" "C15850"
 			(at 467.36 425.45 0)
 			(effects
 				(font
@@ -28417,7 +28417,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "TMK212BBJ106KG-T 25 V, in stock"
+		(property "MPN" "CL21A106KAYNNNE 10 µF 25 V X5R (JLC Basic)"
 			(at 467.36 425.45 0)
 			(effects
 				(font
@@ -28710,7 +28710,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 783.59 360.68 0)
 			(effects
 				(font
@@ -29017,7 +29017,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 957.58 419.1 0)
 			(effects
 				(font
@@ -29035,7 +29035,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 957.58 419.1 0)
 			(effects
 				(font
@@ -29175,7 +29175,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C386085"
+		(property "LCSC" "C15850"
 			(at 467.36 367.03 0)
 			(effects
 				(font
@@ -29193,7 +29193,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "TMK212BBJ106KG-T 25 V, in stock"
+		(property "MPN" "CL21A106KAYNNNE 10 µF 25 V X5R (JLC Basic)"
 			(at 467.36 367.03 0)
 			(effects
 				(font
@@ -29661,7 +29661,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C7496832"
+		(property "LCSC" "C2297"
 			(at 608.33 55.88 0)
 			(effects
 				(font
@@ -29679,7 +29679,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "green 0805, in stock"
+		(property "MPN" "KT-0805G green 0805 (JLC Basic)"
 			(at 608.33 55.88 0)
 			(effects
 				(font
@@ -30434,7 +30434,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 867.41 482.6 0)
 			(effects
 				(font
@@ -30519,7 +30519,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 281.94 318.77 0)
 			(effects
 				(font
@@ -30537,7 +30537,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 281.94 318.77 0)
 			(effects
 				(font
@@ -30774,7 +30774,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 812.8 539.75 0)
 			(effects
 				(font
@@ -30792,7 +30792,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 812.8 539.75 0)
 			(effects
 				(font
@@ -31233,7 +31233,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "out of stock"
 			(at 459.74 50.8 0)
 			(effects
 				(font
@@ -31242,7 +31242,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "MPD BH-18650-PC holder (LCSC often out of stock)"
+		(property "MPN" "MPD BH-18650-PC holder: out of stock at LCSC (Dec 2026), buy elsewhere (Mouser, Digikey, AliExpress)"
 			(at 459.74 50.8 0)
 			(effects
 				(font
@@ -31583,7 +31583,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 824.23 457.2 0)
 			(effects
 				(font
@@ -32240,7 +32240,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 109.22 367.03 0)
 			(effects
 				(font
@@ -32280,7 +32280,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "5ef66287-386f-4650-949d-dca9e2869bf0")
 		(property "Reference" "SW2"
 			(at 861.06 32.225 0)
@@ -32334,7 +32334,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 861.06 35.56 0)
 			(effects
 				(font
@@ -32343,7 +32343,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "DEALON TC-1212DR-9.5H 12x12 THT (option A)"
+		(property "MPN" "DEALON TC-1212DR-9.5H 12x12 THT (option A, not fitted by default)"
 			(at 861.06 35.56 0)
 			(effects
 				(font
@@ -32620,7 +32620,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 248.92 118.11 0)
 			(effects
 				(font
@@ -32714,7 +32714,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 925.83 361.95 0)
 			(effects
 				(font
@@ -33064,7 +33064,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 928.37 482.6 0)
 			(effects
 				(font
@@ -33711,7 +33711,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 81.28 46.99 0)
 			(effects
 				(font
@@ -33988,7 +33988,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C386085"
+		(property "LCSC" "C15850"
 			(at 1023.62 419.1 0)
 			(effects
 				(font
@@ -34006,7 +34006,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "TMK212BBJ106KG-T 25 V, in stock"
+		(property "MPN" "CL21A106KAYNNNE 10 µF 25 V X5R (JLC Basic)"
 			(at 1023.62 419.1 0)
 			(effects
 				(font
@@ -34368,7 +34368,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 391.16 229.87 0)
 			(effects
 				(font
@@ -34386,7 +34386,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 391.16 229.87 0)
 			(effects
 				(font
@@ -34620,7 +34620,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 96.52 227.33 0)
 			(effects
 				(font
@@ -34638,7 +34638,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 96.52 227.33 0)
 			(effects
 				(font
@@ -35316,7 +35316,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 957.58 542.29 0)
 			(effects
 				(font
@@ -35334,7 +35334,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 957.58 542.29 0)
 			(effects
 				(font
@@ -35778,7 +35778,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 817.88 153.67 0)
 			(effects
 				(font
@@ -35796,7 +35796,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 817.88 153.67 0)
 			(effects
 				(font
@@ -36130,7 +36130,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 678.18 229.87 0)
 			(effects
 				(font
@@ -36148,7 +36148,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 678.18 229.87 0)
 			(effects
 				(font
@@ -36233,7 +36233,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 867.41 337.82 0)
 			(effects
 				(font
@@ -36604,7 +36604,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 360.68 430.53 0)
 			(effects
 				(font
@@ -36622,7 +36622,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 360.68 430.53 0)
 			(effects
 				(font
@@ -36890,7 +36890,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 109.22 46.99 0)
 			(effects
 				(font
@@ -36908,7 +36908,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 109.22 46.99 0)
 			(effects
 				(font
@@ -36993,7 +36993,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 783.59 337.82 0)
 			(effects
 				(font
@@ -37293,7 +37293,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 783.59 386.08 0)
 			(effects
 				(font
@@ -37715,7 +37715,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 1009.65 482.6 0)
 			(effects
 				(font
@@ -38192,7 +38192,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 868.68 420.37 0)
 			(effects
 				(font
@@ -38210,7 +38210,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 868.68 420.37 0)
 			(effects
 				(font
@@ -38380,7 +38380,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C95781"
+		(property "LCSC" "C17513"
 			(at 652.78 113.03 0)
 			(effects
 				(font
@@ -38398,7 +38398,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0805FR-071KL, in stock"
+		(property "MPN" "0805W8F1001T5E 1k 1 % (JLC Basic)"
 			(at 652.78 113.03 0)
 			(effects
 				(font
@@ -38538,7 +38538,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 363.22 229.87 0)
 			(effects
 				(font
@@ -38556,7 +38556,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 363.22 229.87 0)
 			(effects
 				(font
@@ -38735,7 +38735,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 928.37 508 0)
 			(effects
 				(font
@@ -38884,7 +38884,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 825.5 46.99 0)
 			(effects
 				(font
@@ -38902,7 +38902,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 825.5 46.99 0)
 			(effects
 				(font
@@ -39266,7 +39266,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 925.83 336.55 0)
 			(effects
 				(font
@@ -39360,7 +39360,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 969.01 459.74 0)
 			(effects
 				(font
@@ -39969,7 +39969,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 342.9 227.33 0)
 			(effects
 				(font
@@ -39987,7 +39987,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 342.9 227.33 0)
 			(effects
 				(font
@@ -40264,7 +40264,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 1007.11 361.95 0)
 			(effects
 				(font
@@ -40349,7 +40349,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 457.2 367.03 0)
 			(effects
 				(font
@@ -40367,7 +40367,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 457.2 367.03 0)
 			(effects
 				(font
@@ -40738,7 +40738,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 969.01 508 0)
 			(effects
 				(font
@@ -40832,7 +40832,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 969.01 482.6 0)
 			(effects
 				(font
@@ -40917,7 +40917,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C7496834"
+		(property "LCSC" "C84256"
 			(at 608.33 53.34 0)
 			(effects
 				(font
@@ -40935,7 +40935,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "red 0805, in stock"
+		(property "MPN" "NCD0805R1 red 0805 (JLC Basic)"
 			(at 608.33 53.34 0)
 			(effects
 				(font
@@ -41263,7 +41263,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 340.36 425.45 0)
 			(effects
 				(font
@@ -41281,7 +41281,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 340.36 425.45 0)
 			(effects
 				(font
@@ -41430,7 +41430,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 928.37 459.74 0)
 			(effects
 				(font
@@ -41579,7 +41579,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 353.06 229.87 0)
 			(effects
 				(font
@@ -41597,7 +41597,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 353.06 229.87 0)
 			(effects
 				(font
@@ -41682,7 +41682,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 1007.11 336.55 0)
 			(effects
 				(font
@@ -42001,7 +42001,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 768.35 35.56 0)
 			(effects
 				(font
@@ -42545,7 +42545,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 824.23 337.82 0)
 			(effects
 				(font
@@ -43659,7 +43659,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 966.47 336.55 0)
 			(effects
 				(font
@@ -43808,7 +43808,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 99.06 46.99 0)
 			(effects
 				(font
@@ -43826,7 +43826,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 99.06 46.99 0)
 			(effects
 				(font
@@ -45118,7 +45118,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 867.41 457.2 0)
 			(effects
 				(font
@@ -45515,7 +45515,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 566.42 229.87 0)
 			(effects
 				(font
@@ -45533,7 +45533,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 566.42 229.87 0)
 			(effects
 				(font
@@ -45673,7 +45673,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 340.36 367.03 0)
 			(effects
 				(font
@@ -45691,7 +45691,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 340.36 367.03 0)
 			(effects
 				(font
@@ -45767,7 +45767,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C386085"
+		(property "LCSC" "C15850"
 			(at 350.52 367.03 0)
 			(effects
 				(font
@@ -45785,7 +45785,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "TMK212BBJ106KG-T 25 V, in stock"
+		(property "MPN" "CL21A106KAYNNNE 10 µF 25 V X5R (JLC Basic)"
 			(at 350.52 367.03 0)
 			(effects
 				(font
@@ -45861,7 +45861,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 1047.75 227.33 0)
 			(effects
 				(font
@@ -45879,7 +45879,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 1047.75 227.33 0)
 			(effects
 				(font
@@ -46428,7 +46428,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 129.54 49.53 0)
 			(effects
 				(font
@@ -47319,7 +47319,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 972.82 227.33 0)
 			(effects
 				(font
@@ -47337,7 +47337,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 972.82 227.33 0)
 			(effects
 				(font
@@ -47413,7 +47413,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C386085"
+		(property "LCSC" "C15850"
 			(at 350.52 425.45 0)
 			(effects
 				(font
@@ -47431,7 +47431,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "TMK212BBJ106KG-T 25 V, in stock"
+		(property "MPN" "CL21A106KAYNNNE 10 µF 25 V X5R (JLC Basic)"
 			(at 350.52 425.45 0)
 			(effects
 				(font
@@ -47674,7 +47674,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 88.9 367.03 0)
 			(effects
 				(font
@@ -47862,7 +47862,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 966.47 384.81 0)
 			(effects
 				(font
@@ -48020,7 +48020,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 541.02 46.99 0)
 			(effects
 				(font
@@ -48105,7 +48105,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2337"
+		(property "LCSC" "C57369"
 			(at 408.94 226.06 0)
 			(effects
 				(font
@@ -48114,7 +48114,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 408.94 226.06 0)
 			(effects
 				(font
@@ -48123,7 +48123,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "2.54 mm male header, cut from a 1x40 strip"
+		(property "MPN" "2.54-1*10P male header 1x10 (exact length, no cutting)"
 			(at 408.94 226.06 0)
 			(effects
 				(font
@@ -48351,7 +48351,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 302.26 318.77 0)
 			(effects
 				(font
@@ -48369,7 +48369,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 302.26 318.77 0)
 			(effects
 				(font
@@ -48612,7 +48612,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 824.23 482.6 0)
 			(effects
 				(font
@@ -49047,7 +49047,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 477.52 430.53 0)
 			(effects
 				(font
@@ -49065,7 +49065,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 477.52 430.53 0)
 			(effects
 				(font
@@ -49269,7 +49269,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 86.36 227.33 0)
 			(effects
 				(font
@@ -49287,7 +49287,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 86.36 227.33 0)
 			(effects
 				(font
@@ -49363,7 +49363,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 822.96 227.33 0)
 			(effects
 				(font
@@ -49381,7 +49381,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 822.96 227.33 0)
 			(effects
 				(font
@@ -49816,7 +49816,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 119.38 367.03 0)
 			(effects
 				(font
@@ -49910,7 +49910,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 824.23 386.08 0)
 			(effects
 				(font
@@ -50544,7 +50544,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 99.06 367.03 0)
 			(effects
 				(font
@@ -50757,7 +50757,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C344178"
+		(property "LCSC" "C28323"
 			(at 199.39 236.22 0)
 			(effects
 				(font
@@ -50775,7 +50775,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "TCC0805X7R105K500DTS, in stock"
+		(property "MPN" "CL21B105KBFNNNE 1 µF 50 V X7R (JLC Basic)"
 			(at 199.39 236.22 0)
 			(effects
 				(font
@@ -50851,7 +50851,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C95781"
+		(property "LCSC" "C17513"
 			(at 675.64 46.99 0)
 			(effects
 				(font
@@ -50869,7 +50869,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0805FR-071KL, in stock"
+		(property "MPN" "0805W8F1001T5E 1k 1 % (JLC Basic)"
 			(at 675.64 46.99 0)
 			(effects
 				(font
@@ -51325,7 +51325,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 897.89 227.33 0)
 			(effects
 				(font
@@ -51343,7 +51343,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 897.89 227.33 0)
 			(effects
 				(font
@@ -51577,7 +51577,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 381 229.87 0)
 			(effects
 				(font
@@ -51595,7 +51595,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 381 229.87 0)
 			(effects
 				(font
@@ -52480,7 +52480,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 966.47 361.95 0)
 			(effects
 				(font
@@ -52565,7 +52565,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C27438"
 			(at 154.94 365.76 0)
 			(effects
 				(font
@@ -52574,7 +52574,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 154.94 365.76 0)
 			(effects
 				(font
@@ -52583,7 +52583,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "1x8 2.54 mm female header; GY-521 module bought separately"
+		(property "MPN" "2.54-1*8P female header 1x8 vertical; GY-521 module bought separately"
 			(at 154.94 365.76 0)
 			(effects
 				(font
@@ -52677,7 +52677,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 360.68 372.11 0)
 			(effects
 				(font
@@ -52695,7 +52695,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 360.68 372.11 0)
 			(effects
 				(font
@@ -53090,7 +53090,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 218.44 227.33 0)
 			(effects
 				(font
@@ -53108,7 +53108,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 218.44 227.33 0)
 			(effects
 				(font
@@ -53734,7 +53734,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C386085"
+		(property "LCSC" "C15850"
 			(at 139.7 46.99 0)
 			(effects
 				(font
@@ -53752,7 +53752,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "TMK212BBJ106KG-T 25 V, in stock"
+		(property "MPN" "CL21A106KAYNNNE 10 µF 25 V X5R (JLC Basic)"
 			(at 139.7 46.99 0)
 			(effects
 				(font
@@ -53828,7 +53828,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 561.34 52.07 0)
 			(effects
 				(font
@@ -53846,7 +53846,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 561.34 52.07 0)
 			(effects
 				(font
@@ -53986,7 +53986,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C95781"
+		(property "LCSC" "C17513"
 			(at 685.8 46.99 0)
 			(effects
 				(font
@@ -54004,7 +54004,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RC0805FR-071KL, in stock"
+		(property "MPN" "0805W8F1001T5E 1k 1 % (JLC Basic)"
 			(at 685.8 46.99 0)
 			(effects
 				(font
@@ -54217,7 +54217,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 925.83 384.81 0)
 			(effects
 				(font
@@ -54302,7 +54302,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 281.94 120.65 0)
 			(effects
 				(font
@@ -54320,7 +54320,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 281.94 120.65 0)
 			(effects
 				(font
@@ -54396,7 +54396,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 137.16 227.33 0)
 			(effects
 				(font
@@ -54414,7 +54414,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 137.16 227.33 0)
 			(effects
 				(font
@@ -54682,7 +54682,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 1010.92 542.29 0)
 			(effects
 				(font
@@ -54700,7 +54700,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 1010.92 542.29 0)
 			(effects
 				(font
@@ -55513,7 +55513,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 127 227.33 0)
 			(effects
 				(font
@@ -55531,7 +55531,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 127 227.33 0)
 			(effects
 				(font
@@ -55701,7 +55701,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 520.7 115.57 0)
 			(effects
 				(font
@@ -55719,7 +55719,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 520.7 115.57 0)
 			(effects
 				(font
@@ -56154,7 +56154,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 783.59 457.2 0)
 			(effects
 				(font
@@ -56248,7 +56248,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 783.59 505.46 0)
 			(effects
 				(font
@@ -56342,7 +56342,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 1009.65 459.74 0)
 			(effects
 				(font
@@ -56427,7 +56427,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C314285"
+		(property "LCSC" "C49678"
 			(at 734.06 229.87 0)
 			(effects
 				(font
@@ -56445,7 +56445,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805B104J500CT, in stock"
+		(property "MPN" "CC0805KRX7R9BB104 100 nF 50 V X7R (JLC Basic)"
 			(at 734.06 229.87 0)
 			(effects
 				(font
@@ -56743,7 +56743,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C386085"
+		(property "LCSC" "C15850"
 			(at 665.48 46.99 0)
 			(effects
 				(font
@@ -56761,7 +56761,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "TMK212BBJ106KG-T 25 V, in stock"
+		(property "MPN" "CL21A106KAYNNNE 10 µF 25 V X5R (JLC Basic)"
 			(at 665.48 46.99 0)
 			(effects
 				(font
@@ -57304,7 +57304,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "fa06eb58-1223-40f3-bd31-1c268ea8cc36")
 		(property "Reference" "J1"
 			(at 488.96 36.83 0)
@@ -57367,7 +57367,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "S2B-PH-K-S, in stock; fit instead of BT1"
+		(property "MPN" "S2B-PH-K-S; LiPo option, not fitted by default (BT1 fitted)"
 			(at 487.68 35.56 0)
 			(effects
 				(font
@@ -57921,7 +57921,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2930231"
+		(property "LCSC" "C17414"
 			(at 807.72 146.05 0)
 			(effects
 				(font
@@ -57939,7 +57939,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "FRC0805J103TS, in stock"
+		(property "MPN" "0805W8F1002T5E 10k 1 % (JLC Basic)"
 			(at 807.72 146.05 0)
 			(effects
 				(font
@@ -58079,7 +58079,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C22373928"
 			(at 190.5 360.68 0)
 			(effects
 				(font
@@ -58088,7 +58088,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 190.5 360.68 0)
 			(effects
 				(font
@@ -58097,7 +58097,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "1x4 right-angle female header"
+		(property "MPN" "HC-PM254-8.5H-1x4PW 1x4 2.54 mm right-angle female header"
 			(at 190.5 360.68 0)
 			(effects
 				(font
@@ -58252,7 +58252,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 801.37 35.56 0)
 			(effects
 				(font

@@ -13,7 +13,9 @@ soldering.
 - v1 changes from the spec draft 0.26: the front sensor bar is gone (no floor IR sensors, one VL53L1X instead
   of three, no Qwiic socket), the LED rings use 4 × PCF8574AM, the I/O expander is an XL9535, the OLED
   I²C switch moved to 0x71, and the auto-boot transistor was removed.
-- Still open: mounting holes, BOM and schematic PDF refresh for v1, IMU orientation. See
+- BOM refreshed for v1 with LCSC numbers for JLCPCB assembly; order steps and costs for 5 to 100 boards in
+  [docs/order_and_cost.html](docs/order_and_cost.html).
+- Still open: mounting holes, schematic PDF refresh for v1, IMU orientation. See
   [kicad/README.md](kicad/README.md#open-items).
 
 ## Layout
@@ -23,8 +25,9 @@ soldering.
 | `kicad/` | The KiCad project: `4wd_camera_robot.kicad_pro / .kicad_sch / .kicad_pcb` and library tables. Open the `.kicad_pro`. Details in [kicad/README.md](kicad/README.md) |
 | `kicad/kicad_parts/` | Project symbol library, footprint library and 3D models (`4wd_camera_robot`) |
 | `kicad/outputs/` | Generated files: BOM, schematic PDF, netlist, ERC/DRC reports, renders |
+| `kicad/production/` | JLCPCB files from the Fabrication Toolkit plugin: Gerber zip, `bom.csv`, `positions.csv` |
 | `kicad/scripts/` | Python scripts that generated the first schematic and board, plus helpers such as `md2html.py` |
-| `docs/` | Spec ([4wd_camera_robot_spec.html](docs/4wd_camera_robot_spec.html)), hardware explainers, design-session export, LED ring channel map |
+| `docs/` | Spec ([4wd_camera_robot_spec.html](docs/4wd_camera_robot_spec.html)), [order and cost](docs/order_and_cost.html), hardware explainers, design-session export, LED ring channel map |
 | `archive/` | Old zip snapshots of the KiCad folder (not tracked by git) |
 
 ## Docs

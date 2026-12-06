@@ -15,7 +15,9 @@ soldering.</p>
 <li>v1 changes from the spec draft 0.26: the front sensor bar is gone (no floor IR sensors, one VL53L1X instead
   of three, no Qwiic socket), the LED rings use 4 × PCF8574AM, the I/O expander is an XL9535, the OLED
   I²C switch moved to 0x71, and the auto-boot transistor was removed.</li>
-<li>Still open: mounting holes, BOM and schematic PDF refresh for v1, IMU orientation. See
+<li>BOM refreshed for v1 with LCSC numbers for JLCPCB assembly; order steps and costs for 5 to 100 boards in
+  <a href="docs/order_and_cost.html">docs/order_and_cost.html</a>.</li>
+<li>Still open: mounting holes, schematic PDF refresh for v1, IMU orientation. See
   <a href="kicad/README.html#open-items">kicad/README.md</a>.</li>
 </ul>
 <h2 id="layout">Layout</h2>
@@ -40,12 +42,16 @@ soldering.</p>
 <td>Generated files: BOM, schematic PDF, netlist, ERC/DRC reports, renders</td>
 </tr>
 <tr>
+<td><code>kicad/production/</code></td>
+<td>JLCPCB files from the Fabrication Toolkit plugin: Gerber zip, <code>bom.csv</code>, <code>positions.csv</code></td>
+</tr>
+<tr>
 <td><code>kicad/scripts/</code></td>
 <td>Python scripts that generated the first schematic and board, plus helpers such as <code>md2html.py</code></td>
 </tr>
 <tr>
 <td><code>docs/</code></td>
-<td>Spec (<a href="docs/4wd_camera_robot_spec.html">4wd_camera_robot_spec.html</a>), hardware explainers, design-session export, LED ring channel map</td>
+<td>Spec (<a href="docs/4wd_camera_robot_spec.html">4wd_camera_robot_spec.html</a>), <a href="docs/order_and_cost.html">order and cost</a>, hardware explainers, design-session export, LED ring channel map</td>
 </tr>
 <tr>
 <td><code>archive/</code></td>

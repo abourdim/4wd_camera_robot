@@ -33,7 +33,7 @@ overview is <a href="../README.html">../README.md</a>.</p>
 </tr>
 <tr>
 <td><code>outputs/4wd_camera_robot_bom.csv</code></td>
-<td>BOM grouped by value, with <code>LCSC</code>, <code>LCSC status</code> (ok = checked, check = proposed) and <code>MPN / note</code>. <strong>Not yet refreshed for v1</strong> (still lists the removed sensor-bar parts)</td>
+<td>BOM grouped by value, with <code>LCSC</code>, <code>LCSC status</code> (ok = in stock on 6 Dec 2026), <code>MPN / note</code> and <code>DNP</code>. Refreshed for v1 (6 December 2026)</td>
 </tr>
 <tr>
 <td><code>outputs/4wd_camera_robot.net</code></td>
@@ -42,6 +42,10 @@ overview is <a href="../README.html">../README.md</a>.</p>
 <tr>
 <td><code>outputs/erc.rpt</code>, <code>outputs/drc.rpt</code></td>
 <td>Check reports</td>
+</tr>
+<tr>
+<td><code>production/</code></td>
+<td>JLCPCB upload files (Fabrication Toolkit plugin): Gerber zip, <code>bom.csv</code>, <code>positions.csv</code>, <code>designators.csv</code>, <code>netlist.ipc</code></td>
 </tr>
 <tr>
 <td><code>outputs/renders/</code></td>
@@ -180,10 +184,13 @@ U0R/U0T to the CH340C. IO4 (flash LED) and IO16 (PSRAM) are left alone.</p>
 <h2 id="open-items">Open items</h2>
 <ul>
 <li><strong>No mounting holes</strong> on the v1 board yet.</li>
-<li><strong>BOM</strong> (<code>outputs/4wd_camera_robot_bom.csv</code>) and the schematic PDF need regenerating for v1.</li>
+<li><strong>Schematic PDF</strong> needs regenerating for v1.</li>
+<li><strong>Production files:</strong> run <em>Update PCB from Schematic</em> (F8) so the board gets the new LCSC numbers and DNP flags,
+  then regenerate <code>production/</code> with the Fabrication Toolkit (tick <em>Exclude DNP</em>). See
+  <a href="../docs/order_and_cost.html">../docs/order_and_cost.html</a>.</li>
+<li><strong>BT1 holder</strong> (MPD BH-18650-PC) is out of stock at LCSC: buy it elsewhere.</li>
 <li><strong>IMU orientation:</strong> the socket is the v8 footprint (module standing up); the spec had it lying flat.</li>
 <li><strong>Courtyard overlaps</strong> J7/D8 and J8/D23 are accepted; check the OLED modules clear D8/D23 when fitted.</li>
-<li><strong>LCSC numbers</strong> still marked <code>check</code> in the BOM.</li>
 </ul>
 <h2 id="scripts-scripts">Scripts (<code>scripts/</code>)</h2>
 <p>The <code>gen_*.py</code> scripts built the first schematic and board from <code>circuit.py</code>. <strong>Do not rerun <code>run_all.sh</code>
@@ -224,6 +231,10 @@ overwrite that work. The scripts also still contain the Windows paths they were 
 <tr>
 <td><code>md2html.py</code></td>
 <td>Make the <code>.html</code> version of every Markdown doc. Run it after editing any <code>.md</code> file</td>
+</tr>
+<tr>
+<td><code>order_cost.py</code></td>
+<td>Fetch live JLCPCB/LCSC prices and write <code>docs/order_and_cost.html</code> (costs for 5 to 100 boards)</td>
 </tr>
 </tbody>
 </table><footer>Generated from README.md by kicad/scripts/md2html.py. Edit the .md file, then run the script again.</footer></body></html>

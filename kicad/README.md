@@ -12,9 +12,10 @@ overview is [../README.md](../README.md).
 | `fp-lib-table`, `sym-lib-table` | Project library tables (`4wd_camera_robot` symbol and footprint libraries) |
 | `kicad_parts/` | Project symbols, footprints (copies from v5.2/v8 plus hand-solder variants) and 3D models |
 | `outputs/4wd_camera_robot_schematic.pdf` | Schematic, one A0 sheet: a framed section per function, a dashed box per circuit group |
-| `outputs/4wd_camera_robot_bom.csv` | BOM grouped by value, with `LCSC`, `LCSC status` (ok = checked, check = proposed) and `MPN / note`. **Not yet refreshed for v1** (still lists the removed sensor-bar parts) |
+| `outputs/4wd_camera_robot_bom.csv` | BOM grouped by value, with `LCSC`, `LCSC status` (ok = in stock on 6 Dec 2026), `MPN / note` and `DNP`. Refreshed for v1 (6 December 2026) |
 | `outputs/4wd_camera_robot.net` | Netlist |
 | `outputs/erc.rpt`, `outputs/drc.rpt` | Check reports |
+| `production/` | JLCPCB upload files (Fabrication Toolkit plugin): Gerber zip, `bom.csv`, `positions.csv`, `designators.csv`, `netlist.ipc` |
 | `outputs/renders/` | 3D renders: `routed_top.png`, `routed_bottom.png`, module and charge-port views |
 | `scripts/` | Python scripts that generated the first schematic and board, plus helpers (see below) |
 
@@ -95,10 +96,13 @@ U0R/U0T to the CH340C. IO4 (flash LED) and IO16 (PSRAM) are left alone.
 ## Open items
 
 - **No mounting holes** on the v1 board yet.
-- **BOM** (`outputs/4wd_camera_robot_bom.csv`) and the schematic PDF need regenerating for v1.
+- **Schematic PDF** needs regenerating for v1.
+- **Production files:** run *Update PCB from Schematic* (F8) so the board gets the new LCSC numbers and DNP flags,
+  then regenerate `production/` with the Fabrication Toolkit (tick *Exclude DNP*). See
+  [../docs/order_and_cost.html](../docs/order_and_cost.html).
+- **BT1 holder** (MPD BH-18650-PC) is out of stock at LCSC: buy it elsewhere.
 - **IMU orientation:** the socket is the v8 footprint (module standing up); the spec had it lying flat.
 - **Courtyard overlaps** J7/D8 and J8/D23 are accepted; check the OLED modules clear D8/D23 when fitted.
-- **LCSC numbers** still marked `check` in the BOM.
 
 ## Scripts (`scripts/`)
 
@@ -115,3 +119,4 @@ overwrite that work. The scripts also still contain the Windows paths they were 
 | `fill_zones.py` | Refill the GND pours |
 | `review.py`, `analyze.py` | Placement and board checks |
 | `md2html.py` | Make the `.html` version of every Markdown doc. Run it after editing any `.md` file |
+| `order_cost.py` | Fetch live JLCPCB/LCSC prices and write `docs/order_and_cost.html` (costs for 5 to 100 boards) |
