@@ -133,7 +133,7 @@ SECTIONS = [
     ('Motors: PCA9685 #1 (0x40) and 4 x L9110S', ['pca1', 'pwmhdr', 'drvFL', 'drvFR', 'drvRL', 'drvRR']),
     ('Bumpers', ['bumpFL', 'bumpFR', 'bumpRL', 'bumpRR']),
     ('LED rings: PCA9685 #2 (0x41) FL/FR, #3 (0x42) RL/RR, ring-centre NeoPixels', ['pca2', 'pca3', 'ringFL', 'ringFR', 'ringRL', 'ringRR', 'rresFL', 'rresFR', 'rresRL', 'rresRR']),
-    ('FRONT SENSOR BAR (separate board): 3 x VL53L1X, 5 x TCRT5000', ['bar_idc', 'tof', 'bar_ir', 'floor', 'floor0', 'floor1', 'floor2', 'floor3', 'floor4']),
+    ('FRONT SENSOR BAR (separate board): 3 x VL53L0X, 5 x TCRT5000', ['bar_idc', 'tof', 'bar_ir', 'floor', 'floor0', 'floor1', 'floor2', 'floor3', 'floor4']),
 ]
 G = 2.54
 snap = lambda v: round(v / G) * G
@@ -265,7 +265,7 @@ BOXES = {
     'led_rings': [('PCA9685 #2 (0x41) rings FL/FR', ['pca2']), ('PCA9685 #3 (0x42) rings RL/RR', ['pca3']),
                   ('Ring FL: 8 LEDs, NeoPixels top + bottom', ['ringFL', 'rresFL']), ('Ring FR: 8 LEDs, NeoPixels top + bottom', ['ringFR', 'rresFR']),
                   ('Ring RL: 8 LEDs, NeoPixels top + bottom', ['ringRL', 'rresRL']), ('Ring RR: 8 LEDs, NeoPixels top + bottom', ['ringRR', 'rresRR'])],
-    'sensor_bar': [('Link to main board', ['bar_idc']), ('ToF sensors VL53L1X', ['tof']), ('IR LED switch', ['bar_ir']),
+    'sensor_bar': [('Link to main board', ['bar_idc']), ('ToF sensors VL53L0X', ['tof']), ('IR LED switch', ['bar_ir']),
                    ('Floor sensors TCRT5000', ['floor']), ('Floor sensor filters', ['floor0', 'floor1', 'floor2', 'floor3', 'floor4'])],
 }
 BOXW, PAD, TTL = 120, 3.0, 7.0

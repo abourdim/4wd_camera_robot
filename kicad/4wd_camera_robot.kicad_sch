@@ -13066,7 +13066,7 @@
 		)
 		(uuid "3362af91-f69b-43e7-be5f-d0de61b107c3")
 	)
-	(text "ToF sensor VL53L1X (front centre)"
+	(text "ToF sensor VL53L0X (front centre)"
 		(exclude_from_sim no)
 		(at 92.35 589.85 0)
 		(effects
@@ -13341,7 +13341,7 @@
 		)
 		(uuid "a900a4b5-d1f9-48d0-a130-16f4faa0caad")
 	)
-	(text "FRONT DISTANCE SENSOR (on the main board): 1 x VL53L1X"
+	(text "FRONT DISTANCE SENSOR (on the main board): 1 x VL53L0X"
 		(exclude_from_sim no)
 		(at 17 581.85 0)
 		(effects
@@ -26627,7 +26627,7 @@
 				)
 			)
 		)
-		(property "Value" "VL53L1X"
+		(property "Value" "VL53L0X"
 			(at 121.92 610.735 0)
 			(effects
 				(font
@@ -26680,7 +26680,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "1x6 2.54 mm right-angle female header; VL53L1X module bought separately"
+		(property "MPN" "1x6 2.54 mm right-angle female header; VL53L0X module bought separately"
 			(at 127 601.98 0)
 			(effects
 				(font

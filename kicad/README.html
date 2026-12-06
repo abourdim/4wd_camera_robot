@@ -116,7 +116,7 @@ overview is <a href="../README.html">../README.md</a>.</p>
 </tr>
 <tr>
 <td>Sensors</td>
-<td>1 × VL53L1X time-of-flight on a right-angle socket at the front edge (J12, 0x29); GY-521 / MPU-6050 IMU (J9, 0x68); 4 × bumper micro switches (SW6–SW9)</td>
+<td>1 × VL53L0X time-of-flight on a right-angle socket at the front edge (J12, 0x29); GY-521 / MPU-6050 IMU (J9, 0x68); 4 × bumper micro switches (SW6–SW9)</td>
 </tr>
 <tr>
 <td>User I/O</td>
@@ -130,7 +130,7 @@ U0R/U0T to the CH340C. IO4 (flash LED) and IO16 (PSRAM) are left alone.</p>
 <ul>
 <li><strong>ERC: 0 violations.</strong></li>
 <li><strong>DRC with schematic parity: 0 unconnected pads, 0 parity issues, 2 errors.</strong> The 2 errors are the
-  accepted courtyard overlaps J7/D8 and J8/D23 (the OLED sockets moved 6.4 mm outward to clear the VL53L1X).</li>
+  accepted courtyard overlaps J7/D8 and J8/D23 (the OLED sockets moved 6.4 mm outward to clear the VL53L0X).</li>
 <li><strong>143 warnings:</strong> silkscreen over copper, overlapping or past the board edge (the edge-mounted parts'
   own outlines), 12 text-height warnings, and 8 dangling track or via stubs.</li>
 </ul>
@@ -146,6 +146,168 @@ U0R/U0T to the CH340C. IO4 (flash LED) and IO16 (PSRAM) are left alone.</p>
 <li><strong>Check by eye:</strong> some power tracks still have short 0.15 mm necks where nothing wider fits; look at VSYS
   and the motor outputs before ordering.</li>
 </ul>
+<h3 id="ring-led-map-bit-led-position">Ring LED map (bit → LED → position)</h3>
+<p>Each ring is driven by one PCF8574AM, output low = LED on. The LED-to-bit assignment was permuted on the board to remove ratsnest crossings, so bit order is <strong>not</strong> the angular order; use this table in firmware. Angle is clockwise from the front of the robot, seen from above.</p>
+<p><strong>FL ring (U10, front left)</strong></p>
+<table>
+<thead>
+<tr>
+<th>bit</th>
+<th>0</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LED</td>
+<td>D8</td>
+<td>D9</td>
+<td>D10</td>
+<td>D17</td>
+<td>D18</td>
+<td>D19</td>
+<td>D20</td>
+<td>D21</td>
+</tr>
+<tr>
+<td>angle</td>
+<td>346°</td>
+<td>166°</td>
+<td>121°</td>
+<td>211°</td>
+<td>256°</td>
+<td>76°</td>
+<td>301°</td>
+<td>31°</td>
+</tr>
+</tbody>
+</table>
+<p><strong>FR ring (U12, front right)</strong></p>
+<table>
+<thead>
+<tr>
+<th>bit</th>
+<th>0</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LED</td>
+<td>D11</td>
+<td>D12</td>
+<td>D13</td>
+<td>D14</td>
+<td>D15</td>
+<td>D16</td>
+<td>D22</td>
+<td>D23</td>
+</tr>
+<tr>
+<td>angle</td>
+<td>121°</td>
+<td>166°</td>
+<td>211°</td>
+<td>256°</td>
+<td>31°</td>
+<td>301°</td>
+<td>346°</td>
+<td>76°</td>
+</tr>
+</tbody>
+</table>
+<p><strong>RL ring (U9, rear left)</strong></p>
+<table>
+<thead>
+<tr>
+<th>bit</th>
+<th>0</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LED</td>
+<td>D31</td>
+<td>D32</td>
+<td>D33</td>
+<td>D37</td>
+<td>D38</td>
+<td>D39</td>
+<td>D42</td>
+<td>D43</td>
+</tr>
+<tr>
+<td>angle</td>
+<td>211°</td>
+<td>166°</td>
+<td>121°</td>
+<td>346°</td>
+<td>301°</td>
+<td>31°</td>
+<td>76°</td>
+<td>256°</td>
+</tr>
+</tbody>
+</table>
+<p><strong>RR ring (U11, rear right)</strong></p>
+<table>
+<thead>
+<tr>
+<th>bit</th>
+<th>0</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LED</td>
+<td>D28</td>
+<td>D29</td>
+<td>D30</td>
+<td>D34</td>
+<td>D35</td>
+<td>D36</td>
+<td>D40</td>
+<td>D41</td>
+</tr>
+<tr>
+<td>angle</td>
+<td>211°</td>
+<td>166°</td>
+<td>121°</td>
+<td>301°</td>
+<td>31°</td>
+<td>256°</td>
+<td>76°</td>
+<td>346°</td>
+</tr>
+</tbody>
+</table>
 <h2 id="hand-solder-footprints">Hand-solder footprints</h2>
 <ul>
 <li><strong>Passives and LEDs:</strong> 0805 <code>_HandSolder</code>.</li>
@@ -161,7 +323,7 @@ U0R/U0T to the CH340C. IO4 (flash LED) and IO16 (PSRAM) are left alone.</p>
    transistor either: CH340C DTR/RTS are left unconnected. To flash, hold BOOT (or let the tool wait) and power-cycle.</li>
 <li><strong>I²C switch at 0x71.</strong> U16's A0 is tied to 3.3 V so the PCA9546A does not answer at 0x70, the PCA9685
    all-call address. The firmware writes 0x01 (left OLED) or 0x02 (right OLED) to 0x71 before drawing.</li>
-<li><strong>One VL53L1X.</strong> It keeps the default address 0x29; its XSHUT is on XL9535 P11, so the firmware can still
+<li><strong>One VL53L0X</strong> (range about 2 m, was 4 m with the VL53L1X). It keeps the default address 0x29; its XSHUT is on XL9535 P11, so the firmware can still
    reset it.</li>
 <li><strong>18650 holder crosswise on the bottom,</strong> between the front and rear motors; it does not fit lengthwise
    (an N20 with gearbox is 29 mm long).</li>

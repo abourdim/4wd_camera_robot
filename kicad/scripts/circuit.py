@@ -285,8 +285,8 @@ P('J13', 'Connector_Generic:Conn_02x07_Odd_Even', 'to sensor bar', IDC_FP, IDC_L
 P('J14', 'Connector_Generic:Conn_02x07_Odd_Even', 'to main board', IDC_FP, IDC_LC, IDC, 'bar_idc', board='bar')
 C('10uF', '+3V3', 'GND', 'bar_idc', board='bar'); C('100nF', '+3V3', 'GND', 'bar_idc', board='bar')
 for i, s in enumerate('LCR'):
-    P('J%d' % (15 + i), 'Connector:Conn_01x06_Socket', 'VL53L1X ' + s, 'Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical',
-      ('', 'check', '1x6 2.54 mm female header; VL53L1X module bought separately'),
+    P('J%d' % (15 + i), 'Connector:Conn_01x06_Socket', 'VL53L0X ' + s, 'Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical',
+      ('', 'check', '1x6 2.54 mm female header; VL53L0X module bought separately'),
       {'1': '+3V3', '2': 'GND', '3': 'SCL', '4': 'SDA', '6': 'XSHUT_' + s}, 'tof', board='bar', tofpos=i)
 FET('N', 'IR_K', 'IR_EN', 'GND', 'bar_ir', board='bar', note='IR emitter switch')
 R('100k', 'IR_EN', 'GND', 'bar_ir', board='bar')

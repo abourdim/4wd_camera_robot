@@ -35,7 +35,7 @@ overview is [../README.md](../README.md).
 | LED rings | 4 rings of 8 × 3 mm LEDs (yellow, yellow-green), each driven by its own PCF8574AM (U9–U12, 0x38–0x3B), 330 Ω per LED; LED → chip/pin map in [../docs/ring_channels.csv](../docs/ring_channels.csv) |
 | NeoPixels | 8 × XL-5050RGBC-2812B: one at each ring centre on top, one under it on the bottom; data from IO12 |
 | Displays | 2 × 0.96" OLED (J7 left, J8 right, both 0x3C) behind a PCA9546A I²C switch (U16, 0x71) |
-| Sensors | 1 × VL53L1X time-of-flight on a right-angle socket at the front edge (J12, 0x29); GY-521 / MPU-6050 IMU (J9, 0x68); 4 × bumper micro switches (SW6–SW9) |
+| Sensors | 1 × VL53L0X time-of-flight on a right-angle socket at the front edge (J12, 0x29); GY-521 / MPU-6050 IMU (J9, 0x68); 4 × bumper micro switches (SW6–SW9) |
 | User I/O | USER1/USER2 buttons (SW4, SW5), buzzer BZ1 on IO2 |
 
 ESP32-CAM pins: IO14 SDA, IO15 SCL, IO13 XL9535 interrupt, IO12 NeoPixel data, IO2 buzzer, IO0 boot,
@@ -45,7 +45,7 @@ U0R/U0T to the CH340C. IO4 (flash LED) and IO16 (PSRAM) are left alone.
 
 - **ERC: 0 violations.**
 - **DRC with schematic parity: 0 unconnected pads, 0 parity issues, 2 errors.** The 2 errors are the
-  accepted courtyard overlaps J7/D8 and J8/D23 (the OLED sockets moved 6.4 mm outward to clear the VL53L1X).
+  accepted courtyard overlaps J7/D8 and J8/D23 (the OLED sockets moved 6.4 mm outward to clear the VL53L0X).
 - **143 warnings:** silkscreen over copper, overlapping or past the board edge (the edge-mounted parts'
   own outlines), 12 text-height warnings, and 8 dangling track or via stubs.
 
@@ -60,6 +60,38 @@ U0R/U0T to the CH340C. IO4 (flash LED) and IO16 (PSRAM) are left alone.
 - **Antenna:** copper keep-out on both layers under the ESP32-CAM antenna, plus a board cut-out there.
 - **Check by eye:** some power tracks still have short 0.15 mm necks where nothing wider fits; look at VSYS
   and the motor outputs before ordering.
+
+### Ring LED map (bit → LED → position)
+
+Each ring is driven by one PCF8574AM, output low = LED on. The LED-to-bit assignment was permuted on the board to remove ratsnest crossings, so bit order is **not** the angular order; use this table in firmware. Angle is clockwise from the front of the robot, seen from above.
+
+**FL ring (U10, front left)**
+
+| bit | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|---|---|---|
+| LED | D8 | D9 | D10 | D17 | D18 | D19 | D20 | D21 |
+| angle | 346° | 166° | 121° | 211° | 256° | 76° | 301° | 31° |
+
+**FR ring (U12, front right)**
+
+| bit | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|---|---|---|
+| LED | D11 | D12 | D13 | D14 | D15 | D16 | D22 | D23 |
+| angle | 121° | 166° | 211° | 256° | 31° | 301° | 346° | 76° |
+
+**RL ring (U9, rear left)**
+
+| bit | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|---|---|---|
+| LED | D31 | D32 | D33 | D37 | D38 | D39 | D42 | D43 |
+| angle | 211° | 166° | 121° | 346° | 301° | 31° | 76° | 256° |
+
+**RR ring (U11, rear right)**
+
+| bit | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|---|---|---|
+| LED | D28 | D29 | D30 | D34 | D35 | D36 | D40 | D41 |
+| angle | 211° | 166° | 121° | 301° | 31° | 256° | 76° | 346° |
 
 ## Hand-solder footprints
 
@@ -76,7 +108,7 @@ U0R/U0T to the CH340C. IO4 (flash LED) and IO16 (PSRAM) are left alone.
    transistor either: CH340C DTR/RTS are left unconnected. To flash, hold BOOT (or let the tool wait) and power-cycle.
 2. **I²C switch at 0x71.** U16's A0 is tied to 3.3 V so the PCA9546A does not answer at 0x70, the PCA9685
    all-call address. The firmware writes 0x01 (left OLED) or 0x02 (right OLED) to 0x71 before drawing.
-3. **One VL53L1X.** It keeps the default address 0x29; its XSHUT is on XL9535 P11, so the firmware can still
+3. **One VL53L0X** (range about 2 m, was 4 m with the VL53L1X). It keeps the default address 0x29; its XSHUT is on XL9535 P11, so the firmware can still
    reset it.
 4. **18650 holder crosswise on the bottom,** between the front and rear motors; it does not fit lengthwise
    (an N20 with gearbox is 29 mm long).
