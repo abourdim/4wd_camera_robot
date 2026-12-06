@@ -1,6 +1,6 @@
-# New 4WD camera robot: schematic and placement check (draft 0.1)
+# 4WD camera robot (4_wd_robot): schematic and routed board (v0)
 
-Generated from `new_robot_spec.html` draft 0.26. This is a **placement check only**: there is no routing yet (GND planes are poured).
+Generated from `new_robot_spec.html` draft 0.26. The board is **routed**: every net is connected (Freerouting plus scripted fixes), with GND pours on both layers and stitching vias.
 
 ## Files
 
@@ -9,7 +9,7 @@ Generated from `new_robot_spec.html` draft 0.26. This is a **placement check onl
 | `4_wd_robot.kicad_pro / .kicad_sch / .kicad_pcb` | KiCad 9 project (file formats of KiCad 9.0; opens in 9.0.x and later) |
 | `4_wd_robot_schematic.pdf` | Schematic, one A0 sheet: a framed section per function, and inside it a dashed box with a title for each circuit group |
 | `4_wd_robot_bom.csv` | BOM grouped by value, with `LCSC`, `LCSC status` (ok = checked, check = proposed) and `MPN / note` |
-| `render_top.png`, `render_bottom.png`, `render_iso.png` | 3D renders |
+| `renders/routed_top.png`, `renders/routed_bottom.png` | 3D renders of the routed board (`renders/` also holds module and charge-port views) |
 | `erc.rpt`, `drc.rpt` | Check reports |
 | `kicad_parts/` | Project symbol library and footprint library `4_wd_robot` (copies from v5.2/v8, plus generated hand-solder variants), plus 3D models |
 | `_generator/` | Python scripts that rebuild everything: `circuit.py` (the circuit), `gen_fp.py`, `gen_sch.py`, `gen_pcb.py`, with `place_opt.py` (placement optimiser), `fill_zones.py` (GND pour fill), `silk.py` (reference placement) and `silkclip.py` (footprint silk kept off pads) (run with KiCad 9 python; they read the KiCad 9.0 symbol and footprint libraries) |
@@ -17,8 +17,7 @@ Generated from `new_robot_spec.html` draft 0.26. This is a **placement check onl
 ## Check results
 
 - **ERC: 0 violations** (250 parts).
-- **DRC: no errors** apart from the unrouted connections. Warnings left:  edge-mounted parts' silk outlines past the board edge (bumper levers, slide switch, USB-C) and the bumpers' small NO/NC/COM labels.
-- **499 unconnected pads**: expected, because nothing is routed.
+- **DRC (with schematic parity): 2 errors, 0 unconnected pads.** The 2 errors are the accepted courtyard overlaps J7/D8 and J8/D23. 143 warnings: silkscreen (over copper, overlapping, past the board edge), text height, and 8 dangling track or via stubs.
 - **Schematic drawing:** GND, +3V3, VSYS and VBUS are power symbols. A 2-pin part whose net goes only to one other pin is drawn touching that pin (47 of them: LED + resistor in the rings, CC resistors, PROG, decoupling of V3/REF and so on), so those nets need no label. Inside each dashed box the pins of a net are joined by real wires (a grid router in `_generator/route.py`: 2.54 mm grid, never over a pin, body or label, crossings only at right angles; 322 wires, 22 junctions). A label stays where a net leaves its box, on nets with a PWR_FLAG, and on the 16 pins the router could not reach. Labels: about 870 at first, now 270.
 - **Schematic texts:** every visible reference and value is placed by script (`_generator/textfit.py`) where it overlaps no wire, label, symbol or other text; 19 power-symbol names in tight spots take the spot with the least overlap.
 - **Placement optimised for routing:** connectors, switches, modules, LED rings and other mechanical parts stay where they are. `_generator/place_opt.py` places everything else: the 146 small parts (resistors, capacitors, diodes, SOT-23 transistors), the 16 SMD ICs and the PWM header J4. It uses simulated annealing (3 million moves, fixed seed, so the result repeats), then a polish pass where each small part tries every spot within 8 mm of where it is and 5 mm of the pads it connects to. Moves are:
