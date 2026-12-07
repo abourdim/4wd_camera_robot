@@ -15,6 +15,8 @@ soldering.
   I²C switch moved to 0x71, and the auto-boot transistor was removed.
 - Still open: mounting holes, BOM and schematic PDF refresh for v1, IMU orientation. See
   [kicad/README.md](kicad/README.md#open-items).
+- To make the design ready to sell (firmware, testing, guides, license, buyer package, a cheaper Lite version):
+  see [docs/todo.md](docs/todo.md) and [docs/enhancements.md](docs/enhancements.md).
 
 ## Layout
 
@@ -24,7 +26,7 @@ soldering.
 | `kicad/kicad_parts/` | Project symbol library, footprint library and 3D models (`4wd_camera_robot`) |
 | `kicad/outputs/` | Generated files: BOM, schematic PDF, netlist, ERC/DRC reports, renders |
 | `kicad/scripts/` | Python scripts that generated the first schematic and board, plus helpers such as `md2html.py` |
-| `docs/` | Spec ([4wd_camera_robot_spec.html](docs/4wd_camera_robot_spec.html)), hardware explainers, design-session export, LED ring channel map |
+| `docs/` | Spec ([4wd_camera_robot_spec.html](docs/4wd_camera_robot_spec.html)), [to do before selling](docs/todo.md), [enhancements](docs/enhancements.md), hardware explainers, design-session export, LED ring channel map |
 | `archive/` | Old zip snapshots of the KiCad folder (not tracked by git) |
 
 ## Docs

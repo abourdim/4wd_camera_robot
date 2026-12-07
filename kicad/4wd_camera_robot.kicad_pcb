@@ -47482,7 +47482,7 @@
 				)
 			)
 		)
-		(property "MPN" "PCA9546APW,118 (NXP), I2C switch at 0x70"
+		(property "MPN" "PCA9546APW,118 (NXP), I2C switch at 0x71"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")

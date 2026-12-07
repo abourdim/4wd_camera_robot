@@ -68,4 +68,4 @@
 "U11","ADS7830IPWR","4wd_camera_robot:TSSOP-16_4.4x5mm_P0.65mm_HandSolder","C161747","ok","ADS7830IPWR","1"
 "U12-U15","L9110S","4wd_camera_robot:so-8_HandSolder","C19272815","ok","L9110S-MS, in stock","4"
 "U16-U20","TCRT5000","OptoDevice:Vishay_TCRT5000","C2984661","ok","Vishay TCRT5000","5"
-"U21","PCA9546APW","4wd_camera_robot:TSSOP-16_4.4x5mm_P0.65mm_HandSolder","C149507","ok","PCA9546APW,118 (NXP), I2C switch at 0x70","1"
+"U21","PCA9546APW","4wd_camera_robot:TSSOP-16_4.4x5mm_P0.65mm_HandSolder","C149507","ok","PCA9546APW,118 (NXP), I2C switch at 0x71","1"

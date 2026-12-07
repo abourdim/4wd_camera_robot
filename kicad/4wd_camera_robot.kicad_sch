@@ -45397,7 +45397,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "PCA9546APW,118 (NXP), I2C switch at 0x70"
+		(property "MPN" "PCA9546APW,118 (NXP), I2C switch at 0x71"
 			(at 45.72 378.46 0)
 			(effects
 				(font

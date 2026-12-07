@@ -1,0 +1,282 @@
+<!doctype html><html><head><meta charset="utf-8"><title>To do: make the design ready to sell</title><style>body{font-family:system-ui,sans-serif;max-width:960px;margin:2em auto;padding:0 1em;line-height:1.55;color:#222;background:#fafaf7}
+h1,h2,h3{line-height:1.25}h2{border-bottom:1px solid #ddd;padding-bottom:.2em;margin-top:1.6em}
+table{border-collapse:collapse;margin:.6em 0}td,th{border:1px solid #ccc;padding:.3em .6em;vertical-align:top}th{background:#f1efe8;text-align:left}
+code{background:#f1efe8;padding:0 .25em;border-radius:3px}pre{background:#f1efe8;padding:.7em;overflow:auto;border-radius:6px}pre code{background:none;padding:0}
+a{color:#185fa5}img{max-width:100%}footer{margin-top:3em;font-size:.8em;color:#888}</style></head><body><h1 id="to-do-make-the-design-ready-to-sell">To do: make the design ready to sell</h1>
+<p>What the 4WD camera robot design still needs before it is attractive to buyers of the design files
+(digital download on Etsy, Gumroad or similar). Started 7 December 2026, for the <code>route-v1</code> board
+(placement rework, VL53L0X, re-routed). Details and reasons for the ideas: <a href="enhancements.html">enhancements.md</a>.</p>
+<p>☐ = open · ☑ = done</p>
+<h2 id="1-must-have">1. Must have</h2>
+<p>Without these, few people will buy.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Item</th>
+<th>Why</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>☐</td>
+<td><strong>Build and test a real robot</strong></td>
+<td>Buyers pay for a design that is proven to work. No board has been built yet.</td>
+<td>Order 5 boards, build at least one, run the acceptance tests in section 15 of the <a href="4wd_camera_robot_spec.html">spec</a>. Fix what is wrong, then call it v1.0.</td>
+</tr>
+<tr>
+<td>☐</td>
+<td><strong>Photos and a short video</strong></td>
+<td>Today there are only KiCad renders.</td>
+<td>30–60 s clip: driving, OLED eyes, LED rings, camera stream.</td>
+</tr>
+<tr>
+<td>☐</td>
+<td><strong>Firmware</strong></td>
+<td>An ESP32-CAM board without code is just a board. There is no code in the repo.</td>
+<td>Motors, OLED eyes, LED rings, buzzer, VL53L0X, IMU, bumpers, buttons, battery level, camera stream on a web page with on-screen drive controls.</td>
+</tr>
+<tr>
+<td>☐</td>
+<td><strong>Mounting holes</strong></td>
+<td>The board has one M3 hole (H1, centre). Buyers need corner holes to fix it to a chassis or lid.</td>
+<td>Open item in <a href="../kicad/README.html#open-items">kicad/README.md</a>.</td>
+</tr>
+<tr>
+<td>☐</td>
+<td><strong>BOM and schematic PDF for v1</strong></td>
+<td>Both files in <code>kicad/outputs/</code> are out of date; some LCSC numbers are still marked <code>check</code>.</td>
+<td></td>
+</tr>
+<tr>
+<td>☐</td>
+<td><strong>JLCPCB production files and order guide</strong></td>
+<td>Buyers need Gerbers, BOM and positions ready to upload, and the cost per robot.</td>
+<td>Already done on the older <code>v1-one-board</code> branch (<code>docs/order_and_cost.html</code>, <code>kicad/production/</code>); redo for this board.</td>
+</tr>
+<tr>
+<td>☐</td>
+<td><strong>IMU orientation decided</strong></td>
+<td>Footprint has the module standing; the spec had it flat.</td>
+<td></td>
+</tr>
+<tr>
+<td>☐</td>
+<td><strong>Second source for BT1</strong></td>
+<td>The 18650 holder (MPD BH-18650-PC, LCSC C5339083) is out of stock at LCSC.</td>
+<td>Give buyers a link where they can buy it.</td>
+</tr>
+<tr>
+<td>☐</td>
+<td><strong>License file</strong></td>
+<td>The repo has none; buyers need to know what they may do.</td>
+<td>For example: personal use only, no reselling boards or files. A commercial license can be sold separately.</td>
+</tr>
+<tr>
+<td>☐</td>
+<td><strong>Check third-party content</strong></td>
+<td>Everything in the zip must be yours to sell.</td>
+<td>KiCad library parts are fine in designs; check any footprint, 3D model or code taken from elsewhere.</td>
+</tr>
+<tr>
+<td>☐</td>
+<td><strong>Clean buyer package</strong></td>
+<td>The repo is a workshop, not a product.</td>
+<td>Ship: KiCad project + parts library, Gerber zip, BOM/positions, schematic PDF, firmware, guides, a "start here" README. Leave out: generator scripts, session export, conversation explainer, DRC/ERC reports, <code>archive/</code>.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="2-should-have">2. Should have</h2>
+<p>What makes it worth paying for instead of a free robot.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Item</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>☐</td>
+<td><strong>Step-by-step ordering guide</strong></td>
+<td>Screenshots of the JLCPCB order and the cost per robot.</td>
+</tr>
+<tr>
+<td>☐</td>
+<td><strong>List of parts bought separately</strong></td>
+<td>ESP32-CAM, OLEDs, VL53L0X, GY-521, N20 motors, wheels, 18650 cell and holder: links and prices.</td>
+</tr>
+<tr>
+<td>☐</td>
+<td><strong>Assembly guide</strong></td>
+<td>Soldering order, photo per step, first power-on checks (rail voltages before plugging in modules), flashing (hold BOOT while switching on).</td>
+</tr>
+<tr>
+<td>☐</td>
+<td><strong>Chassis or mounting</strong></td>
+<td>3D-printable chassis or motor brackets (STL/STEP), or a named commercial chassis that fits.</td>
+</tr>
+<tr>
+<td>☐</td>
+<td><strong>Troubleshooting and FAQ</strong></td>
+<td>ESP32-CAM brown-outs, upload mode, expected I²C scan, battery safety and charging.</td>
+</tr>
+<tr>
+<td>☐</td>
+<td><strong>Pinout / I²C map card</strong></td>
+<td>One-page PDF or image from the spec tables.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="3-nice-to-have">3. Nice to have</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Item</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>☐</td>
+<td><strong>Three price tiers</strong></td>
+<td>Files only · files + firmware + guides · commercial license.</td>
+</tr>
+<tr>
+<td>☐</td>
+<td><strong>Version history</strong></td>
+<td>Changelog and free updates within v1.x.</td>
+</tr>
+<tr>
+<td>☐</td>
+<td><strong>Support channel</strong></td>
+<td>Buyer-only email or Discord, with a stated response time.</td>
+</tr>
+<tr>
+<td>☐</td>
+<td><strong>Example projects</strong></td>
+<td>Obstacle avoidance, face tracking with the camera, phone control.</td>
+</tr>
+<tr>
+<td>☐</td>
+<td><strong>Build log</strong></td>
+<td>Hackaday.io or YouTube; free attention that leads to the shop page.</td>
+</tr>
+<tr>
+<td>☐</td>
+<td><strong>Better renders</strong></td>
+<td>Top view, 3D view with modules fitted, exploded view, for the listing photos.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="4-cheaper-lite-version-ideas-not-decided">4. Cheaper "Lite" version (ideas, not decided)</h2>
+<p>Rough estimates; prices not checked live. Details in <a href="enhancements.html">enhancements.md</a>.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Idea</th>
+<th>Saving per robot</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>☐</td>
+<td><strong>2WD + ball casters</strong>: rear motors drive, the front motors are replaced by casters on their bracket holes; front motor drivers not fitted</td>
+<td>about $7–8</td>
+<td>Turns on the spot; worse on carpet. Same board, two builds. Picture still to redraw for this board.</td>
+</tr>
+<tr>
+<td>☐</td>
+<td><strong>Cheap 18650 holder</strong> instead of the MPD</td>
+<td>about $4</td>
+<td>none</td>
+</tr>
+<tr>
+<td>☐</td>
+<td><strong>Buy modules and motors in lots</strong></td>
+<td>$4–8</td>
+<td>none</td>
+</tr>
+<tr>
+<td>☐</td>
+<td><strong>LED rings → RGB NeoPixels</strong> (drop 32 LEDs, 4 PCF8574, 32 resistors)</td>
+<td>about $1.5, fewer hand-solder joints</td>
+<td>full-colour rings</td>
+</tr>
+<tr>
+<td>☐</td>
+<td><strong>Drop the PCA9546A</strong>: second OLED set to 0x3D</td>
+<td>about $1</td>
+<td>buyer moves one resistor on the OLED</td>
+</tr>
+<tr>
+<td>☐</td>
+<td><strong>Fewer Extended part types</strong> at JLCPCB ($3.07 each per order)</td>
+<td>about $0.5–1</td>
+<td>none</td>
+</tr>
+</tbody>
+</table>
+<h2 id="5-product-page">5. Product page</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Item</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>☐</td>
+<td>Say clearly that it is a <strong>digital download</strong>, not hardware.</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>List what is in the zip.</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Skill level (SMD soldering?), tools needed, KiCad version (9).</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Realistic cost per robot built from the files.</td>
+</tr>
+<tr>
+<td>☐</td>
+<td>Short license summary and refund policy for digital files.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="6-done-or-decided">6. Done or decided</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Item</th>
+<th>Date</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>☑</td>
+<td>Distance sensor is a <strong>VL53L0X</strong> (placement rework).</td>
+<td>7 Dec 2026</td>
+</tr>
+<tr>
+<td>☑</td>
+<td>U16 part note corrected: PCA9546A I²C switch is at <strong>0x71</strong>, not 0x70 (schematic, board, BOM, netlist, <code>circuit.py</code>).</td>
+<td>7 Dec 2026</td>
+</tr>
+<tr>
+<td>☑</td>
+<td>Rotary encoder <strong>dropped</strong>. Cheapest usable EC11 with push was ALPS EC11E09244BS (LCSC C470742, $2.23); cheap SMD ones had no push button or too little stock.</td>
+<td>7 Dec 2026</td>
+</tr>
+</tbody>
+</table><footer>Generated from todo.md by kicad/scripts/md2html.py. Edit the .md file, then run the script again.</footer></body></html>
