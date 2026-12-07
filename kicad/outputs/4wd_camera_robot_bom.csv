@@ -59,4 +59,4 @@
 "U9,U10,U11,U12","PCF8574AM","4wd_camera_robot:SOIC-16_3.9x9.9mm_P1.27mm_HandSolder","C5310793","ok","PCF8574AM/TR (HGSEMI), same part as v5","","4"
 "U13","XL9535","4wd_camera_robot:TSSOP-24_4.4x7.8mm_P0.65mm_HandSolder","C561273","ok","XL9535 (XINLUDA), TCA9535 compatible","","1"
 "U14,U15,U17,U18","L9110S","4wd_camera_robot:so-8_HandSolder","C19272815","ok","L9110S-MS, in stock","","4"
-"U16","PCA9546APW","4wd_camera_robot:TSSOP-16_4.4x5mm_P0.65mm_HandSolder","C149507","ok","PCA9546APW,118 (NXP), I2C switch at 0x70","","1"
+"U16","PCA9546APW","4wd_camera_robot:TSSOP-16_4.4x5mm_P0.65mm_HandSolder","C149507","ok","PCA9546APW,118 (NXP), I2C switch at 0x71","","1"

@@ -17,6 +17,8 @@ soldering.
   [docs/order_and_cost.html](docs/order_and_cost.html).
 - Still open: mounting holes, schematic PDF refresh for v1, IMU orientation. See
   [kicad/README.md](kicad/README.md#open-items).
+- To make the design ready to sell (firmware, testing, guides, license, buyer package): see
+  [docs/todo.md](docs/todo.md).
 
 ## Layout
 
@@ -27,7 +29,7 @@ soldering.
 | `kicad/outputs/` | Generated files: BOM, schematic PDF, netlist, ERC/DRC reports, renders |
 | `kicad/production/` | JLCPCB files from the Fabrication Toolkit plugin: Gerber zip, `bom.csv`, `positions.csv` |
 | `kicad/scripts/` | Python scripts that generated the first schematic and board, plus helpers such as `md2html.py` |
-| `docs/` | Spec ([4wd_camera_robot_spec.html](docs/4wd_camera_robot_spec.html)), [order and cost](docs/order_and_cost.html), hardware explainers, design-session export, LED ring channel map |
+| `docs/` | Spec ([4wd_camera_robot_spec.html](docs/4wd_camera_robot_spec.html)), [order and cost](docs/order_and_cost.html), [to do before selling](docs/todo.md), hardware explainers, design-session export, LED ring channel map |
 | `archive/` | Old zip snapshots of the KiCad folder (not tracked by git) |
 
 ## Docs

@@ -213,7 +213,7 @@ OLED_FP = 'Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Horizontal'
 # Module stands upright in front of the board, header at the bottom (picture turned 180 deg in firmware).
 # Seen from the front: SDA SCL VCC GND left to right, so socket pin 1 (robot's right end of each socket) is SDA.
 # I2C switch: both OLEDs keep the factory address 0x3C, one per channel
-P('U21', '4wd_camera_robot:PCA9546APW', 'PCA9546APW', NR + 'TSSOP-16_4.4x5mm_P0.65mm_HandSolder', ('C149507', 'ok', 'PCA9546APW,118 (NXP), I2C switch at 0x70'),
+P('U21', '4wd_camera_robot:PCA9546APW', 'PCA9546APW', NR + 'TSSOP-16_4.4x5mm_P0.65mm_HandSolder', ('C149507', 'ok', 'PCA9546APW,118 (NXP), I2C switch at 0x71'),
   {'1': 'GND', '2': 'GND', '13': 'GND', '3': 'MUX_RST_N', '8': 'GND', '16': '+3V3', '14': 'SCL', '15': 'SDA',
    '4': 'OLED_L_SDA', '5': 'OLED_L_SCL', '6': 'OLED_R_SDA', '7': 'OLED_R_SCL'}, 'mux', note='channels 2 and 3 spare')
 C('100nF', '+3V3', 'GND', 'mux')
