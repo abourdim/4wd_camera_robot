@@ -7,9 +7,11 @@ soldering.
 
 ## Status: v1 (6 December 2026)
 
-- Schematic done: **ERC 0**.
-- Board placed and **fully routed** (re-routed 7 December 2026 after the placement rework): DRC shows 0 errors
-  and 0 unconnected items; the rest are silkscreen and text warnings. Schematic parity not re-run yet.
+- Schematic done: **ERC 0** (one intended error excluded: U1 pin 16 goes to GND through solder jumper JP1,
+  open by default).
+- Board placed and **fully routed** (re-routed 7 December 2026 after the placement rework, JP1 added the same
+  day, chassis outline from `chassis10.svg` the same day): DRC shows 0 errors, 0 unconnected items and 0 schematic parity issues; the rest are silkscreen and text
+  warnings.
 - v1 changes from the spec draft 0.26: the front sensor bar is gone (no floor IR sensors, one VL53L0X instead
   of three, no Qwiic socket), the LED rings use 4 × PCF8574AM, the I/O expander is an XL9535, the OLED
   I²C switch moved to 0x71, and the auto-boot transistor was removed.

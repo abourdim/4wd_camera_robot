@@ -104,7 +104,7 @@ overview is <a href="../README.html">../README.md</a>.</p>
 </tr>
 <tr>
 <td>LED rings</td>
-<td>4 rings of 8 × 3 mm LEDs (yellow, yellow-green), each driven by its own PCF8574AM (U9–U12, 0x38–0x3B), 330 Ω per LED; LED → chip/pin map in <a href="../docs/ring_channels.csv">../docs/ring_channels.csv</a></td>
+<td>4 rings of 8 × 3 mm LEDs, each driven by its own PCF8574AM (U9–U12, 0x38–0x3B), 330 Ω per LED; LED → chip/pin map in <a href="../docs/ring_channels.csv">../docs/ring_channels.csv</a></td>
 </tr>
 <tr>
 <td>NeoPixels</td>
@@ -128,11 +128,14 @@ overview is <a href="../README.html">../README.md</a>.</p>
 U0R/U0T to the CH340C. IO4 (flash LED) and IO16 (PSRAM) are left alone.</p>
 <h2 id="check-results">Check results</h2>
 <ul>
-<li><strong>ERC: 0 violations.</strong></li>
-<li><strong>DRC (7 December 2026, after re-routing): 0 errors, 0 unconnected items.</strong> Schematic parity was not re-run
-  after the re-route; run it once in KiCad before ordering.</li>
-<li><strong>110 warnings</strong>, the same set as before routing: silkscreen over copper, overlapping or past the board edge
-  (the edge-mounted parts' own outlines), 12 text-height warnings and footprint-library notes.</li>
+<li><strong>ERC (7 December 2026): 0 violations.</strong> One error is excluded on purpose: U1 pin 16 (<code>GND_3</code>) reaches GND
+  only through solder jumper <strong>JP1</strong>, which is open by default, so ERC sees an undriven power pin. The exclusion
+  and its comment are stored in <code>4wd_camera_robot.kicad_pro</code>.</li>
+<li><strong>DRC (7 December 2026, after the chassis outline from <code>chassis10.svg</code> and the U6/U7 rework): 0 errors, 0 unconnected items,
+  0 schematic parity issues.</strong></li>
+<li><strong>82 warnings</strong>, all cosmetic: 33 silkscreen past the board edge (the edge-mounted parts' own outlines),
+  22 silkscreen overlaps, 14 silkscreen over copper, 12 text-height warnings (the 0.5 mm NO/NC/COM labels on
+  SW6–SW9) and one footprint-library note (H1).</li>
 </ul>
 <h2 id="routing">Routing</h2>
 <ul>
@@ -140,7 +143,11 @@ U0R/U0T to the CH340C. IO4 (flash LED) and IO16 (PSRAM) are left alone.</p>
   default 0.25 mm; clearance 0.2 mm; vias 0.6 mm / 0.3 mm drill. Board minimums 0.15 mm, copper to edge 0.5 mm.</li>
 <li><strong>How (re-routed 7 December 2026 after the placement rework):</strong> Freerouting 2.6 from the command line
   (20 passes, optimizer off), then a second Freerouting pass that routed GND as tracks instead of relying on the
-  pours, then a clearance-checked grid router for the last connections. 2716 track segments, 316 vias.</li>
+  pours, then a clearance-checked grid router for the last connections. 2714 track segments, 320 vias.</li>
+<li><strong>Chassis outline (7 December 2026):</strong> Edge.Cuts imported from <code>chassis10.svg</code>. The bumper switches SW6–SW9
+  sit on the four corner ears; SW6–SW9, C20/C21 and J2 were moved by hand to fit. BUMP_FL/FR/RL/RR run down the
+  middle of each ear's 4 mm arm; USB_DM's bottom run was lifted above the rear-right notch. Ball caster CST1
+  (W420 rhomboid on 2 × M3 × 6.5 mm standoffs) sits on the two chassis holes 40 mm apart at the front.</li>
 <li><strong>Placement changes made for routing:</strong> L1 rotated 90° in place, so both pads face U6; R25/R26 (VSYS sense
   divider) moved up 0.7 mm to clear L1's courtyard.</li>
 <li><strong>U6 switch nodes:</strong> hand-routed and locked. U6 pin 4 → L1 upper pad, pin 2 → L1 lower pad, 0.35 mm neck off the
@@ -152,13 +159,54 @@ U0R/U0T to the CH340C. IO4 (flash LED) and IO16 (PSRAM) are left alone.</p>
 <li><strong>Board edge:</strong> no copper within 0.5 mm of Edge.Cuts. Tracks Freerouting put closer were removed and re-routed
   inside a temporary keep-out.</li>
 <li><strong>GND:</strong> pours on F.Cu and B.Cu plus GND tracks. Five GND pads where the pour could not fit 2 thermal spokes
-  are set to a solid connection: J4 pin 10, J12 pin 2, R26 pin 2, SW9 pin 3, U8 pin 14.</li>
+  are set to a solid connection: J4 pin 10, J12 pin 2, R26 pin 2, SW6 pin 3, SW9 pin 3, U8 pin 14.</li>
 <li><strong>Antenna:</strong> copper keep-out on both layers under the ESP32-CAM antenna, plus a board cut-out there.</li>
 <li><strong>Check by eye:</strong> a few short necks remain where Freerouting narrowed a track to reach a fine-pitch pad
   (six default-class segments at 0.15–0.19 mm, short 3V3/VSYS stubs at 0.24 mm). Look at BAT+ around L1 and at
   the J3 VBUS necks before ordering.</li>
 <li><strong>Renders</strong> in <code>outputs/renders/</code> show the old routing and still need regenerating.</li>
 </ul>
+<h3 id="ring-led-colours">Ring LED colours</h3>
+<p>Car-style groups, angle clockwise from the front seen from above. Yellow is XL-302UYD (590 nm, the turn-signal
+amber colour; there is no orange in the XL-302 3 mm range), red XL-302SURD (C2895470), yellow-green XL-302SYGD.
+All three run at about 2 V, so they stay lit as the cell runs down; white, blue and pure green would not.</p>
+<table>
+<thead>
+<tr>
+<th>Ring</th>
+<th>Yellow: headlight / turn signal</th>
+<th>Red: tail / brake</th>
+<th>Yellow-green: status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FL</td>
+<td>D20, D8, D21 (front), D17, D18 (left side)</td>
+<td>–</td>
+<td>D19, D10, D9</td>
+</tr>
+<tr>
+<td>FR</td>
+<td>D16, D22, D15 (front), D23, D11 (right side)</td>
+<td>–</td>
+<td>D12, D13, D14</td>
+</tr>
+<tr>
+<td>RL</td>
+<td>D43, D38 (left side)</td>
+<td>D33, D32, D31 (rear)</td>
+<td>D37, D39, D42</td>
+</tr>
+<tr>
+<td>RR</td>
+<td>D35, D40 (right side)</td>
+<td>D30, D29, D28 (rear)</td>
+<td>D34, D36, D41</td>
+</tr>
+</tbody>
+</table>
+<p>14 yellow, 6 red, 12 yellow-green. White headlights and blue status go on the ring-centre NeoPixels.</p>
 <h3 id="ring-led-map-bit-led-position">Ring LED map (bit → LED → position)</h3>
 <p>Each ring is driven by one PCF8574AM, output low = LED on. The LED-to-bit assignment was permuted on the board to remove ratsnest crossings, so bit order is <strong>not</strong> the angular order; use this table in firmware. Angle is clockwise from the front of the robot, seen from above.</p>
 <p><strong>FL ring (U10, front left)</strong></p>

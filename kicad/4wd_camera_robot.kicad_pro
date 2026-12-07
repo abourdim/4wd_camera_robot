@@ -226,7 +226,12 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "power_pin_not_driven|635000|533400|02313b8b-0ba1-449e-8ff4-6f53882597b5|00000000-0000-0000-0000-000000000000|/0d0db995-e6e9-40ef-a431-7157d4cffe50|/0d0db995-e6e9-40ef-a431-7157d4cffe50|",
+        "U1 pin 16 reaches GND only through solder jumper JP1 (open by default)"
+      ]
+    ],
     "meta": {
       "version": 0
     },

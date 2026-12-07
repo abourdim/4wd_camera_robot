@@ -9,9 +9,11 @@ time-of-flight distance sensor, an IMU, bumpers and buttons. Designed in KiCad 9
 soldering.</p>
 <h2 id="status-v1-6-december-2026">Status: v1 (6 December 2026)</h2>
 <ul>
-<li>Schematic done: <strong>ERC 0</strong>.</li>
-<li>Board placed and <strong>fully routed</strong> (re-routed 7 December 2026 after the placement rework): DRC shows 0 errors
-  and 0 unconnected items; the rest are silkscreen and text warnings. Schematic parity not re-run yet.</li>
+<li>Schematic done: <strong>ERC 0</strong> (one intended error excluded: U1 pin 16 goes to GND through solder jumper JP1,
+  open by default).</li>
+<li>Board placed and <strong>fully routed</strong> (re-routed 7 December 2026 after the placement rework, JP1 added the same
+  day, chassis outline from <code>chassis10.svg</code> the same day): DRC shows 0 errors, 0 unconnected items and 0 schematic parity issues; the rest are silkscreen and text
+  warnings.</li>
 <li>v1 changes from the spec draft 0.26: the front sensor bar is gone (no floor IR sensors, one VL53L0X instead
   of three, no Qwiic socket), the LED rings use 4 × PCF8574AM, the I/O expander is an XL9535, the OLED
   I²C switch moved to 0x71, and the auto-boot transistor was removed.</li>

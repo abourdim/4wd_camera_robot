@@ -32,7 +32,7 @@ overview is [../README.md](../README.md).
 | PWM | PCA9685 (U8, 0x40): channels 0–7 drive the motors, 8–15 go to the PWM header J4 |
 | I/O expander | XL9535 (U13, 0x20): bumpers, user buttons, IMU interrupt, power sense and hold, ToF XSHUT; interrupt to IO13 |
 | ADC | ADS7830 (U7, 0x48): CH6 battery voltage, CH7 system voltage, CH0–CH5 free |
-| LED rings | 4 rings of 8 × 3 mm LEDs (yellow, yellow-green), each driven by its own PCF8574AM (U9–U12, 0x38–0x3B), 330 Ω per LED; LED → chip/pin map in [../docs/ring_channels.csv](../docs/ring_channels.csv) |
+| LED rings | 4 rings of 8 × 3 mm LEDs, each driven by its own PCF8574AM (U9–U12, 0x38–0x3B), 330 Ω per LED; LED → chip/pin map in [../docs/ring_channels.csv](../docs/ring_channels.csv) |
 | NeoPixels | 8 × XL-5050RGBC-2812B: one at each ring centre on top, one under it on the bottom; data from IO12 |
 | Displays | 2 × 0.96" OLED (J7 left, J8 right, both 0x3C) behind a PCA9546A I²C switch (U16, 0x71) |
 | Sensors | 1 × VL53L0X time-of-flight on a right-angle socket at the front edge (J12, 0x29); GY-521 / MPU-6050 IMU (J9, 0x68); 4 × bumper micro switches (SW6–SW9) |
@@ -43,11 +43,14 @@ U0R/U0T to the CH340C. IO4 (flash LED) and IO16 (PSRAM) are left alone.
 
 ## Check results
 
-- **ERC: 0 violations.**
-- **DRC (7 December 2026, after re-routing): 0 errors, 0 unconnected items.** Schematic parity was not re-run
-  after the re-route; run it once in KiCad before ordering.
-- **110 warnings**, the same set as before routing: silkscreen over copper, overlapping or past the board edge
-  (the edge-mounted parts' own outlines), 12 text-height warnings and footprint-library notes.
+- **ERC (7 December 2026): 0 violations.** One error is excluded on purpose: U1 pin 16 (`GND_3`) reaches GND
+  only through solder jumper **JP1**, which is open by default, so ERC sees an undriven power pin. The exclusion
+  and its comment are stored in `4wd_camera_robot.kicad_pro`.
+- **DRC (7 December 2026, after the chassis outline from `chassis10.svg` and the U6/U7 rework): 0 errors, 0 unconnected items,
+  0 schematic parity issues.**
+- **82 warnings**, all cosmetic: 33 silkscreen past the board edge (the edge-mounted parts' own outlines),
+  22 silkscreen overlaps, 14 silkscreen over copper, 12 text-height warnings (the 0.5 mm NO/NC/COM labels on
+  SW6–SW9) and one footprint-library note (H1).
 
 ## Routing
 
@@ -55,7 +58,11 @@ U0R/U0T to the CH340C. IO4 (flash LED) and IO16 (PSRAM) are left alone.
   default 0.25 mm; clearance 0.2 mm; vias 0.6 mm / 0.3 mm drill. Board minimums 0.15 mm, copper to edge 0.5 mm.
 - **How (re-routed 7 December 2026 after the placement rework):** Freerouting 2.6 from the command line
   (20 passes, optimizer off), then a second Freerouting pass that routed GND as tracks instead of relying on the
-  pours, then a clearance-checked grid router for the last connections. 2716 track segments, 316 vias.
+  pours, then a clearance-checked grid router for the last connections. 2714 track segments, 320 vias.
+- **Chassis outline (7 December 2026):** Edge.Cuts imported from `chassis10.svg`. The bumper switches SW6–SW9
+  sit on the four corner ears; SW6–SW9, C20/C21 and J2 were moved by hand to fit. BUMP_FL/FR/RL/RR run down the
+  middle of each ear's 4 mm arm; USB_DM's bottom run was lifted above the rear-right notch. Ball caster CST1
+  (W420 rhomboid on 2 × M3 × 6.5 mm standoffs) sits on the two chassis holes 40 mm apart at the front.
 - **Placement changes made for routing:** L1 rotated 90° in place, so both pads face U6; R25/R26 (VSYS sense
   divider) moved up 0.7 mm to clear L1's courtyard.
 - **U6 switch nodes:** hand-routed and locked. U6 pin 4 → L1 upper pad, pin 2 → L1 lower pad, 0.35 mm neck off the
@@ -67,12 +74,27 @@ U0R/U0T to the CH340C. IO4 (flash LED) and IO16 (PSRAM) are left alone.
 - **Board edge:** no copper within 0.5 mm of Edge.Cuts. Tracks Freerouting put closer were removed and re-routed
   inside a temporary keep-out.
 - **GND:** pours on F.Cu and B.Cu plus GND tracks. Five GND pads where the pour could not fit 2 thermal spokes
-  are set to a solid connection: J4 pin 10, J12 pin 2, R26 pin 2, SW9 pin 3, U8 pin 14.
+  are set to a solid connection: J4 pin 10, J12 pin 2, R26 pin 2, SW6 pin 3, SW9 pin 3, U8 pin 14.
 - **Antenna:** copper keep-out on both layers under the ESP32-CAM antenna, plus a board cut-out there.
 - **Check by eye:** a few short necks remain where Freerouting narrowed a track to reach a fine-pitch pad
   (six default-class segments at 0.15–0.19 mm, short 3V3/VSYS stubs at 0.24 mm). Look at BAT+ around L1 and at
   the J3 VBUS necks before ordering.
 - **Renders** in `outputs/renders/` show the old routing and still need regenerating.
+
+### Ring LED colours
+
+Car-style groups, angle clockwise from the front seen from above. Yellow is XL-302UYD (590 nm, the turn-signal
+amber colour; there is no orange in the XL-302 3 mm range), red XL-302SURD (C2895470), yellow-green XL-302SYGD.
+All three run at about 2 V, so they stay lit as the cell runs down; white, blue and pure green would not.
+
+| Ring | Yellow: headlight / turn signal | Red: tail / brake | Yellow-green: status |
+|---|---|---|---|
+| FL | D20, D8, D21 (front), D17, D18 (left side) | – | D19, D10, D9 |
+| FR | D16, D22, D15 (front), D23, D11 (right side) | – | D12, D13, D14 |
+| RL | D43, D38 (left side) | D33, D32, D31 (rear) | D37, D39, D42 |
+| RR | D35, D40 (right side) | D30, D29, D28 (rear) | D34, D36, D41 |
+
+14 yellow, 6 red, 12 yellow-green. White headlights and blue status go on the ring-centre NeoPixels.
 
 ### Ring LED map (bit → LED → position)
 

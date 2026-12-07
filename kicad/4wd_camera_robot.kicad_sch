@@ -9994,6 +9994,189 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Jumper:SolderJumper_2_Open"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Open"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, open"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Open*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SolderJumper_2_Open_0_1"
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Open_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Power_Protection:USBLC6-2SC6"
 			(pin_names
 				(hide yes)
@@ -14671,6 +14854,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 53.34) (xy 73.66 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "431dda84-c008-4697-b9d5-b00d312e9593")
+	)
+	(wire
+		(pts
 			(xy 604.52 53.34) (xy 599.44 53.34)
 		)
 		(stroke
@@ -16441,6 +16634,16 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 53.34) (xy 64.77 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbada77b-0a62-4341-be69-5390c68835b9")
+	)
+	(wire
+		(pts
 			(xy 640.08 124.46) (xy 622.3 124.46)
 		)
 		(stroke
@@ -16738,6 +16941,16 @@
 			(type default)
 		)
 		(uuid "f6763a79-caf1-4335-8a25-abf5de4717b0")
+	)
+	(wire
+		(pts
+			(xy 72.39 53.34) (xy 73.66 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9a54174-39a0-4a78-9072-57ba4ddf53e6")
 	)
 	(wire
 		(pts
@@ -24255,7 +24468,7 @@
 				)
 			)
 		)
-		(property "Value" "XL-302SYGD yel-green"
+		(property "Value" "XL-302SURD red"
 			(at 976.63 463.075 0)
 			(effects
 				(font
@@ -24290,7 +24503,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2895478"
+		(property "LCSC" "C2895470"
 			(at 976.63 459.74 0)
 			(effects
 				(font
@@ -24308,7 +24521,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "XL-302SYGD 3 mm yellow-green"
+		(property "MPN" "XL-302SURD 3 mm red"
 			(at 976.63 459.74 0)
 			(effects
 				(font
@@ -24349,7 +24562,7 @@
 				)
 			)
 		)
-		(property "Value" "XL-302SYGD yel-green"
+		(property "Value" "XL-302SURD red"
 			(at 791.21 460.535 0)
 			(effects
 				(font
@@ -24384,7 +24597,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2895478"
+		(property "LCSC" "C2895470"
 			(at 791.21 457.2 0)
 			(effects
 				(font
@@ -24402,7 +24615,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "XL-302SYGD 3 mm yellow-green"
+		(property "MPN" "XL-302SURD 3 mm red"
 			(at 791.21 457.2 0)
 			(effects
 				(font
@@ -27202,7 +27415,7 @@
 				)
 			)
 		)
-		(property "Value" "XL-302SYGD yel-green"
+		(property "Value" "XL-302SURD red"
 			(at 1017.27 463.075 0)
 			(effects
 				(font
@@ -27237,7 +27450,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2895478"
+		(property "LCSC" "C2895470"
 			(at 1017.27 459.74 0)
 			(effects
 				(font
@@ -27255,7 +27468,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "XL-302SYGD 3 mm yellow-green"
+		(property "MPN" "XL-302SURD 3 mm red"
 			(at 1017.27 459.74 0)
 			(effects
 				(font
@@ -27944,6 +28157,73 @@
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0158")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 68.58 53.34 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "43998f91-e923-48ac-b3fa-e3ec3f9e777a")
+		(property "Reference" "JP1"
+			(at 68.58 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 68.834 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 68.58 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 68.58 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 68.58 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f58be435-b9c2-48e6-9c00-bf82a778db15")
+		)
+		(pin "2"
+			(uuid "d3a7bd0a-997d-4a56-bc68-162e3df47b4e")
+		)
+		(instances
+			(project "4wd_camera_robot"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "JP1")
 					(unit 1)
 				)
 			)
@@ -28888,7 +29168,7 @@
 				)
 			)
 		)
-		(property "Value" "XL-302SYGD yel-green"
+		(property "Value" "XL-302SURD red"
 			(at 935.99 463.075 0)
 			(effects
 				(font
@@ -28923,7 +29203,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2895478"
+		(property "LCSC" "C2895470"
 			(at 935.99 459.74 0)
 			(effects
 				(font
@@ -28941,7 +29221,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "XL-302SYGD 3 mm yellow-green"
+		(property "MPN" "XL-302SURD 3 mm red"
 			(at 935.99 459.74 0)
 			(effects
 				(font
@@ -34491,7 +34771,7 @@
 				)
 			)
 		)
-		(property "Value" "XL-302SYGD yel-green"
+		(property "Value" "XL-302UYD yellow"
 			(at 791.21 508.795 0)
 			(effects
 				(font
@@ -34526,7 +34806,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2895478"
+		(property "LCSC" "C2895472"
 			(at 791.21 505.46 0)
 			(effects
 				(font
@@ -34544,7 +34824,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "XL-302SYGD 3 mm yellow-green"
+		(property "MPN" "XL-302UYD 3 mm yellow"
 			(at 791.21 505.46 0)
 			(effects
 				(font
@@ -34837,7 +35117,7 @@
 				)
 			)
 		)
-		(property "Value" "XL-302UYD yellow"
+		(property "Value" "XL-302SYGD yel-green"
 			(at 831.85 341.155 0)
 			(effects
 				(font
@@ -34872,7 +35152,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2895472"
+		(property "LCSC" "C2895478"
 			(at 831.85 337.82 0)
 			(effects
 				(font
@@ -34890,7 +35170,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "XL-302UYD 3 mm yellow"
+		(property "MPN" "XL-302SYGD 3 mm yellow-green"
 			(at 831.85 337.82 0)
 			(effects
 				(font
@@ -35543,7 +35823,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "71614199-4404-4526-b760-0453041677eb")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR029"
 			(at 632.46 53.34 0)
 			(effects
 				(font
@@ -35592,7 +35872,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR030")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -37043,7 +37323,7 @@
 				)
 			)
 		)
-		(property "Value" "XL-302SYGD yel-green"
+		(property "Value" "XL-302UYD yellow"
 			(at 976.63 511.335 0)
 			(effects
 				(font
@@ -37078,7 +37358,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2895478"
+		(property "LCSC" "C2895472"
 			(at 976.63 508 0)
 			(effects
 				(font
@@ -37096,7 +37376,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "XL-302SYGD 3 mm yellow-green"
+		(property "MPN" "XL-302UYD 3 mm yellow"
 			(at 976.63 508 0)
 			(effects
 				(font
@@ -37513,7 +37793,7 @@
 				)
 			)
 		)
-		(property "Value" "XL-302UYD yellow"
+		(property "Value" "XL-302SYGD yel-green"
 			(at 974.09 339.885 0)
 			(effects
 				(font
@@ -37548,7 +37828,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2895472"
+		(property "LCSC" "C2895478"
 			(at 974.09 336.55 0)
 			(effects
 				(font
@@ -37566,7 +37846,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "XL-302UYD 3 mm yellow"
+		(property "MPN" "XL-302SYGD 3 mm yellow-green"
 			(at 974.09 336.55 0)
 			(effects
 				(font
@@ -42115,7 +42395,7 @@
 				)
 			)
 		)
-		(property "Value" "XL-302UYD yellow"
+		(property "Value" "XL-302SYGD yel-green"
 			(at 875.03 341.155 0)
 			(effects
 				(font
@@ -42150,7 +42430,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2895472"
+		(property "LCSC" "C2895478"
 			(at 875.03 337.82 0)
 			(effects
 				(font
@@ -42168,7 +42448,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "XL-302UYD 3 mm yellow"
+		(property "MPN" "XL-302SYGD 3 mm yellow-green"
 			(at 875.03 337.82 0)
 			(effects
 				(font
@@ -42644,15 +42924,15 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 63.5 53.34 90)
+		(at 73.66 54.61 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "9f23c9a2-89ae-4c75-bb91-4b8334ad04b4")
-		(property "Reference" "#PWR028"
-			(at 63.5 53.34 0)
+		(property "Reference" "#PWR030"
+			(at 73.66 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42661,7 +42941,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 70.9 53.34 90)
+			(at 74.93 53.848 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42669,7 +42949,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 63.5 53.34 0)
+			(at 73.66 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42678,7 +42958,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 53.34 0)
+			(at 73.66 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42687,7 +42967,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 63.5 53.34 0)
+			(at 73.66 54.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42700,7 +42980,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR028")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -43043,7 +43323,7 @@
 				)
 			)
 		)
-		(property "Value" "XL-302UYD yellow"
+		(property "Value" "XL-302SYGD yel-green"
 			(at 791.21 364.015 0)
 			(effects
 				(font
@@ -43078,7 +43358,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2895472"
+		(property "LCSC" "C2895478"
 			(at 791.21 360.68 0)
 			(effects
 				(font
@@ -43096,7 +43376,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "XL-302UYD 3 mm yellow"
+		(property "MPN" "XL-302SYGD 3 mm yellow-green"
 			(at 791.21 360.68 0)
 			(effects
 				(font
@@ -43193,7 +43473,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a347f811-7ee1-434a-81a7-5c5e44ac06db")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR028"
 			(at 119.38 53.34 0)
 			(effects
 				(font
@@ -43242,7 +43522,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR029")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -43457,7 +43737,7 @@
 				)
 			)
 		)
-		(property "Value" "XL-302SYGD yel-green"
+		(property "Value" "XL-302SURD red"
 			(at 831.85 460.535 0)
 			(effects
 				(font
@@ -43492,7 +43772,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2895478"
+		(property "LCSC" "C2895470"
 			(at 831.85 457.2 0)
 			(effects
 				(font
@@ -43510,7 +43790,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "XL-302SYGD 3 mm yellow-green"
+		(property "MPN" "XL-302SURD 3 mm red"
 			(at 831.85 457.2 0)
 			(effects
 				(font
@@ -44156,7 +44436,7 @@
 				)
 			)
 		)
-		(property "Value" "XL-302UYD yellow"
+		(property "Value" "XL-302SYGD yel-green"
 			(at 1014.73 365.285 0)
 			(effects
 				(font
@@ -44191,7 +44471,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2895472"
+		(property "LCSC" "C2895478"
 			(at 1014.73 361.95 0)
 			(effects
 				(font
@@ -44209,7 +44489,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "XL-302UYD 3 mm yellow"
+		(property "MPN" "XL-302SYGD 3 mm yellow-green"
 			(at 1014.73 361.95 0)
 			(effects
 				(font
@@ -44788,7 +45068,7 @@
 				)
 			)
 		)
-		(property "Value" "XL-302SYGD yel-green"
+		(property "Value" "XL-302SURD red"
 			(at 875.03 460.535 0)
 			(effects
 				(font
@@ -44823,7 +45103,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2895478"
+		(property "LCSC" "C2895470"
 			(at 875.03 457.2 0)
 			(effects
 				(font
@@ -44841,7 +45121,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "XL-302SYGD 3 mm yellow-green"
+		(property "MPN" "XL-302SURD 3 mm red"
 			(at 875.03 457.2 0)
 			(effects
 				(font
@@ -51800,7 +52080,7 @@
 				)
 			)
 		)
-		(property "Value" "XL-302SYGD yel-green"
+		(property "Value" "XL-302UYD yellow"
 			(at 831.85 485.935 0)
 			(effects
 				(font
@@ -51835,7 +52115,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2895478"
+		(property "LCSC" "C2895472"
 			(at 831.85 482.6 0)
 			(effects
 				(font
@@ -51853,7 +52133,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "XL-302SYGD 3 mm yellow-green"
+		(property "MPN" "XL-302UYD 3 mm yellow"
 			(at 831.85 482.6 0)
 			(effects
 				(font
@@ -51958,7 +52238,7 @@
 				)
 			)
 		)
-		(property "Value" "XL-302UYD yellow"
+		(property "Value" "XL-302SYGD yel-green"
 			(at 1014.73 339.885 0)
 			(effects
 				(font
@@ -51993,7 +52273,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2895472"
+		(property "LCSC" "C2895478"
 			(at 1014.73 336.55 0)
 			(effects
 				(font
@@ -52011,7 +52291,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "XL-302UYD 3 mm yellow"
+		(property "MPN" "XL-302SYGD 3 mm yellow-green"
 			(at 1014.73 336.55 0)
 			(effects
 				(font
@@ -56614,7 +56894,7 @@
 				)
 			)
 		)
-		(property "Value" "XL-302SYGD yel-green"
+		(property "Value" "XL-302UYD yellow"
 			(at 976.63 485.935 0)
 			(effects
 				(font
@@ -56649,7 +56929,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C2895478"
+		(property "LCSC" "C2895472"
 			(at 976.63 482.6 0)
 			(effects
 				(font
@@ -56667,7 +56947,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "XL-302SYGD 3 mm yellow-green"
+		(property "MPN" "XL-302UYD 3 mm yellow"
 			(at 976.63 482.6 0)
 			(effects
 				(font
