@@ -8,8 +8,8 @@ soldering.
 ## Status: v1 (6 December 2026)
 
 - Schematic done: **ERC 0**.
-- Board placed and **fully routed**: DRC with schematic parity shows 0 unconnected pads, 0 parity issues,
-  and only the 2 accepted courtyard overlaps (J7/D8, J8/D23); the rest are silkscreen and text warnings.
+- Board placed and **fully routed** (re-routed 7 December 2026 after the placement rework): DRC shows 0 errors
+  and 0 unconnected items; the rest are silkscreen and text warnings. Schematic parity not re-run yet.
 - v1 changes from the spec draft 0.26: the front sensor bar is gone (no floor IR sensors, one VL53L0X instead
   of three, no Qwiic socket), the LED rings use 4 × PCF8574AM, the I/O expander is an XL9535, the OLED
   I²C switch moved to 0x71, and the auto-boot transistor was removed.

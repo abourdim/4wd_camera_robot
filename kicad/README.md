@@ -44,22 +44,35 @@ U0R/U0T to the CH340C. IO4 (flash LED) and IO16 (PSRAM) are left alone.
 ## Check results
 
 - **ERC: 0 violations.**
-- **DRC with schematic parity: 0 unconnected pads, 0 parity issues, 2 errors.** The 2 errors are the
-  accepted courtyard overlaps J7/D8 and J8/D23 (the OLED sockets moved 6.4 mm outward to clear the VL53L0X).
-- **143 warnings:** silkscreen over copper, overlapping or past the board edge (the edge-mounted parts'
-  own outlines), 12 text-height warnings, and 8 dangling track or via stubs.
+- **DRC (7 December 2026, after re-routing): 0 errors, 0 unconnected items.** Schematic parity was not re-run
+  after the re-route; run it once in KiCad before ordering.
+- **110 warnings**, the same set as before routing: silkscreen over copper, overlapping or past the board edge
+  (the edge-mounted parts' own outlines), 12 text-height warnings and footprint-library notes.
 
 ## Routing
 
-- **Net classes:** Power (BAT±, VIN, VBUS, VSYS, motor outputs) 0.8–1.0 mm, 3V3 0.4 mm, USB pair 0.3 mm,
-  default 0.25 mm; clearance 0.2 mm; vias 0.6 mm / 0.3 mm drill. Board minimums 0.15 mm.
-- **How:** Freerouting in two passes (priority nets first), then scripts for the last connections, widening of
-  tracks Freerouting had narrowed, GND stitching vias and thermal spokes. About 2550 track segments and 558 vias.
-- **GND:** pours on F.Cu and B.Cu, refilled, joined by stitching vias. Four isolated GND islands were fixed:
-  U13 pin 21 (R28 moved 1 mm right to make room for a via), U16 pin 2, U1 pin 12, and U5 pin 1 / C7 pin 2.
+- **Net classes:** Power (BAT±, VIN, VBUS, VSYS, motor outputs) 0.8 mm, VSYS 0.6 mm, 3V3 0.4 mm, USB pair 0.3 mm,
+  default 0.25 mm; clearance 0.2 mm; vias 0.6 mm / 0.3 mm drill. Board minimums 0.15 mm, copper to edge 0.5 mm.
+- **How (re-routed 7 December 2026 after the placement rework):** Freerouting 2.6 from the command line
+  (20 passes, optimizer off), then a second Freerouting pass that routed GND as tracks instead of relying on the
+  pours, then a clearance-checked grid router for the last connections. 2716 track segments, 316 vias.
+- **Placement changes made for routing:** L1 rotated 90° in place, so both pads face U6; R25/R26 (VSYS sense
+  divider) moved up 0.7 mm to clear L1's courtyard.
+- **U6 switch nodes:** hand-routed and locked. U6 pin 4 → L1 upper pad, pin 2 → L1 lower pad, 0.35 mm neck off the
+  0.5 mm-pitch pins, then 0.8 mm.
+- **USB-C VBUS (Net-(D1-A), J3 A4/B9 and A9/B4):** 0.4 mm, necking to 0.3 mm at the J3 pads, the widest that fits
+  between the connector pins. Vias stay outside the pads and clear of J3's plastic pegs. Fine for charging
+  current up to about 1.5 A.
+- **BAT+:** the Q2/R7 end reaches the rest of BAT+ the long way round L1: 24.8 mm at 0.8 mm with 6 vias.
+- **Board edge:** no copper within 0.5 mm of Edge.Cuts. Tracks Freerouting put closer were removed and re-routed
+  inside a temporary keep-out.
+- **GND:** pours on F.Cu and B.Cu plus GND tracks. Five GND pads where the pour could not fit 2 thermal spokes
+  are set to a solid connection: J4 pin 10, J12 pin 2, R26 pin 2, SW9 pin 3, U8 pin 14.
 - **Antenna:** copper keep-out on both layers under the ESP32-CAM antenna, plus a board cut-out there.
-- **Check by eye:** some power tracks still have short 0.15 mm necks where nothing wider fits; look at VSYS
-  and the motor outputs before ordering.
+- **Check by eye:** a few short necks remain where Freerouting narrowed a track to reach a fine-pitch pad
+  (six default-class segments at 0.15–0.19 mm, short 3V3/VSYS stubs at 0.24 mm). Look at BAT+ around L1 and at
+  the J3 VBUS necks before ordering.
+- **Renders** in `outputs/renders/` show the old routing and still need regenerating.
 
 ### Ring LED map (bit → LED → position)
 
