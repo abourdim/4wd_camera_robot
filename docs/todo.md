@@ -60,6 +60,7 @@ Rough estimates; prices not checked live. Details in [enhancements.md](enhanceme
 | ☐ | **LED rings → RGB NeoPixels** (drop 32 LEDs, 4 PCF8574, 32 resistors) | about $1.5, fewer hand-solder joints | full-colour rings |
 | ☐ | **Drop the PCA9546A**: second OLED set to 0x3D | about $1 | buyer moves one resistor on the OLED |
 | ☐ | **Fewer Extended part types** at JLCPCB ($3.07 each per order) | about $0.5–1 | none |
+| ☐ | **Two 18650 cells, charged outside the robot** (2P or 2S): charger leaves the board | about $0.5 + 2 Extended fees; holder $3.6 cheaper | 2 × run time. See [battery_2cell_study.md](battery_2cell_study.md). |
 
 ## 5. Product page
 

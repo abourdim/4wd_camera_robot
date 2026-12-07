@@ -39,25 +39,25 @@ with the gyro.
 **Against:** ball casters get stuck on carpet and door thresholds; "4WD" no longer fits; the battery must sit
 close to the driven wheels to keep grip.
 
-**How, without changing the board:** each caster bolts on the underside to the two M2 holes of the removed
-front motor bracket (18 mm apart). The caster must reach about **26.5 mm** below the board to match the
-43 mm wheels, for example a 16.7 mm ball caster on 10 mm spacers *(measured from the 3D models; check on the
-real robot)*. If the caster's holes are not 18 mm apart, a small adapter plate is needed.
+**How (chosen 7 December 2026):** one big W420 ball caster on the board, footprint
+`BallCaster_W420_M3_40mm_Standoff6.5` from the v5 design (2 × M3 holes 40 mm apart added), placed as **CST2**
+at the front centre (x 132.58, y 14.91). A second footprint of the same caster, `BallCaster_W420_M3_40mm`
+(with outline on the bottom silkscreen), is on the board as **CST1**, parked below the rear edge for placing. The ball must reach about **26.5 mm** below the board to match the
+43 mm wheels; the caster (20 mm tall) on **6.5 mm M3 standoffs** does it *(heights from the 3D models; check
+on the real robot)*. Keep metal away from the ESP32-CAM antenna (Wi-Fi).
 
-On the older board the middle of the board had no free spot for a single central caster, only the slot under
-the ESP32-CAM antenna, where metal would weaken Wi-Fi. Not re-checked on this board.
+Alternative without board holes: small casters bolted to the M2 holes of the removed front motor brackets
+(18 mm apart), with an adapter plate if the caster's holes do not match.
 
-**Advice:** one board, two builds. *Full* = 4 motors, as today. *Lite* = 2 rear motors, 2 drivers, 2 casters.
+**Advice:** one board, two builds. *Full* = 4 motors, as today. *Lite* = 2 rear motors, 2 drivers, the caster.
 One design file, two price points.
-
-Status: picture drawn for the older board only (`01_new_design.2` copy,
-`kicad/outputs/renders/caster_2wd_proposal.png`); to redraw for this board.
 
 ## 3. Other savings that keep the good features
 
 | Change | Saving per robot | Effect on features |
 |---|---|---|
-| **Cheap AliExpress 18650 holder** instead of the MPD BH-18650-PC | about $4 *(estimate)* | none |
+| **Cheap 18650 holder** instead of the MPD BH-18650-PC (e.g. MYOUNG C5290175, $0.67 at LCSC) | about $4 | none |
+| **Two cells charged outside the robot**, no charger on the board: see [battery_2cell_study.md](battery_2cell_study.md) | about $0.5 + 2 Extended fees | 2 × run time |
 | **Buy modules and motors in lots** (the $40.80 uses single-unit prices) | $4–8 *(estimate)* | none |
 | **LED rings → RGB NeoPixels**: replace the 32 yellow/green LEDs, 4 PCF8574 and 32 resistors with about 24 more NeoPixels on the existing chain | about $1.5, 4 chips and about 100 hand-solder joints fewer | **better**: full-colour rings. Limit brightness in firmware (current). |
 | **Drop the PCA9546A I²C switch**: set the second OLED to 0x3D with the resistor on its back | about $1 + one Extended fee per order | none; the buyer moves one resistor |

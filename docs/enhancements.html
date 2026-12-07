@@ -72,16 +72,16 @@ TPS63001 ($1.63), 4 × PCF8574 ($1.68), and 16 Extended part types at $3.07 each
 with the gyro.
 <strong>Against:</strong> ball casters get stuck on carpet and door thresholds; "4WD" no longer fits; the battery must sit
 close to the driven wheels to keep grip.</p>
-<p><strong>How, without changing the board:</strong> each caster bolts on the underside to the two M2 holes of the removed
-front motor bracket (18 mm apart). The caster must reach about <strong>26.5 mm</strong> below the board to match the
-43 mm wheels, for example a 16.7 mm ball caster on 10 mm spacers <em>(measured from the 3D models; check on the
-real robot)</em>. If the caster's holes are not 18 mm apart, a small adapter plate is needed.</p>
-<p>On the older board the middle of the board had no free spot for a single central caster, only the slot under
-the ESP32-CAM antenna, where metal would weaken Wi-Fi. Not re-checked on this board.</p>
-<p><strong>Advice:</strong> one board, two builds. <em>Full</em> = 4 motors, as today. <em>Lite</em> = 2 rear motors, 2 drivers, 2 casters.
+<p><strong>How (chosen 7 December 2026):</strong> one big W420 ball caster on the board, footprint
+<code>BallCaster_W420_M3_40mm_Standoff6.5</code> from the v5 design (2 × M3 holes 40 mm apart added), placed as <strong>CST2</strong>
+at the front centre (x 132.58, y 14.91). A second footprint of the same caster, <code>BallCaster_W420_M3_40mm</code>
+(with outline on the bottom silkscreen), is on the board as <strong>CST1</strong>, parked below the rear edge for placing. The ball must reach about <strong>26.5 mm</strong> below the board to match the
+43 mm wheels; the caster (20 mm tall) on <strong>6.5 mm M3 standoffs</strong> does it <em>(heights from the 3D models; check
+on the real robot)</em>. Keep metal away from the ESP32-CAM antenna (Wi-Fi).</p>
+<p>Alternative without board holes: small casters bolted to the M2 holes of the removed front motor brackets
+(18 mm apart), with an adapter plate if the caster's holes do not match.</p>
+<p><strong>Advice:</strong> one board, two builds. <em>Full</em> = 4 motors, as today. <em>Lite</em> = 2 rear motors, 2 drivers, the caster.
 One design file, two price points.</p>
-<p>Status: picture drawn for the older board only (<code>01_new_design.2</code> copy,
-<code>kicad/outputs/renders/caster_2wd_proposal.png</code>); to redraw for this board.</p>
 <h2 id="3-other-savings-that-keep-the-good-features">3. Other savings that keep the good features</h2>
 <table>
 <thead>
@@ -93,9 +93,14 @@ One design file, two price points.</p>
 </thead>
 <tbody>
 <tr>
-<td><strong>Cheap AliExpress 18650 holder</strong> instead of the MPD BH-18650-PC</td>
-<td>about $4 <em>(estimate)</em></td>
+<td><strong>Cheap 18650 holder</strong> instead of the MPD BH-18650-PC (e.g. MYOUNG C5290175, $0.67 at LCSC)</td>
+<td>about $4</td>
 <td>none</td>
+</tr>
+<tr>
+<td><strong>Two cells charged outside the robot</strong>, no charger on the board: see <a href="battery_2cell_study.html">battery_2cell_study.md</a></td>
+<td>about $0.5 + 2 Extended fees</td>
+<td>2 × run time</td>
 </tr>
 <tr>
 <td><strong>Buy modules and motors in lots</strong> (the $40.80 uses single-unit prices)</td>

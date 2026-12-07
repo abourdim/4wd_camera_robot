@@ -26,7 +26,7 @@ soldering.
 | `kicad/kicad_parts/` | Project symbol library, footprint library and 3D models (`4wd_camera_robot`) |
 | `kicad/outputs/` | Generated files: BOM, schematic PDF, netlist, ERC/DRC reports, renders |
 | `kicad/scripts/` | Python scripts that generated the first schematic and board, plus helpers such as `md2html.py` |
-| `docs/` | Spec ([4wd_camera_robot_spec.html](docs/4wd_camera_robot_spec.html)), [to do before selling](docs/todo.md), [enhancements](docs/enhancements.md), hardware explainers, design-session export, LED ring channel map |
+| `docs/` | Spec ([4wd_camera_robot_spec.html](docs/4wd_camera_robot_spec.html)), [to do before selling](docs/todo.md), [enhancements](docs/enhancements.md), [two-cell battery study](docs/battery_2cell_study.md), hardware explainers, design-session export, LED ring channel map |
 | `archive/` | Old zip snapshots of the KiCad folder (not tracked by git) |
 
 ## Docs
