@@ -28,7 +28,7 @@ overview is [../README.md](../README.md).
 | Battery | 1 × 18650 holder BT1 (bottom) or LiPo on J1 (JST-PH); DW01A (U4) + 2 × AO3400A protection |
 | Power switching | Soft power button SW2 or slide switch SW3 (fit one); AO3401A P-FETs for reverse block, load sharing and the main switch; power hold from the XL9535 |
 | 3.3 V | TPS63001 buck-boost (U6, VSON-10) with 1.5 µH L1 |
-| Motors | 4 × N20 on brackets M3–M6; 4 × L9110S drivers (U14, U15, U17, U18); motor pads J5, J6, J10, J11 |
+| Motors | 4 × N20 on brackets M3–M6; 4 × L9110S drivers (U14, U15, U17, U18); motor pads J5, J6, J10, J11. The 3D view shows 43 mm mecanum wheels (top rollers form an X seen from above: FL and RR hand A, FR and RL hand B); `scripts/set_mecanum.py plain` switches back to the plain wheels, `scripts/make_mecanum_wrl.py` rebuilds the models. Renders: `outputs/renders/render_mecanum_top.png`, `render_mecanum_iso.png` |
 | PWM | PCA9685 (U8, 0x40): channels 0–7 drive the motors, 8–15 go to the PWM header J4 |
 | I/O expander | XL9535 (U13, 0x20): bumpers, user buttons, IMU interrupt, power sense and hold, ToF XSHUT; interrupt to IO13 |
 | ADC | ADS7830 (U7, 0x48): CH5 light sensor, CH6 battery voltage, CH7 system voltage, CH0–CH4 free |

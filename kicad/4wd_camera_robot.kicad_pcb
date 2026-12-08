@@ -6603,6 +6603,18 @@
 			)
 		)
 		(model "${KIPRJMOD}/kicad_parts/3dmodels/WHEEL.3dshapes/Wheel_N20_43x19mm_D3.step"
+			(hide yes)
+			(offset
+				(xyz -19.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/kicad_parts/3dmodels/WHEEL.3dshapes/Mecanum_N20_43x19mm_B.wrl"
 			(offset
 				(xyz -19.9 0 0)
 			)
@@ -21038,6 +21050,18 @@
 			)
 		)
 		(model "${KIPRJMOD}/kicad_parts/3dmodels/WHEEL.3dshapes/Wheel_N20_43x19mm_D3.step"
+			(hide yes)
+			(offset
+				(xyz -19.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/kicad_parts/3dmodels/WHEEL.3dshapes/Mecanum_N20_43x19mm_B.wrl"
 			(offset
 				(xyz -19.9 0 0)
 			)
@@ -22396,6 +22420,18 @@
 			)
 		)
 		(model "${KIPRJMOD}/kicad_parts/3dmodels/WHEEL.3dshapes/Wheel_N20_43x19mm_D3.step"
+			(hide yes)
+			(offset
+				(xyz -19.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/kicad_parts/3dmodels/WHEEL.3dshapes/Mecanum_N20_43x19mm_A.wrl"
 			(offset
 				(xyz -19.9 0 0)
 			)
@@ -41119,6 +41155,18 @@
 			)
 		)
 		(model "${KIPRJMOD}/kicad_parts/3dmodels/WHEEL.3dshapes/Wheel_N20_43x19mm_D3.step"
+			(hide yes)
+			(offset
+				(xyz -19.9 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/kicad_parts/3dmodels/WHEEL.3dshapes/Mecanum_N20_43x19mm_A.wrl"
 			(offset
 				(xyz -19.9 0 0)
 			)
