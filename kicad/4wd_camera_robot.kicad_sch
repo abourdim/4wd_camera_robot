@@ -25912,7 +25912,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C54876733"
 			(at 213.36 360.68 0)
 			(effects
 				(font
@@ -25921,7 +25921,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" ""
+		(property "LCSC_status" "ok"
 			(at 213.36 360.68 0)
 			(effects
 				(font
@@ -29250,7 +29250,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C54876735"
 			(at 135.89 511.81 0)
 			(effects
 				(font
@@ -29259,7 +29259,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" ""
+		(property "LCSC_status" "ok"
 			(at 135.89 511.81 0)
 			(effects
 				(font
@@ -34216,7 +34216,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "MPD BH-18650-PC holder (LCSC often out of stock)"
+		(property "MPN" "MPD BH-18650-PC holder (LCSC often out of stock); in-stock alternatives, check the 72 mm pin spacing first: MYOUNG BH-18650-B1BA002 C2988620, HanElectricity BH-18650-3 C49118397"
 			(at 459.74 50.8 0)
 			(effects
 				(font
@@ -48882,7 +48882,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C2718488"
 			(at 213.36 378.46 0)
 			(effects
 				(font
@@ -48891,7 +48891,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" ""
+		(property "LCSC_status" "ok"
 			(at 213.36 378.46 0)
 			(effects
 				(font
@@ -48982,7 +48982,16 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C10081"
+			(at 54.61 565.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC_status" "ok"
 			(at 54.61 565.15 0)
 			(effects
 				(font
@@ -56651,7 +56660,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C42431840"
 			(at 154.94 365.76 0)
 			(effects
 				(font
@@ -56660,7 +56669,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" ""
+		(property "LCSC_status" "ok"
 			(at 154.94 365.76 0)
 			(effects
 				(font
@@ -59183,7 +59192,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C2718488"
 			(at 190.5 378.46 0)
 			(effects
 				(font
@@ -59192,7 +59201,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" ""
+		(property "LCSC_status" "ok"
 			(at 190.5 378.46 0)
 			(effects
 				(font
@@ -62394,7 +62403,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C54876733"
 			(at 190.5 360.68 0)
 			(effects
 				(font
@@ -62403,7 +62412,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" ""
+		(property "LCSC_status" "ok"
 			(at 190.5 360.68 0)
 			(effects
 				(font

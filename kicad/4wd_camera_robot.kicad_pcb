@@ -349,7 +349,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -777,7 +777,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2344,7 +2344,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C54876733"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -2356,7 +2356,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3120,7 +3120,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3299,7 +3299,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3922,7 +3922,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5137,7 +5137,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6690,7 +6690,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7634,7 +7634,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9743,7 +9743,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11070,7 +11070,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11249,7 +11249,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11677,7 +11677,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12214,7 +12214,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12560,7 +12560,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C54876735"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12573,7 +12573,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13493,7 +13493,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14529,7 +14529,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15487,7 +15487,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "no stock"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15500,7 +15500,7 @@
 				)
 			)
 		)
-		(property "MPN" "MPD BH-18650-PC holder (LCSC often out of stock)"
+		(property "MPN" "MPD BH-18650-PC holder (LCSC often out of stock); in-stock alternatives, check the 72 mm pin spacing first: MYOUNG BH-18650-B1BA002 C2988620, HanElectricity BH-18650-3 C49118397"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -17465,7 +17465,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19140,7 +19140,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20243,7 +20243,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20601,6 +20601,18 @@
 				)
 			)
 		)
+		(property "LCSC_status" "ok"
+			(at -6.4 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c63e9064-5534-426e-bd09-d1445d63ccb2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "MPN" "FRC0805J103TS, in stock"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -20767,7 +20779,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21125,7 +21137,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C2718488"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21138,7 +21150,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21755,7 +21767,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21936,7 +21948,20 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C10081"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7c11298a-da11-4784-83ee-1145138f226a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23719,7 +23744,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -24515,7 +24540,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -26809,7 +26834,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27268,7 +27293,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28131,7 +28156,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C2718488"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28144,7 +28169,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28997,7 +29022,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29579,7 +29604,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29758,7 +29783,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29937,7 +29962,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30116,7 +30141,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30957,7 +30982,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31136,7 +31161,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -31744,7 +31769,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32722,7 +32747,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34335,7 +34360,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -34872,7 +34897,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35647,6 +35672,18 @@
 			)
 		)
 		(property "LCSC" "C314285"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e9ca3e8d-7545-483b-9f7d-f2b0bab74aa9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -37122,7 +37159,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -37891,7 +37928,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -38070,7 +38107,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -38311,7 +38348,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C42431840"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -38323,7 +38360,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -41421,7 +41458,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -42626,7 +42663,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -43234,7 +43271,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -44130,7 +44167,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -44629,7 +44666,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -45613,7 +45650,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -48710,7 +48747,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49072,7 +49109,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49729,7 +49766,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -51128,7 +51165,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C54876733"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -51140,7 +51177,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -51904,7 +51941,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -52527,7 +52564,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -53812,7 +53849,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -54175,7 +54212,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -55144,7 +55181,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -55323,7 +55360,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -55502,7 +55539,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
