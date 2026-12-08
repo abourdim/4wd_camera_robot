@@ -48,11 +48,12 @@ U0R/U0T to the CH340C. IO4 (flash LED) and IO16 (PSRAM) are left alone.
 - **ERC (8 December 2026): 0 violations.** One error is excluded on purpose: U1 pin 16 (`GND_3`) reaches GND
   only through solder jumper **JP1**, which is open by default, so ERC sees an undriven power pin. The exclusion
   and its comment are stored in `4wd_camera_robot.kicad_pro`.
-- **DRC (8 December 2026, after placing the light sensor and routing the servo headers):
-  0 errors, 0 schematic parity issues, 0 unconnected items** (light sensor moved and rerouted; servo headers
-  J12, J13, J15 and J16 routed: PWM, VSYS and GND).
-- **87 warnings**, all cosmetic: 33 silkscreen past the board edge (the edge-mounted parts' own outlines),
-  26 silkscreen overlaps, 15 silkscreen over copper, 12 text-height warnings (the 0.5 mm NO/NC/COM labels on SW6–SW9) and one
+- **DRC (8 December 2026, after adding the flat-mount OLED sockets J17/J18):
+  2 errors, 0 schematic parity issues, 0 unconnected items** (light sensor and servo headers routed; J17/J18 routed to J7/J8). The 2 errors are the
+  J7/J17 and J8/J18 courtyard overlaps, accepted: only one socket per side is fitted.
+- **220 warnings**, all cosmetic: 33 silkscreen past the board edge (the edge-mounted parts' own outlines),
+  119 silkscreen overlaps and 55 silkscreen over copper (about 125 of them are the J7/J8 and
+  J17/J18 outlines on top of each other), 12 text-height warnings (the 0.5 mm NO/NC/COM labels on SW6–SW9) and one
   footprint-library note (H1).
 - **Re-annotation (8 December 2026):** the schematic was re-annotated and the board follows it: VL53L0X J12 → J14,
   servo headers J13/J14 → J12/J13, SG90 cut-outs M5/M6 → M1/M2. The board-only N20 motor footprints moved from
