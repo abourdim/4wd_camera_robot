@@ -1,6 +1,6 @@
 ** Drc report for 4wd_camera_robot.kicad_pcb **
-** Created on 2026-12-08T10:30:55+0100 **
-** Report includes: Errors, Warnings, Exclusions **
+** Created on 2026-12-08T14:21:22+0100 **
+** Report includes: Errors, Warnings **
 
 ** Found 87 DRC violations **
 [silk_edge_clearance]: Silkscreen clipped by board edge
@@ -324,39 +324,7 @@
     @(86,5700 mm, 84,8300 mm): Footprint text of J13 (S)
     @(86,5500 mm, 87,4600 mm): Footprint text of J12 (J12 M1)
 
-** Found 8 unconnected pads **
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(84,2500 mm, 87,4600 mm): PTH pad 2 [VSYS] of J12
-    @(88,7700 mm, 87,3700 mm): PTH pad 2 [VSYS] of J13
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(88,7700 mm, 87,3700 mm): PTH pad 2 [VSYS] of J13
-    @(93,1650 mm, 89,2138 mm): Track [VSYS] on F.Cu, length 2,9848 mm
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(162,0370 mm, 62,4000 mm): Track [VSYS] on F.Cu, length 1,2700 mm
-    @(176,1300 mm, 87,6100 mm): PTH pad 2 [VSYS] of J15
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(180,3000 mm, 87,6300 mm): PTH pad 2 [VSYS] of J16
-    @(176,1300 mm, 87,6100 mm): PTH pad 2 [VSYS] of J15
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(176,1300 mm, 85,0700 mm): PTH pad 1 [/PWM12] of J15
-    @(109,4880 mm, 88,2668 mm): Track [/PWM12] on B.Cu, length 0,6850 mm
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(180,3000 mm, 85,0900 mm): PTH pad 1 [/PWM13] of J16
-    @(107,7850 mm, 89,1500 mm): Track [/PWM13] on F.Cu, length 1,5360 mm
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(93,1650 mm, 84,6000 mm): PTH pad 7 [/PWM14] of J4
-    @(84,2500 mm, 84,9200 mm): PTH pad 1 [/PWM14] of J12
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(93,1650 mm, 87,1400 mm): PTH pad 8 [/PWM15] of J4
-    @(88,7700 mm, 84,8300 mm): PTH pad 1 [/PWM15] of J13
+** Found 0 unconnected pads **
 
 ** Found 0 Footprint errors **
 

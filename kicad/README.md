@@ -31,10 +31,11 @@ overview is [../README.md](../README.md).
 | Motors | 4 × N20 on brackets M3–M6; 4 × L9110S drivers (U14, U15, U17, U18); motor pads J5, J6, J10, J11 |
 | PWM | PCA9685 (U8, 0x40): channels 0–7 drive the motors, 8–15 go to the PWM header J4 |
 | I/O expander | XL9535 (U13, 0x20): bumpers, user buttons, IMU interrupt, power sense and hold, ToF XSHUT; interrupt to IO13 |
-| ADC | ADS7830 (U7, 0x48): CH6 battery voltage, CH7 system voltage, CH0–CH5 free |
+| ADC | ADS7830 (U7, 0x48): CH5 light sensor, CH6 battery voltage, CH7 system voltage, CH0–CH4 free |
+| Light sensor | GL5528 LDR (R78) from 3V3 to CH5 with a 10k pull-down (R79) and 100 nF filter (C47). The ADS7830 uses its internal 2.5 V reference, so readings clip in bright light. R78 sits at (151.5, 56.5), with R79 and C47 just below it; the AIN5 track runs to U7 pin 6 |
 | LED rings | 4 rings of 8 × 3 mm LEDs, each driven by its own PCF8574AM (U9–U12, 0x38–0x3B), 330 Ω per LED; LED → chip/pin map in [../docs/ring_channels.csv](../docs/ring_channels.csv) |
 | NeoPixels | 8 × XL-5050RGBC-2812B: one at each ring centre on top, one under it on the bottom; data from IO12 |
-| Displays | 2 × 0.96" OLED (J7 left, J8 right, both 0x3C) behind a PCA9546A I²C switch (U16, 0x71) |
+| Displays | 2 × 0.96" OLED (J7 left, J8 right, both 0x3C) behind a PCA9546A I²C switch (U16, 0x71). J17 and J18 are spare vertical 1x4 sockets wired in parallel with J7 and J8, for mounting an OLED flat; fit one socket per side. They sit just in front of J7 and J8 and are routed to them; the VSYS track now runs in front of them. Their courtyards overlap J7 and J8 on purpose (fit one socket per side). |
 | Sensors | 1 × VL53L0X time-of-flight on a right-angle socket at the front edge (J14, 0x29); GY-521 / MPU-6050 IMU (J9, 0x68); 4 × bumper micro switches (SW6–SW9) |
 | User I/O | USER1/USER2 buttons (SW4, SW5), buzzer BZ1 on IO2 |
 | Servos | 2 × SG90 in through-board cut-outs M1, M2; headers J12 (M1, PCA9685 ch 14) and J13 (M2, ch 15), spare headers J15 (ch 12) and J16 (ch 13); all also on J4; servo + is VSYS |
@@ -47,12 +48,12 @@ U0R/U0T to the CH340C. IO4 (flash LED) and IO16 (PSRAM) are left alone.
 - **ERC (8 December 2026): 0 violations.** One error is excluded on purpose: U1 pin 16 (`GND_3`) reaches GND
   only through solder jumper **JP1**, which is open by default, so ERC sees an undriven power pin. The exclusion
   and its comment are stored in `4wd_camera_robot.kicad_pro`.
-- **DRC (8 December 2026, after the schematic re-annotation, the J12 → J14 VL53L0X move and the servo headers):
-  0 errors, 0 schematic parity issues, 8 unconnected items** (the servo headers J12, J13, J15 and J16 are not
-  fully routed yet).
+- **DRC (8 December 2026, after placing the light sensor and routing the servo headers):
+  0 errors, 0 schematic parity issues, 0 unconnected items** (light sensor moved and rerouted; servo headers
+  J12, J13, J15 and J16 routed: PWM, VSYS and GND).
 - **87 warnings**, all cosmetic: 33 silkscreen past the board edge (the edge-mounted parts' own outlines),
-  26 silkscreen overlaps, 15 silkscreen over copper, 12 text-height warnings (the 0.5 mm NO/NC/COM labels on
-  SW6–SW9) and one footprint-library note (H1).
+  26 silkscreen overlaps, 15 silkscreen over copper, 12 text-height warnings (the 0.5 mm NO/NC/COM labels on SW6–SW9) and one
+  footprint-library note (H1).
 - **Re-annotation (8 December 2026):** the schematic was re-annotated and the board follows it: VL53L0X J12 → J14,
   servo headers J13/J14 → J12/J13, SG90 cut-outs M5/M6 → M1/M2. The board-only N20 motor footprints moved from
   M1–M4 to M3–M6 (FL, FR, RL, RR) to stay unique.

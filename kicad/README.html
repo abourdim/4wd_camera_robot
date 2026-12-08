@@ -105,7 +105,11 @@ overview is <a href="../README.html">../README.md</a>.</p>
 </tr>
 <tr>
 <td>ADC</td>
-<td>ADS7830 (U7, 0x48): CH6 battery voltage, CH7 system voltage, CH0–CH5 free</td>
+<td>ADS7830 (U7, 0x48): CH5 light sensor, CH6 battery voltage, CH7 system voltage, CH0–CH4 free</td>
+</tr>
+<tr>
+<td>Light sensor</td>
+<td>GL5528 LDR (R78) from 3V3 to CH5 with a 10k pull-down (R79) and 100 nF filter (C47). The ADS7830 uses its internal 2.5 V reference, so readings clip in bright light. R78 sits at (151.5, 56.5), with R79 and C47 just below it; the AIN5 track runs to U7 pin 6</td>
 </tr>
 <tr>
 <td>LED rings</td>
@@ -117,7 +121,7 @@ overview is <a href="../README.html">../README.md</a>.</p>
 </tr>
 <tr>
 <td>Displays</td>
-<td>2 × 0.96" OLED (J7 left, J8 right, both 0x3C) behind a PCA9546A I²C switch (U16, 0x71)</td>
+<td>2 × 0.96" OLED (J7 left, J8 right, both 0x3C) behind a PCA9546A I²C switch (U16, 0x71). J17 and J18 are spare vertical 1x4 sockets wired in parallel with J7 and J8, for mounting an OLED flat; fit one socket per side. They sit just in front of J7 and J8 and are routed to them; the VSYS track now runs in front of them. Their courtyards overlap J7 and J8 on purpose (fit one socket per side).</td>
 </tr>
 <tr>
 <td>Sensors</td>
@@ -140,12 +144,12 @@ U0R/U0T to the CH340C. IO4 (flash LED) and IO16 (PSRAM) are left alone.</p>
 <li><strong>ERC (8 December 2026): 0 violations.</strong> One error is excluded on purpose: U1 pin 16 (<code>GND_3</code>) reaches GND
   only through solder jumper <strong>JP1</strong>, which is open by default, so ERC sees an undriven power pin. The exclusion
   and its comment are stored in <code>4wd_camera_robot.kicad_pro</code>.</li>
-<li><strong>DRC (8 December 2026, after the schematic re-annotation, the J12 → J14 VL53L0X move and the servo headers):
-  0 errors, 0 schematic parity issues, 8 unconnected items</strong> (the servo headers J12, J13, J15 and J16 are not
-  fully routed yet).</li>
+<li><strong>DRC (8 December 2026, after placing the light sensor and routing the servo headers):
+  0 errors, 0 schematic parity issues, 0 unconnected items</strong> (light sensor moved and rerouted; servo headers
+  J12, J13, J15 and J16 routed: PWM, VSYS and GND).</li>
 <li><strong>87 warnings</strong>, all cosmetic: 33 silkscreen past the board edge (the edge-mounted parts' own outlines),
-  26 silkscreen overlaps, 15 silkscreen over copper, 12 text-height warnings (the 0.5 mm NO/NC/COM labels on
-  SW6–SW9) and one footprint-library note (H1).</li>
+  26 silkscreen overlaps, 15 silkscreen over copper, 12 text-height warnings (the 0.5 mm NO/NC/COM labels on SW6–SW9) and one
+  footprint-library note (H1).</li>
 <li><strong>Re-annotation (8 December 2026):</strong> the schematic was re-annotated and the board follows it: VL53L0X J12 → J14,
   servo headers J13/J14 → J12/J13, SG90 cut-outs M5/M6 → M1/M2. The board-only N20 motor footprints moved from
   M1–M4 to M3–M6 (FL, FR, RL, RR) to stay unique.</li>

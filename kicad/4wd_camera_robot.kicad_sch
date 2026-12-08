@@ -6,7 +6,7 @@
 	(paper "A0")
 	(title_block
 		(title "4wd_camera_robot")
-		(date "2026-12-06")
+		(date "2026-12-08")
 		(rev "v1")
 		(company "workshop-diy")
 	)
@@ -4752,6 +4752,783 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:Conn_01x07_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x07_Pin"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x07, script generated"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x07_Pin_1_1"
+				(rectangle
+					(start 0.8636 7.747)
+					(end 0 7.493)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -7.493)
+					(end 0 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 7.62) (xy 0.8636 7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 5.08) (xy 0.8636 5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 0.8636 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -5.08) (xy 0.8636 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -7.62) (xy 0.8636 -7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 7.62 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 5.08 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -5.08 180)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -7.62 180)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:Conn_01x08_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x08_Pin"
+				(at 0 -12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x08, script generated"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x08_Pin_1_1"
+				(rectangle
+					(start 0.8636 7.747)
+					(end 0 7.493)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -7.493)
+					(end 0 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -10.033)
+					(end 0 -10.287)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 7.62) (xy 0.8636 7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 5.08) (xy 0.8636 5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 0.8636 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -5.08) (xy 0.8636 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -7.62) (xy 0.8636 -7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -10.16) (xy 0.8636 -10.16)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 7.62 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 5.08 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -5.08 180)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -7.62 180)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -10.16 180)
+					(length 3.81)
+					(name "Pin_8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Conn_01x08_Socket"
 			(pin_names
 				(offset 1.016)
@@ -5650,6 +6427,113 @@
 						)
 					)
 					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -8819,6 +9703,205 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:R_Photo"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 1.27 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "R_Photo"
+				(at 1.27 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" ""
+				(at 1.27 -6.35 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 -1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Photoresistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "resistor variable light sensitive opto LDR"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "*LDR* R?LDR*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_Photo_0_1"
+				(polyline
+					(pts
+						(xy -1.524 -0.762) (xy -4.064 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.762) (xy -2.286 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.762) (xy -1.524 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -2.286) (xy -4.064 0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -2.286) (xy -2.286 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -2.286) (xy -1.524 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Photo_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Diode:1N4148W"
 			(pin_numbers
 				(hide yes)
@@ -10505,6 +11588,265 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Jumper:SolderJumper_3_Bridged12"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "JP"
+				(at -2.54 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_3_Bridged12"
+				(at 0 2.794 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "Solder Jumper SPDT"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Bridged12*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SolderJumper_3_Bridged12_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 1.016) (xy -1.016 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.016 0.508)
+					(end -0.508 -0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start -1.016 -1.016)
+					(mid -2.0276 0)
+					(end -1.016 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.016 -1.016)
+					(mid -2.0276 0)
+					(end -1.016 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -0.508 1.016)
+					(end 0.508 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.016 1.016)
+					(mid 2.0276 0)
+					(end 1.016 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.016 1.016)
+					(mid 2.0276 0)
+					(end 1.016 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 1.016) (xy 1.016 -1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_3_Bridged12_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Power_Protection:USBLC6-2SC6"
 			(pin_names
 				(hide yes)
@@ -10942,6 +12284,201 @@
 						)
 					)
 					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Regulator_Switching:MT3608"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -2.54 8.89 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "MT3608"
+				(at -3.81 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+				(at 1.27 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.olimex.com/Products/Breadboarding/BB-PWR-3608/resources/MT3608.pdf"
+				(at -6.35 11.43 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "High Efficiency 1.2MHz 2A Step Up Converter, 2-24V Vin, 28V Vout, 4A current limit, 1.2MHz, SOT23-6"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "Step-Up Boost DC-DC Regulator Adjustable"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SOT*23*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "MT3608_0_1"
+				(rectangle
+					(start -5.08 5.08)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "MT3608_1_1"
+				(pin power_in line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 5.08 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "SW"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name "FB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -12809,8 +14346,8 @@
 		(uuid 06ff9aef-151c-416d-8003-9a07bb957d71)
 	)
 	(rectangle
-		(start 15 575.35)
-		(end 158.9 629.05)
+		(start 23.89 485.18)
+		(end 167.79 538.88)
 		(stroke
 			(width 0.35)
 			(type solid)
@@ -12898,6 +14435,19 @@
 			(type none)
 		)
 		(uuid 4fdb029f-7f09-4bec-bafb-afc99c81e879)
+	)
+	(rectangle
+		(start 289.56 485.14)
+		(end 397.56 535.94)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 0 0 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 5108e3c6-895e-4e48-94b8-33fa6deed496)
 	)
 	(rectangle
 		(start 168.94 346.79)
@@ -13069,8 +14619,8 @@
 		(uuid 6ae5ef51-fe28-4af4-af34-7dc89107d947)
 	)
 	(rectangle
-		(start 90.35 585.35)
-		(end 152.9 623.05)
+		(start 99.24 495.18)
+		(end 161.79 532.88)
 		(stroke
 			(width 0.2)
 			(type dash)
@@ -13160,8 +14710,21 @@
 		(uuid 8e861a1a-2bfc-4e57-9231-73f429930097)
 	)
 	(rectangle
-		(start 988.02 205.49)
-		(end 1060.02 293.83)
+		(start 838.02 205.49)
+		(end 910.02 293.83)
+		(stroke
+			(width 0.2)
+			(type dash)
+			(color 72 72 72 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 938494ce-cf71-4c92-b6bd-2412f3cf3f16)
+	)
+	(rectangle
+		(start 763.02 205.49)
+		(end 835.02 293.83)
 		(stroke
 			(width 0.2)
 			(type dash)
@@ -13186,21 +14749,8 @@
 		(uuid 938494ce-cf71-4c92-b6bd-2412f3cf3f16)
 	)
 	(rectangle
-		(start 838.02 205.49)
-		(end 910.02 293.83)
-		(stroke
-			(width 0.2)
-			(type dash)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid 938494ce-cf71-4c92-b6bd-2412f3cf3f16)
-	)
-	(rectangle
-		(start 763.02 205.49)
-		(end 835.02 293.83)
+		(start 988.02 205.49)
+		(end 1060.02 293.83)
 		(stroke
 			(width 0.2)
 			(type dash)
@@ -13342,6 +14892,19 @@
 		(uuid d47c4487-56c7-44b6-bfb4-cb0035d0d8b4)
 	)
 	(rectangle
+		(start 22.86 556.26)
+		(end 130.86 586.26)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 0 0 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid d56409fc-ff70-495d-988b-f3714ed54c08)
+	)
+	(rectangle
 		(start 19 121.89)
 		(end 90.92 146.89)
 		(stroke
@@ -13381,8 +14944,8 @@
 		(uuid e4387553-3a3a-43b7-bc32-9a56f175c36b)
 	)
 	(rectangle
-		(start 213.27 575.35)
-		(end 321.27 605.35)
+		(start 173.9 485.18)
+		(end 281.9 515.18)
 		(stroke
 			(width 0.35)
 			(type solid)
@@ -13579,7 +15142,7 @@
 	)
 	(text "ToF sensor VL53L0X (front centre)"
 		(exclude_from_sim no)
-		(at 92.35 589.85 0)
+		(at 101.24 499.68 0)
 		(effects
 			(font
 				(size 2 2)
@@ -13590,7 +15153,7 @@
 	)
 	(text "Servo drive headers (pin 1 S, 2 +, 3 -; plug: orange, red, brown).\nJ12 -> M1 on PCA9685 ch 14, J13 -> M2 on ch 15 (both also on J4 pins 7/8:\nuse one or the other). J15/J16: spare servo headers on ch 12/13\n(also J4 pins 5/6). + is VSYS (3.0-4.2 V battery): the SG90 is rated\n4.8-6 V, so it runs slower and weaker. M1/M2 are the SG90_Mount_NoHeader cut-outs."
 		(exclude_from_sim no)
-		(at 360.172 607.822 0)
+		(at 304.8 531.622 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13609,6 +15172,17 @@
 			(justify left bottom)
 		)
 		(uuid "37fc5d6b-56f7-4ceb-a44d-b5536166968a")
+	)
+	(text "Light sensor (8 Dec 2026) on ADS7830 CH5 (GL5528 LDR to 3V3, 10k + 100nF to GND).\nThe ADS7830 runs on its internal 2.5 V reference: inputs above 2.5 V read full scale."
+		(exclude_from_sim no)
+		(at 35.306 581.406 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "40e07efc-cdd4-4789-ad96-b5dc05620770")
 	)
 	(text "Slide switch (option B)"
 		(exclude_from_sim no)
@@ -13722,7 +15296,7 @@
 	)
 	(text "Power flags"
 		(exclude_from_sim no)
-		(at 215.27 581.85 0)
+		(at 175.9 491.68 0)
 		(effects
 			(font
 				(size 3 3)
@@ -13865,7 +15439,7 @@
 	)
 	(text "FRONT DISTANCE SENSOR (on the main board): 1 x VL53L0X"
 		(exclude_from_sim no)
-		(at 17 581.85 0)
+		(at 25.89 491.68 0)
 		(effects
 			(font
 				(size 3 3)
@@ -14200,10 +15774,6 @@
 		(uuid "619f6e1e-5a15-4064-836c-69fa821e3faf")
 	)
 	(no_connect
-		(at 170.18 238.76)
-		(uuid "647ea137-9b54-4fdf-9467-92a446f28c34")
-	)
-	(no_connect
 		(at 66.04 256.54)
 		(uuid "652a3a2e-9f0e-407f-ac8b-3d6fdefd1c5d")
 	)
@@ -14256,7 +15826,7 @@
 		(uuid "9a33fbb6-b1c1-4786-9c6b-40f1bdffdd76")
 	)
 	(no_connect
-		(at 121.92 607.06)
+		(at 130.81 516.89)
 		(uuid "9c520a9d-c12e-46b8-8784-7700a9e9e44f")
 	)
 	(no_connect
@@ -17552,7 +19122,7 @@
 		(uuid "127f40f2-a0ae-4a6b-b7fa-6cecaa14ba51")
 	)
 	(label "PWM15"
-		(at 387.35 586.74 0)
+		(at 321.31 491.49 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17721,6 +19291,16 @@
 		)
 		(uuid "25df8c75-7060-4e38-be79-82be7b7f47ae")
 	)
+	(label "AIN5"
+		(at 63.5 561.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "25fd1769-0405-4f04-bfb1-f139ecf20e4f")
+	)
 	(label "RING_RR_5"
 		(at 863.6 482.6 180)
 		(effects
@@ -17740,6 +19320,16 @@
 			(justify right bottom)
 		)
 		(uuid "26a02a42-b518-4bcc-ac59-97660795b22c")
+	)
+	(label "AIN5"
+		(at 54.61 568.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "27aab14f-0d36-4c36-b5c9-da392c3da9c8")
 	)
 	(label "RING_FR_2"
 		(at 863.6 337.82 180)
@@ -17802,7 +19392,7 @@
 		(uuid "32b0e0a0-e640-44d5-9a75-1a9ee3445a76")
 	)
 	(label "PWM12"
-		(at 387.35 617.22 0)
+		(at 321.31 508 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18201,6 +19791,16 @@
 		)
 		(uuid "62fb41c1-8387-4dae-b25c-e2917da962bf")
 	)
+	(label "OLED_L_SCL"
+		(at 185.42 378.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "67263e3e-2564-4682-ba98-b6a5654350bf")
+	)
 	(label "RING_RR_3"
 		(at 779.78 482.6 180)
 		(effects
@@ -18442,7 +20042,7 @@
 		(uuid "8f9ce3e0-4854-4947-8846-8cea57ba0d09")
 	)
 	(label "PWM13"
-		(at 434.34 617.22 0)
+		(at 365.76 508 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18490,6 +20090,16 @@
 			(justify left bottom)
 		)
 		(uuid "978afd70-6489-409c-9727-3b9053783597")
+	)
+	(label "AIN5"
+		(at 73.66 561.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "982634b2-c673-431a-8245-3a63d34420a2")
 	)
 	(label "RING_FR_1"
 		(at 1022.35 243.84 0)
@@ -18621,6 +20231,16 @@
 		)
 		(uuid "a1ca0466-c451-4350-aa4a-1bef66658d1c")
 	)
+	(label "AIN5"
+		(at 170.18 238.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a3ecbd3b-fae8-45fd-b342-23f7115550d8")
+	)
 	(label "VIN"
 		(at 734.06 50.8 270)
 		(effects
@@ -18702,7 +20322,7 @@
 		(uuid "b043df46-cba2-46fb-b5de-ab07441119bb")
 	)
 	(label "SCL"
-		(at 121.92 601.98 180)
+		(at 130.81 511.81 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18740,6 +20360,16 @@
 			(justify right bottom)
 		)
 		(uuid "b68bfa4e-052d-474d-9b5a-2d8fc3a093c5")
+	)
+	(label "OLED_R_SDA"
+		(at 208.28 375.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b8c0411c-d05b-4b07-8f21-ffc0c80b4672")
 	)
 	(label "RING_RR_0"
 		(at 779.78 457.2 180)
@@ -18912,7 +20542,7 @@
 		(uuid "cb8a85fd-8fba-4b82-980b-5cf488e63800")
 	)
 	(label "PWM14"
-		(at 434.34 581.66 0)
+		(at 367.03 492.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19012,7 +20642,7 @@
 		(uuid "d2dca5c0-778d-44b7-a1e2-36f9e7ac2105")
 	)
 	(label "XSHUT_C"
-		(at 121.92 609.6 180)
+		(at 130.81 519.43 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19102,7 +20732,7 @@
 		(uuid "d9451cc9-b93f-4ecf-89fa-213bc10e5c74")
 	)
 	(label "SDA"
-		(at 121.92 604.52 180)
+		(at 130.81 514.35 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19161,6 +20791,16 @@
 		)
 		(uuid "e24ff045-2cea-4689-a82c-97c3f39a9f08")
 	)
+	(label "OLED_R_SCL"
+		(at 208.28 378.46 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e2dab1d8-8a78-4d18-a123-b7aea0126a96")
+	)
 	(label "M_RR_IB"
 		(at 322.58 241.3 0)
 		(effects
@@ -19172,7 +20812,7 @@
 		(uuid "e365c5d4-8b7b-4a3c-b7c0-26b36aac1cb1")
 	)
 	(label "DW_VCC"
-		(at 241.3 594.36 270)
+		(at 201.93 504.19 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19322,7 +20962,7 @@
 		(uuid "f326836c-7460-419f-ad55-6016cc8f2e79")
 	)
 	(label "BAT-"
-		(at 223.52 594.36 270)
+		(at 184.15 504.19 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -19360,6 +21000,16 @@
 			(justify right bottom)
 		)
 		(uuid "f51fe7e7-2971-4969-a043-651ff7efa65c")
+	)
+	(label "OLED_L_SDA"
+		(at 185.42 375.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f6e20a02-4827-4717-8fea-ec51bc32562f")
 	)
 	(label "M_FR_IB"
 		(at 439.42 360.68 0)
@@ -20944,7 +22594,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 434.34 619.76 270)
+		(at 365.76 510.54 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -20952,7 +22602,7 @@
 		(dnp no)
 		(uuid "0ac4b3d6-247d-4fcc-8b94-94db2cc26f67")
 		(property "Reference" "#PWR0284"
-			(at 434.34 619.76 0)
+			(at 365.76 510.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20961,7 +22611,7 @@
 			)
 		)
 		(property "Value" "VSYS"
-			(at 442.24 619.76 90)
+			(at 373.66 510.54 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20969,7 +22619,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 434.34 619.76 0)
+			(at 365.76 510.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20978,7 +22628,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 434.34 619.76 0)
+			(at 365.76 510.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20987,7 +22637,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 434.34 619.76 0)
+			(at 365.76 510.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21008,7 +22658,7 @@
 	)
 	(symbol
 		(lib_id "4wd_camera_robot:SG90_NoHeader")
-		(at 411.48 584.2 0)
+		(at 344.17 495.3 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -21017,7 +22667,7 @@
 		(fields_autoplaced yes)
 		(uuid "0b5e0096-2d69-4ece-a408-fcdc46308a49")
 		(property "Reference" "M1"
-			(at 417.83 582.9299 0)
+			(at 350.52 494.0299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21026,7 +22676,7 @@
 			)
 		)
 		(property "Value" "SG90"
-			(at 417.83 585.4699 0)
+			(at 350.52 496.5699 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21035,7 +22685,7 @@
 			)
 		)
 		(property "Footprint" "4wd_camera_robot:SG90_Mount_NoHeader"
-			(at 411.48 593.09 0)
+			(at 344.17 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21044,7 +22694,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 411.48 584.2 0)
+			(at 344.17 495.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21053,7 +22703,7 @@
 			)
 		)
 		(property "Description" "SG90 9 g micro servo, mechanical only: through-board mount (body cut-out + ear slots), no header. Wire the servo plug elsewhere."
-			(at 411.48 584.2 0)
+			(at 344.17 495.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21062,7 +22712,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 411.48 584.2 0)
+			(at 344.17 495.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21071,7 +22721,7 @@
 			)
 		)
 		(property "LCSC_status" "check"
-			(at 411.48 584.2 0)
+			(at 344.17 495.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21080,7 +22730,7 @@
 			)
 		)
 		(property "MPN" "SG90 servo, bought separately"
-			(at 411.48 584.2 0)
+			(at 344.17 495.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22021,7 +23671,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
-		(at 382.27 619.76 0)
+		(at 316.23 510.54 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -22029,7 +23679,7 @@
 		(dnp no)
 		(uuid "110513ba-a1dc-4156-ab81-ba211a28bb88")
 		(property "Reference" "J15"
-			(at 384.81 614.68 0)
+			(at 318.77 505.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22037,7 +23687,7 @@
 			)
 		)
 		(property "Value" "Servo 3"
-			(at 384.81 624.84 0)
+			(at 318.77 515.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22045,7 +23695,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 382.27 619.76 0)
+			(at 316.23 510.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22054,7 +23704,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 382.27 619.76 0)
+			(at 316.23 510.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22063,7 +23713,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 382.27 619.76 0)
+			(at 316.23 510.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22072,7 +23722,7 @@
 			)
 		)
 		(property "LCSC" "C2337"
-			(at 382.27 619.76 0)
+			(at 316.23 510.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22081,7 +23731,7 @@
 			)
 		)
 		(property "LCSC_status" "check"
-			(at 382.27 619.76 0)
+			(at 316.23 510.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22090,7 +23740,7 @@
 			)
 		)
 		(property "MPN" "2.54 mm male header, cut from a 1x40 strip"
-			(at 382.27 619.76 0)
+			(at 316.23 510.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22938,6 +24588,91 @@
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "Q3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 73.66 565.15 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1ab3d6bc-af9c-43c2-87e8-050722e29f98")
+		(property "Reference" "C47"
+			(at 76.2 561.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 76.2 568.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 73.66 565.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 565.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 73.66 565.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C314285"
+			(at 73.66 565.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805B104J500CT, in stock"
+			(at 73.66 565.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2902b0c5-4fee-476a-81ee-6f19afd9c4e3")
+		)
+		(pin "2"
+			(uuid "6f3fc92d-2885-4e57-95b2-742db880d270")
+		)
+		(instances
+			(project "4wd_camera_robot"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "C47")
 					(unit 1)
 				)
 			)
@@ -24920,7 +26655,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 302.26 594.36 0)
+		(at 262.89 504.19 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -24928,7 +26663,7 @@
 		(dnp no)
 		(uuid "29c09b44-0835-4208-a189-b5311f6059ad")
 		(property "Reference" "#FLG05"
-			(at 302.26 589.36 0)
+			(at 262.89 499.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24937,7 +26672,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 302.26 590.36 0)
+			(at 262.89 500.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24945,7 +26680,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 302.26 594.36 0)
+			(at 262.89 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24954,7 +26689,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 302.26 594.36 0)
+			(at 262.89 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24963,7 +26698,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 302.26 594.36 0)
+			(at 262.89 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25272,7 +27007,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 302.26 594.36 180)
+		(at 262.89 504.19 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -25280,7 +27015,7 @@
 		(dnp no)
 		(uuid "2aa81451-f2e3-4f35-b3ee-2a4e93b80f35")
 		(property "Reference" "#PWR0280"
-			(at 302.26 594.36 0)
+			(at 262.89 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25289,7 +27024,7 @@
 			)
 		)
 		(property "Value" "VSYS"
-			(at 302.26 600.795 0)
+			(at 262.89 510.625 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25297,7 +27032,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 302.26 594.36 0)
+			(at 262.89 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25306,7 +27041,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 302.26 594.36 0)
+			(at 262.89 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25315,7 +27050,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 302.26 594.36 0)
+			(at 262.89 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27456,7 +29191,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x06_Socket")
-		(at 127 601.98 0)
+		(at 135.89 511.81 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -27464,7 +29199,7 @@
 		(dnp no)
 		(uuid "373ffe8c-9de9-40b5-8cd6-686fb9623234")
 		(property "Reference" "J14"
-			(at 126.22 603.25 0)
+			(at 135.11 513.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27472,7 +29207,7 @@
 			)
 		)
 		(property "Value" "VL53L0X"
-			(at 121.92 610.735 0)
+			(at 130.81 520.565 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27480,7 +29215,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Horizontal"
-			(at 127 601.98 0)
+			(at 135.89 511.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27489,7 +29224,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 601.98 0)
+			(at 135.89 511.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27498,7 +29233,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 127 601.98 0)
+			(at 135.89 511.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27507,7 +29242,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 127 601.98 0)
+			(at 135.89 511.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27516,7 +29251,7 @@
 			)
 		)
 		(property "LCSC_status" "check"
-			(at 127 601.98 0)
+			(at 135.89 511.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27525,7 +29260,7 @@
 			)
 		)
 		(property "MPN" "1x6 2.54 mm right-angle female header; VL53L0X module bought separately"
-			(at 127 601.98 0)
+			(at 135.89 511.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27534,7 +29269,7 @@
 			)
 		)
 		(property "Board" "main board, front edge centre"
-			(at 127 601.98 0)
+			(at 135.89 511.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27564,6 +29299,91 @@
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "J14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 63.5 565.15 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3882ca70-b596-44ec-b218-cb8a09e096f8")
+		(property "Reference" "R79"
+			(at 66.04 561.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 66.04 568.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 63.5 565.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 565.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 63.5 565.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2930231"
+			(at 63.5 565.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "FRC0805J103TS, in stock"
+			(at 63.5 565.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "14dc409d-8ab6-4a70-bf2b-52a2b4940351")
+		)
+		(pin "2"
+			(uuid "033dcc37-f570-4d9a-8f6b-c909524d9fe1")
+		)
+		(instances
+			(project "4wd_camera_robot"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "R79")
 					(unit 1)
 				)
 			)
@@ -28189,7 +30009,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 121.92 599.44 270)
+		(at 130.81 509.27 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -28197,7 +30017,7 @@
 		(dnp no)
 		(uuid "3c863c7a-ce08-41a8-a93e-1848484e8d58")
 		(property "Reference" "#PWR0282"
-			(at 121.92 599.44 0)
+			(at 130.81 509.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28206,7 +30026,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 114.52 599.44 90)
+			(at 123.41 509.27 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28214,7 +30034,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 121.92 599.44 0)
+			(at 130.81 509.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28223,7 +30043,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 599.44 0)
+			(at 130.81 509.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28232,7 +30052,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 121.92 599.44 0)
+			(at 130.81 509.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28252,32 +30072,33 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x03_Pin")
-		(at 382.27 589.28 0)
+		(lib_id "power:+3V3")
+		(at 208.28 381 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "3d9a3714-e399-4731-8636-8b10e351e0fa")
-		(property "Reference" "J13"
-			(at 384.81 584.2 0)
+		(uuid "3d42616e-2447-49c5-826e-13ed8426ae07")
+		(property "Reference" "#PWR0293"
+			(at 208.28 381 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 200.38 381 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "Servo M2"
-			(at 384.81 594.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 382.27 589.28 0)
+		(property "Footprint" ""
+			(at 208.28 381 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28286,7 +30107,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 382.27 589.28 0)
+			(at 208.28 381 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28295,7 +30116,70 @@
 			)
 		)
 		(property "Description" ""
-			(at 382.27 589.28 0)
+			(at 208.28 381 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "af510809-177f-47fb-9cbb-d468f7bb55c8")
+		)
+		(instances
+			(project "4wd_camera_robot"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "#PWR0293")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x03_Pin")
+		(at 316.23 494.03 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3d9a3714-e399-4731-8636-8b10e351e0fa")
+		(property "Reference" "J13"
+			(at 318.77 488.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Servo M2"
+			(at 318.77 499.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 316.23 494.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 316.23 494.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 316.23 494.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28304,7 +30188,7 @@
 			)
 		)
 		(property "LCSC" "C2337"
-			(at 382.27 589.28 0)
+			(at 316.23 494.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28313,7 +30197,7 @@
 			)
 		)
 		(property "LCSC_status" "check"
-			(at 382.27 589.28 0)
+			(at 316.23 494.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28322,7 +30206,7 @@
 			)
 		)
 		(property "MPN" "2.54 mm male header, cut from a 1x40 strip"
-			(at 382.27 589.28 0)
+			(at 316.23 494.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28478,7 +30362,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 223.52 594.36 0)
+		(at 184.15 504.19 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -28486,7 +30370,7 @@
 		(dnp no)
 		(uuid "3e2cdd85-51b8-4282-bc9d-c2b0ab512d38")
 		(property "Reference" "#FLG01"
-			(at 223.52 589.36 0)
+			(at 184.15 499.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28495,7 +30379,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 223.52 590.36 0)
+			(at 184.15 500.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28503,7 +30387,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 223.52 594.36 0)
+			(at 184.15 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28512,7 +30396,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.52 594.36 0)
+			(at 184.15 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28521,7 +30405,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 223.52 594.36 0)
+			(at 184.15 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29117,7 +31001,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 387.35 589.28 270)
+		(at 321.31 494.03 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -29125,7 +31009,7 @@
 		(dnp no)
 		(uuid "441cb136-e289-4d12-9fc8-62462e177db7")
 		(property "Reference" "#PWR0276"
-			(at 387.35 589.28 0)
+			(at 321.31 494.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29134,7 +31018,7 @@
 			)
 		)
 		(property "Value" "VSYS"
-			(at 395.25 589.28 90)
+			(at 329.21 494.03 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29142,7 +31026,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 387.35 589.28 0)
+			(at 321.31 494.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29151,7 +31035,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 387.35 589.28 0)
+			(at 321.31 494.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29160,7 +31044,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 387.35 589.28 0)
+			(at 321.31 494.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30841,7 +32725,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 261.62 594.36 0)
+		(at 222.25 504.19 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -30849,7 +32733,7 @@
 		(dnp no)
 		(uuid "4f59a244-40ab-4f12-9d14-046d3afc31e1")
 		(property "Reference" "#FLG03"
-			(at 261.62 589.36 0)
+			(at 222.25 499.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30858,7 +32742,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 261.62 590.36 0)
+			(at 222.25 500.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30866,7 +32750,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 261.62 594.36 0)
+			(at 222.25 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30875,7 +32759,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 261.62 594.36 0)
+			(at 222.25 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30884,7 +32768,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 261.62 594.36 0)
+			(at 222.25 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -31033,7 +32917,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 261.62 594.36 0)
+		(at 222.25 504.19 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -31041,7 +32925,7 @@
 		(dnp no)
 		(uuid "51d736dd-943c-43e3-89f6-3f7eb3317a32")
 		(property "Reference" "#PWR0278"
-			(at 261.62 594.36 0)
+			(at 222.25 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -31050,7 +32934,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 261.62 600.795 0)
+			(at 222.25 510.625 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -31058,7 +32942,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 261.62 594.36 0)
+			(at 222.25 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -31067,7 +32951,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 261.62 594.36 0)
+			(at 222.25 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -31076,7 +32960,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 261.62 594.36 0)
+			(at 222.25 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33009,6 +34893,71 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 63.5 568.96 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5c453fbf-6115-4be9-9d20-36c317babf3f")
+		(property "Reference" "#PWR0288"
+			(at 66.04 565.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 66.04 572.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 568.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 568.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 63.5 568.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "94681dec-8586-44db-a9c1-a5985e3fbde5")
+		)
+		(instances
+			(project "4wd_camera_robot"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "#PWR0288")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 48.26 220.98 0)
 		(unit 1)
@@ -33821,7 +35770,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 387.35 622.3 90)
+		(at 321.31 513.08 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -33829,7 +35778,7 @@
 		(dnp no)
 		(uuid "621bf427-7f32-4091-83a3-a91e1ecea3cf")
 		(property "Reference" "#PWR0285"
-			(at 387.35 622.3 0)
+			(at 321.31 513.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33838,7 +35787,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 394.75 622.3 90)
+			(at 328.71 513.08 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33846,7 +35795,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 387.35 622.3 0)
+			(at 321.31 513.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33855,7 +35804,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 387.35 622.3 0)
+			(at 321.31 513.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33864,7 +35813,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 387.35 622.3 0)
+			(at 321.31 513.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37562,7 +39511,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 434.34 586.74 90)
+		(at 367.03 497.84 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -37570,7 +39519,7 @@
 		(dnp no)
 		(uuid "746ab203-e9c5-42cd-9023-4fb9c9fefc0b")
 		(property "Reference" "#PWR0275"
-			(at 434.34 586.74 0)
+			(at 367.03 497.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37579,7 +39528,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 441.74 586.74 90)
+			(at 374.43 497.84 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37587,7 +39536,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 434.34 586.74 0)
+			(at 367.03 497.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37596,7 +39545,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 434.34 586.74 0)
+			(at 367.03 497.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37605,7 +39554,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 434.34 586.74 0)
+			(at 367.03 497.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41024,6 +42973,70 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 208.28 383.54 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8dcc8e66-7a78-4454-af08-4811fdf0c27a")
+		(property "Reference" "#PWR0294"
+			(at 208.28 383.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 200.88 383.54 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 208.28 383.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 383.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 208.28 383.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8cb1632d-aa62-41a4-8a10-9a50e7c7424a")
+		)
+		(instances
+			(project "4wd_camera_robot"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "#PWR0294")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:LED")
 		(at 974.09 361.95 0)
 		(unit 1)
@@ -41879,7 +43892,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 434.34 584.2 270)
+		(at 367.03 495.3 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -41887,7 +43900,7 @@
 		(dnp no)
 		(uuid "95000431-0166-48a2-9502-dd25b9ed1f83")
 		(property "Reference" "#PWR0274"
-			(at 434.34 584.2 0)
+			(at 367.03 495.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41896,7 +43909,7 @@
 			)
 		)
 		(property "Value" "VSYS"
-			(at 442.24 584.2 90)
+			(at 374.93 495.3 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41904,7 +43917,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 434.34 584.2 0)
+			(at 367.03 495.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41913,7 +43926,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 434.34 584.2 0)
+			(at 367.03 495.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41922,7 +43935,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 434.34 584.2 0)
+			(at 367.03 495.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42319,7 +44332,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
-		(at 429.26 619.76 0)
+		(at 360.68 510.54 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -42327,7 +44340,7 @@
 		(dnp no)
 		(uuid "95e368ab-650f-452e-9094-96e670b84411")
 		(property "Reference" "J16"
-			(at 431.8 614.68 0)
+			(at 363.22 505.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42335,7 +44348,7 @@
 			)
 		)
 		(property "Value" "Servo 4"
-			(at 431.8 624.84 0)
+			(at 363.22 515.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42343,7 +44356,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 429.26 619.76 0)
+			(at 360.68 510.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42352,7 +44365,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 429.26 619.76 0)
+			(at 360.68 510.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42361,7 +44374,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 429.26 619.76 0)
+			(at 360.68 510.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42370,7 +44383,7 @@
 			)
 		)
 		(property "LCSC" "C2337"
-			(at 429.26 619.76 0)
+			(at 360.68 510.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42379,7 +44392,7 @@
 			)
 		)
 		(property "LCSC_status" "check"
-			(at 429.26 619.76 0)
+			(at 360.68 510.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -42388,7 +44401,7 @@
 			)
 		)
 		(property "MPN" "2.54 mm male header, cut from a 1x40 strip"
-			(at 429.26 619.76 0)
+			(at 360.68 510.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43078,7 +45091,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 434.34 622.3 90)
+		(at 365.76 513.08 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -43086,7 +45099,7 @@
 		(dnp no)
 		(uuid "97e52e35-e2c2-4073-9458-1c7b4f96e109")
 		(property "Reference" "#PWR0286"
-			(at 434.34 622.3 0)
+			(at 365.76 513.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43095,7 +45108,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 441.74 622.3 90)
+			(at 373.16 513.08 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43103,7 +45116,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 434.34 622.3 0)
+			(at 365.76 513.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43112,7 +45125,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 434.34 622.3 0)
+			(at 365.76 513.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43121,7 +45134,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 434.34 622.3 0)
+			(at 365.76 513.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43199,6 +45212,71 @@
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 54.61 561.34 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "982fe2cb-b069-45ef-98ae-493732917c3a")
+		(property "Reference" "#PWR0287"
+			(at 57.15 557.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 57.15 565.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 54.61 561.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 561.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 54.61 561.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "560d6b19-81ef-4026-af9c-e524646d8fbc")
+		)
+		(instances
+			(project "4wd_camera_robot"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "#PWR0287")
 					(unit 1)
 				)
 			)
@@ -43619,7 +45697,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 281.94 594.36 0)
+		(at 242.57 504.19 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -43627,7 +45705,7 @@
 		(dnp no)
 		(uuid "9b1fb915-e423-4248-a0cf-7b6d6813b781")
 		(property "Reference" "#FLG04"
-			(at 281.94 589.36 0)
+			(at 242.57 499.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43636,7 +45714,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 281.94 590.36 0)
+			(at 242.57 500.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43644,7 +45722,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 281.94 594.36 0)
+			(at 242.57 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43653,7 +45731,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 281.94 594.36 0)
+			(at 242.57 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43662,7 +45740,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 281.94 594.36 0)
+			(at 242.57 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44739,7 +46817,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 387.35 619.76 270)
+		(at 321.31 510.54 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -44747,7 +46825,7 @@
 		(dnp no)
 		(uuid "a4726df8-f84d-40ba-a2b4-7b0adb59df78")
 		(property "Reference" "#PWR0283"
-			(at 387.35 619.76 0)
+			(at 321.31 510.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44756,7 +46834,7 @@
 			)
 		)
 		(property "Value" "VSYS"
-			(at 395.25 619.76 90)
+			(at 329.21 510.54 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44764,7 +46842,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 387.35 619.76 0)
+			(at 321.31 510.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44773,7 +46851,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 387.35 619.76 0)
+			(at 321.31 510.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44782,7 +46860,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 387.35 619.76 0)
+			(at 321.31 510.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44867,7 +46945,7 @@
 	)
 	(symbol
 		(lib_id "4wd_camera_robot:SG90_NoHeader")
-		(at 364.49 589.28 0)
+		(at 298.45 494.03 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -44876,7 +46954,7 @@
 		(fields_autoplaced yes)
 		(uuid "a4d991ad-3917-4abe-825f-8dd87aac7c30")
 		(property "Reference" "M2"
-			(at 370.84 588.0099 0)
+			(at 304.8 492.7599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44885,7 +46963,7 @@
 			)
 		)
 		(property "Value" "SG90"
-			(at 370.84 590.5499 0)
+			(at 304.8 495.2999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44894,7 +46972,7 @@
 			)
 		)
 		(property "Footprint" "4wd_camera_robot:SG90_Mount_NoHeader"
-			(at 364.49 598.17 0)
+			(at 298.45 502.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44903,7 +46981,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 364.49 589.28 0)
+			(at 298.45 494.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44912,7 +46990,7 @@
 			)
 		)
 		(property "Description" "SG90 9 g micro servo, mechanical only: through-board mount (body cut-out + ear slots), no header. Wire the servo plug elsewhere."
-			(at 364.49 589.28 0)
+			(at 298.45 494.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44921,7 +46999,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 364.49 589.28 0)
+			(at 298.45 494.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44930,7 +47008,7 @@
 			)
 		)
 		(property "LCSC_status" "check"
-			(at 364.49 589.28 0)
+			(at 298.45 494.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -44939,7 +47017,7 @@
 			)
 		)
 		(property "MPN" "SG90 servo, bought separately"
-			(at 364.49 589.28 0)
+			(at 298.45 494.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -46511,7 +48589,7 @@
 	)
 	(symbol
 		(lib_id "power:VBUS")
-		(at 281.94 594.36 180)
+		(at 242.57 504.19 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -46519,7 +48597,7 @@
 		(dnp no)
 		(uuid "ade8bd01-13a7-44fa-9878-019c6c9d2c5d")
 		(property "Reference" "#PWR0279"
-			(at 281.94 594.36 0)
+			(at 242.57 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -46528,7 +48606,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 281.94 600.795 0)
+			(at 242.57 510.625 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -46536,7 +48614,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 281.94 594.36 0)
+			(at 242.57 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -46545,7 +48623,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 281.94 594.36 0)
+			(at 242.57 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -46554,7 +48632,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 281.94 594.36 0)
+			(at 242.57 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -46575,7 +48653,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
-		(at 429.26 584.2 0)
+		(at 361.95 495.3 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -46583,7 +48661,7 @@
 		(dnp no)
 		(uuid "af76a6ed-8f92-4b0c-8cdb-12ef31c7f31a")
 		(property "Reference" "J12"
-			(at 431.8 579.12 0)
+			(at 364.49 490.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -46591,7 +48669,7 @@
 			)
 		)
 		(property "Value" "Servo M1"
-			(at 431.8 589.28 0)
+			(at 364.49 500.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -46599,7 +48677,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 429.26 584.2 0)
+			(at 361.95 495.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -46608,7 +48686,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 429.26 584.2 0)
+			(at 361.95 495.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -46617,7 +48695,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 429.26 584.2 0)
+			(at 361.95 495.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -46626,7 +48704,7 @@
 			)
 		)
 		(property "LCSC" "C2337"
-			(at 429.26 584.2 0)
+			(at 361.95 495.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -46635,7 +48713,7 @@
 			)
 		)
 		(property "LCSC_status" "check"
-			(at 429.26 584.2 0)
+			(at 361.95 495.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -46644,7 +48722,7 @@
 			)
 		)
 		(property "MPN" "2.54 mm male header, cut from a 1x40 strip"
-			(at 429.26 584.2 0)
+			(at 361.95 495.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -46729,6 +48807,191 @@
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR099")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x04_Socket")
+		(at 213.36 378.46 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "afa29f2f-e68d-4c2d-85cc-4f5f405cc45a")
+		(property "Reference" "J18"
+			(at 212.08 379.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "OLED R flat (alt J8)"
+			(at 208.28 385.945 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
+			(at 213.36 378.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.36 378.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 213.36 378.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" ""
+			(at 213.36 378.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC_status" "check"
+			(at 213.36 378.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "1x4 vertical female header"
+			(at 213.36 378.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "670efae4-b5c7-4f73-9f57-46faa6e9f056")
+		)
+		(pin "2"
+			(uuid "5831ff5a-b19c-4c57-af8f-4073879433e1")
+		)
+		(pin "3"
+			(uuid "020f524c-27b0-4d12-910b-07aee59b7aef")
+		)
+		(pin "4"
+			(uuid "02365ae4-82f1-490c-8c43-497d3d239604")
+		)
+		(instances
+			(project "4wd_camera_robot"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "J18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Photo")
+		(at 54.61 565.15 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b0c81e3c-07fa-4acf-954e-f2c152dbbe0d")
+		(property "Reference" "R78"
+			(at 57.15 561.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GL5528"
+			(at 57.15 568.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "OptoDevice:R_LDR_5.1x4.3mm_P3.4mm_Vertical"
+			(at 54.61 565.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 565.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 54.61 565.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" ""
+			(at 54.61 565.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "GL5528 5 mm LDR"
+			(at 54.61 565.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b2cfe3c6-1904-45c0-b9e5-0c9806ca439f")
+		)
+		(pin "2"
+			(uuid "447cd15f-96e1-4330-b4f0-8a15adab3b51")
+		)
+		(instances
+			(project "4wd_camera_robot"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "R78")
 					(unit 1)
 				)
 			)
@@ -49134,7 +51397,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 387.35 591.82 90)
+		(at 321.31 496.57 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -49142,7 +51405,7 @@
 		(dnp no)
 		(uuid "be459752-425f-423a-b411-8f0165cd8b36")
 		(property "Reference" "#PWR0277"
-			(at 387.35 591.82 0)
+			(at 321.31 496.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -49151,7 +51414,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 394.75 591.82 90)
+			(at 328.71 496.57 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -49159,7 +51422,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 387.35 591.82 0)
+			(at 321.31 496.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -49168,7 +51431,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 387.35 591.82 0)
+			(at 321.31 496.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -49177,7 +51440,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 387.35 591.82 0)
+			(at 321.31 496.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -50610,7 +52873,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 241.3 594.36 0)
+		(at 201.93 504.19 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -50618,7 +52881,7 @@
 		(dnp no)
 		(uuid "c74abc0d-8954-4fad-946c-b5c53d4cde73")
 		(property "Reference" "#FLG02"
-			(at 241.3 589.36 0)
+			(at 201.93 499.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -50627,7 +52890,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 241.3 590.36 0)
+			(at 201.93 500.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -50635,7 +52898,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 241.3 594.36 0)
+			(at 201.93 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -50644,7 +52907,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 241.3 594.36 0)
+			(at 201.93 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -50653,7 +52916,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 241.3 594.36 0)
+			(at 201.93 504.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -50731,6 +52994,70 @@
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 185.42 381 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c7f4a1c7-5806-4c5a-a8d0-5737589e7428")
+		(property "Reference" "#PWR0291"
+			(at 185.42 381 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 177.52 381 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 185.42 381 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 381 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 185.42 381 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "712aaf98-7d2d-4e5f-a2d1-ebcbd3f17e1b")
+		)
+		(instances
+			(project "4wd_camera_robot"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "#PWR0291")
 					(unit 1)
 				)
 			)
@@ -54367,6 +56694,70 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 185.42 383.54 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "dbff74ae-27e4-441c-855a-dee7d697b421")
+		(property "Reference" "#PWR0292"
+			(at 185.42 383.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 178.02 383.54 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 185.42 383.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 383.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 185.42 383.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4e1471c2-c250-4199-8847-9260274644ce")
+		)
+		(instances
+			(project "4wd_camera_robot"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "#PWR0292")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 360.68 372.11 0)
 		(unit 1)
@@ -56594,6 +58985,71 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 73.66 568.96 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ecc4d6f0-04b8-4830-8536-77f61a08ecaa")
+		(property "Reference" "#PWR0289"
+			(at 76.2 565.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 76.2 572.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.66 568.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 568.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 73.66 568.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e9b7f99d-1d32-4250-8761-9963fadc260b")
+		)
+		(instances
+			(project "4wd_camera_robot"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "#PWR0289")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:VCC")
 		(at 294.64 360.68 90)
 		(unit 1)
@@ -56652,6 +59108,106 @@
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0167")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x04_Socket")
+		(at 190.5 378.46 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ed93f6a1-aea6-4879-8ff4-910132590062")
+		(property "Reference" "J17"
+			(at 189.22 379.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "OLED L flat (alt J7)"
+			(at 185.42 385.945 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
+			(at 190.5 378.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 378.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 190.5 378.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" ""
+			(at 190.5 378.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC_status" "check"
+			(at 190.5 378.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "1x4 vertical female header"
+			(at 190.5 378.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6f4f9653-273b-4e39-a51a-2d28b38fa4c3")
+		)
+		(pin "2"
+			(uuid "50bb964a-2914-452b-b9f7-c8fb9c508568")
+		)
+		(pin "3"
+			(uuid "70aefa89-5489-4f7c-b7ba-74cdbdc3cc5a")
+		)
+		(pin "4"
+			(uuid "11fbf3c1-6a1b-4986-b93b-6ea95b78717e")
+		)
+		(instances
+			(project "4wd_camera_robot"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "J17")
 					(unit 1)
 				)
 			)
@@ -58592,7 +61148,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 121.92 596.9 90)
+		(at 130.81 506.73 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -58600,7 +61156,7 @@
 		(dnp no)
 		(uuid "f6d84a8b-1de3-4924-9a14-e5df286a01c0")
 		(property "Reference" "#PWR0281"
-			(at 121.92 596.9 0)
+			(at 130.81 506.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -58609,7 +61165,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 114.02 596.9 90)
+			(at 122.91 506.73 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -58617,7 +61173,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 121.92 596.9 0)
+			(at 130.81 506.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -58626,7 +61182,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 596.9 0)
+			(at 130.81 506.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -58635,7 +61191,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 121.92 596.9 0)
+			(at 130.81 506.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
