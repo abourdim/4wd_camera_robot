@@ -22322,7 +22322,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 363.22 43.18 0)
 			(effects
 				(font
@@ -22720,7 +22720,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" ""
 			(at 344.17 495.3 0)
 			(effects
 				(font
@@ -23730,7 +23730,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 316.23 510.54 0)
 			(effects
 				(font
@@ -24177,7 +24177,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 824.23 505.46 0)
 			(effects
 				(font
@@ -24654,6 +24654,15 @@
 				(hide yes)
 			)
 		)
+		(property "LCSC_status" "ok"
+			(at 73.66 565.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "MPN" "0805B104J500CT, in stock"
 			(at 73.66 565.15 0)
 			(effects
@@ -25025,7 +25034,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 783.59 482.6 0)
 			(effects
 				(font
@@ -25532,7 +25541,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 88.9 46.99 0)
 			(effects
 				(font
@@ -25912,7 +25921,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" ""
 			(at 213.36 360.68 0)
 			(effects
 				(font
@@ -27130,7 +27139,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 867.41 360.68 0)
 			(effects
 				(font
@@ -27998,7 +28007,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 636.27 55.88 0)
 			(effects
 				(font
@@ -28803,7 +28812,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 824.23 360.68 0)
 			(effects
 				(font
@@ -29250,7 +29259,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" ""
 			(at 135.89 511.81 0)
 			(effects
 				(font
@@ -29357,6 +29366,15 @@
 			)
 		)
 		(property "LCSC" "C2930231"
+			(at 63.5 565.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC_status" "ok"
 			(at 63.5 565.15 0)
 			(effects
 				(font
@@ -30196,7 +30214,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 316.23 494.03 0)
 			(effects
 				(font
@@ -30485,7 +30503,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 551.18 52.07 0)
 			(effects
 				(font
@@ -31666,7 +31684,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 783.59 360.68 0)
 			(effects
 				(font
@@ -33390,7 +33408,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 867.41 482.6 0)
 			(effects
 				(font
@@ -34189,7 +34207,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "no stock"
 			(at 459.74 50.8 0)
 			(effects
 				(font
@@ -34539,7 +34557,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 824.23 457.2 0)
 			(effects
 				(font
@@ -35261,7 +35279,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 109.22 367.03 0)
 			(effects
 				(font
@@ -35355,7 +35373,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 861.06 35.56 0)
 			(effects
 				(font
@@ -35641,7 +35659,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 248.92 118.11 0)
 			(effects
 				(font
@@ -35735,7 +35753,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 925.83 361.95 0)
 			(effects
 				(font
@@ -36149,7 +36167,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 928.37 482.6 0)
 			(effects
 				(font
@@ -36796,7 +36814,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 81.28 46.99 0)
 			(effects
 				(font
@@ -39318,7 +39336,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 867.41 337.82 0)
 			(effects
 				(font
@@ -40142,7 +40160,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 783.59 337.82 0)
 			(effects
 				(font
@@ -40442,7 +40460,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 783.59 386.08 0)
 			(effects
 				(font
@@ -40864,7 +40882,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 1009.65 482.6 0)
 			(effects
 				(font
@@ -41884,7 +41902,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 928.37 508 0)
 			(effects
 				(font
@@ -42415,7 +42433,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 925.83 336.55 0)
 			(effects
 				(font
@@ -42509,7 +42527,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 969.01 459.74 0)
 			(effects
 				(font
@@ -43477,7 +43495,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 1007.11 361.95 0)
 			(effects
 				(font
@@ -44015,7 +44033,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 969.01 508 0)
 			(effects
 				(font
@@ -44109,7 +44127,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 969.01 482.6 0)
 			(effects
 				(font
@@ -44391,7 +44409,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 360.68 510.54 0)
 			(effects
 				(font
@@ -44804,7 +44822,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 928.37 459.74 0)
 			(effects
 				(font
@@ -45056,7 +45074,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 1007.11 336.55 0)
 			(effects
 				(font
@@ -45504,7 +45522,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 768.35 35.56 0)
 			(effects
 				(font
@@ -46048,7 +46066,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 824.23 337.82 0)
 			(effects
 				(font
@@ -47007,7 +47025,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" ""
 			(at 298.45 494.03 0)
 			(effects
 				(font
@@ -47317,7 +47335,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 966.47 336.55 0)
 			(effects
 				(font
@@ -48712,7 +48730,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 361.95 495.3 0)
 			(effects
 				(font
@@ -48873,7 +48891,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" ""
 			(at 213.36 378.46 0)
 			(effects
 				(font
@@ -49058,7 +49076,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 867.41 457.2 0)
 			(effects
 				(font
@@ -50368,7 +50386,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 129.54 49.53 0)
 			(effects
 				(font
@@ -51678,7 +51696,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 88.9 367.03 0)
 			(effects
 				(font
@@ -51866,7 +51884,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 966.47 384.81 0)
 			(effects
 				(font
@@ -52024,7 +52042,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 541.02 46.99 0)
 			(effects
 				(font
@@ -52118,7 +52136,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 408.94 226.06 0)
 			(effects
 				(font
@@ -52616,7 +52634,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 824.23 482.6 0)
 			(effects
 				(font
@@ -53884,7 +53902,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 119.38 367.03 0)
 			(effects
 				(font
@@ -53978,7 +53996,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 824.23 386.08 0)
 			(effects
 				(font
@@ -54612,7 +54630,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 99.06 367.03 0)
 			(effects
 				(font
@@ -56548,7 +56566,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 966.47 361.95 0)
 			(effects
 				(font
@@ -56642,7 +56660,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" ""
 			(at 154.94 365.76 0)
 			(effects
 				(font
@@ -58349,7 +58367,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 925.83 384.81 0)
 			(effects
 				(font
@@ -59174,7 +59192,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" ""
 			(at 190.5 378.46 0)
 			(effects
 				(font
@@ -60451,7 +60469,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 783.59 457.2 0)
 			(effects
 				(font
@@ -60545,7 +60563,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 783.59 505.46 0)
 			(effects
 				(font
@@ -60639,7 +60657,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 1009.65 459.74 0)
 			(effects
 				(font
@@ -62385,7 +62403,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" ""
 			(at 190.5 360.68 0)
 			(effects
 				(font
@@ -62549,7 +62567,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC_status" "check"
+		(property "LCSC_status" "ok"
 			(at 801.37 35.56 0)
 			(effects
 				(font
