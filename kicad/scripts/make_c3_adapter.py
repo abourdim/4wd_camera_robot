@@ -46,6 +46,11 @@ PINNAMES = {
     "J4": ["GPIO5", "GPIO6", "GPIO7", "GPIO8", "GPIO9", "GPIO10", "GPIO20", "GPIO21"],
 }
 POWER = {"GND", "+3V3"}
+# silkscreen text next to each header pin (ESP32-CAM pin order), top and bottom
+HDR_LABELS = {
+    "J1": ["1 nc", "2 BUZ", "3 SDA", "4 SCL", "5 INT", "6 NEO", "7 GND", "8 nc"],
+    "J2": ["9 3V3", "10 nc", "11 IO0", "12 GND", "13 nc", "14 RX", "15 TX", "16 nc"],
+}
 
 HDR_M = "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical"
 HDR_F = "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
@@ -281,17 +286,24 @@ def make_pcb():
     jp = place("JP1", fp_id, (131.77 - 0.65, 66.04), None, False, value,
                {"LCSC": "", "LCSC_status": "not needed", "MPN": mpn})
 
-    # outline
+    # outline: the ESP32-CAM rectangle, with the board cut away under the SuperMini's chip antenna.
+    # The antenna sits at the module's left end, between the two socket rows (about x 120.5-123.5,
+    # y 49-52), right above the main board's ANTENNA_KEEPOUT (x 115.8-147.8, y 37.3-52.8).
+    # Notch: x < 121.3 from the front edge to y 57.2. Slot: x 121.3-124.6, y 46.2-55.0
+    # (clear of the socket bodies, the J2 pin 16 pad and the pin labels).
     x0, y0, x1, y1 = OUTLINE
-    rect = pcbnew.PCB_SHAPE(board)
-    rect.SetShape(pcbnew.SHAPE_T_RECT)
-    rect.SetStart(pcbnew.VECTOR2I(mm(x0), mm(y0)))
-    rect.SetEnd(pcbnew.VECTOR2I(mm(x1), mm(y1)))
-    rect.SetLayer(pcbnew.Edge_Cuts)
-    rect.SetWidth(mm(0.1))
-    board.Add(rect)
+    pts = [(121.3, y0), (x1, y0), (x1, y1), (x0, y1), (x0, 57.2), (121.3, 57.2), (121.3, 55.0),
+           (124.6, 55.0), (124.6, 46.2), (121.3, 46.2)]
+    for a, b in zip(pts, pts[1:] + pts[:1]):
+        seg = pcbnew.PCB_SHAPE(board)
+        seg.SetShape(pcbnew.SHAPE_T_SEGMENT)
+        seg.SetStart(pcbnew.VECTOR2I(mm(a[0]), mm(a[1])))
+        seg.SetEnd(pcbnew.VECTOR2I(mm(b[0]), mm(b[1])))
+        seg.SetLayer(pcbnew.Edge_Cuts)
+        seg.SetWidth(mm(0.1))
+        board.Add(seg)
 
-    # no copper under the SuperMini chip antenna (left end, away from USB-C)
+    # no copper near the antenna end either (what is left of the board there)
     ka = pcbnew.ZONE(board)
     ka.SetIsRuleArea(True)
     ka.SetDoNotAllowTracks(True)
@@ -306,8 +318,8 @@ def make_pcb():
     ka.SetZoneName("SuperMini antenna keep-out")
     ol = ka.Outline()
     ol.NewOutline()
-    for px, py in ((x0, y0), (121.0, y0), (121.0, 44.4), (126.5, 44.4), (126.5, 56.6), (121.0, 56.6),
-                   (121.0, 57.0), (x0, 57.0)):
+    for px, py in ((x0, y0), (121.6, y0), (121.6, 44.4), (127.5, 44.4), (127.5, 56.6), (121.6, 56.6),
+                   (121.6, 57.6), (x0, 57.6)):
         ol.Append(mm(px), mm(py))
     board.Add(ka)
 
@@ -323,16 +335,31 @@ def make_pcb():
             tx.SetMirrored(True)
         board.Add(tx)
 
-    for i, n in enumerate(["5V", "G", "3V3", "4", "3", "2", "1", "0"]):
-        silk(n, C3_X1 - 2.54 * i, C3_ROW_R - 2.2, 0.8)
-    for i, n in enumerate(["5", "6", "7", "8", "9", "10", "20", "21"]):
-        silk(n, C3_X1 - 2.54 * i, C3_ROW_F + 2.2, 0.8)
-    silk("ESP32-C3 SuperMini", 131.77, 50.5, 1.0)
+    def both(t, x, y, size):
+        for layer in (pcbnew.F_SilkS, pcbnew.B_SilkS):
+            silk(t, x, y, size, layer)
+
+    def width(t, size):
+        return len(t) * size * 0.85
+
+    # every pin labelled, on the top and the bottom
+    for i, n in enumerate(["5V", "G", "3V3", "4", "3", "2", "1", "0"]):          # J3, rear row
+        both(n, C3_X1 - 2.54 * i, C3_ROW_R - 2.2, 0.8)
+    for i, n in enumerate(["5", "6", "7", "8", "9", "10", "20", "21"]):          # J4, front row
+        both(n, C3_X1 - 2.54 * i, C3_ROW_F + 2.2, 0.8)
+    s = 0.7
+    for i, n in enumerate(HDR_LABELS["J1"]):                                     # right column
+        y = CAM_Y0 + 2.54 * i + (0.9 if i == 0 else 0)                          # pin 1: below the J3 body
+        both(n, CAM_X1 - 1.6 - width(n, s) / 2, y, s)
+    for i, n in enumerate(HDR_LABELS["J2"]):                                     # left column, pin 9 at the rear
+        y = CAM_Y0 + 7 * 2.54 - 2.54 * i + (0.9 if i == 7 else 0)               # pin 16: below the J3 body
+        both(n, CAM_X2 + 1.6 + width(n, s) / 2, y, s)
+    silk("ESP32-C3 SuperMini", 134.2, 50.5, 0.8)
     silk("USB-C >", 140.3, 54.0, 0.8)
-    silk("ANT", 119.8, 50.5, 0.8, rot=90)
+    silk("ANT", 126.2, 50.5, 0.8, rot=90)
     silk("C3 adapter v1", 131.77, 74.0, 1.0)
     silk("1", CAM_X1, CAM_Y0 - 1.9, 0.8)
-    silk("CAM 9", CAM_X2 + 3.7, CAM_Y0 + 7 * 2.54, 0.8)
+    silk("9", CAM_X2, CAM_Y0 + 7 * 2.54 + 1.9, 0.8)
     silk("JP1: cut = USB only", 131.77, 68.5, 0.7)
     silk("C3 adapter v1 - plugs into U1", 131.77, 79.5, 0.8, layer=pcbnew.B_SilkS)
 

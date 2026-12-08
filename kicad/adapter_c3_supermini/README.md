@@ -39,13 +39,35 @@ SuperMini 5V and GPIO0–3, GPIO8 are left free.
 - The SuperMini sits **component side up** (chip, buttons and USB-C visible), with **USB-C toward the right
   edge** (main board +x, ESP32-CAM pin 1 side) and the ceramic antenna toward the left edge. Its GPIO5…21 row
   is J4 (front edge), its 5V/GND/3V3/GPIO4…0 row is J3. The silkscreen shows the GPIO number at each socket pin.
-- The antenna end cannot overhang: the end pins are only about 2.4 mm from the module's end. A copper keep-out
-  (rule area, both layers) covers the left edge and the area under the antenna, up to about x 126.5. Keep it
-  free when routing.
+- Every pin is labelled on both sides: GPIO number at each SuperMini socket pin, and ESP32-CAM pin number +
+  signal at each header pin (`nc` = not connected).
 - Fit J1/J2 on the bottom (short pins up through the adapter, soldered on top), J3/J4 on top.
 - **JP1:** bridged by default, so the robot's TPS63001 powers the SuperMini. With the jumper bridged and USB
   plugged in, the SuperMini's LDO also drives the robot's 3V3 rail. Cut JP1 if that matters. The SuperMini
   then runs from USB only, so flash it with the robot switched off, or bridge JP1 again for normal use.
+
+## Wi-Fi antenna
+
+The SuperMini's ceramic chip antenna is at the module's end opposite USB-C, between the two pin rows. Two things
+keep it as free as possible:
+
+- **Board cut away under it.** The adapter has a notch at its front-left corner and a slot between the socket
+  rows (x < 124.6), so there is no FR4 and no copper under the antenna. A keep-out rule area (both layers, up to
+  x 127.5) keeps tracks and pours away from what is left of the board there.
+- **Main board.** The antenna lands over the main board's existing `ANTENNA_KEEPOUT` (x 115.8–147.8,
+  y 37.3–52.8), the copper-free area made for the ESP32-CAM antenna. The main board needs no change.
+
+Many SuperMini boards also have a weak, badly matched antenna. They fail to connect (`AUTH_EXPIRED`) or
+drop out at full transmit power. The usual cure is in firmware: lower the TX power just after
+`WiFi.begin()`:
+
+```cpp
+WiFi.begin(ssid, pass);
+WiFi.setTxPower(WIFI_POWER_8_5dBm);
+```
+
+If that is not enough, buy a newer revision or a "SuperMini Plus". Some users also solder a ~31 mm wire
+antenna to the antenna feed. Results with the wire mod are mixed.
 
 ## Not verified yet
 
