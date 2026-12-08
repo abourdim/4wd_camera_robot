@@ -42127,6 +42127,325 @@
 			)
 		)
 	)
+	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+		(layer "F.Cu")
+		(uuid "d826e0a5-f326-4b7e-a869-c913185dcc54")
+		(at 179.09 106.58 90)
+		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
+		(tags "Through hole pin header THT 1x03 2.54mm single row")
+		(property "Reference" "J14"
+			(at 0 -2.38 90)
+			(layer "F.SilkS")
+			(uuid "fcc2d288-61d1-45bc-afa4-0efa5a02b3c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Servo M6"
+			(at 0 7.46 90)
+			(layer "F.Fab")
+			(uuid "085f86f6-849b-4f3d-9bfc-d139f28e7a81")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "40035a38-11a5-4510-9c94-3b3ffb19ca05")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fe8855ff-0654-4968-a3aa-14a3b2c6c7f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2337"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "050f89d8-a5d6-4ef6-b0f8-c2a31446cb3b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC_status" "check"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3fee43ac-a9c2-46d3-bf89-0bcbe9439697")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "2.54 mm male header, cut from a 1x40 strip"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "820edbbc-f1ef-4540-b58e-99f6c47b914c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
+		(path "/3d9a3714-e399-4731-8636-8b10e351e0fa")
+		(sheetname "/")
+		(sheetfile "4wd_camera_robot.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start -1.38 -1.38)
+			(end 0 -1.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6346bd60-b4f0-4dc5-a2be-ebade3ff2b6a")
+		)
+		(fp_line
+			(start -1.38 0)
+			(end -1.38 -1.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "581f99fb-82b1-49c4-8fb4-16dfa40d377f")
+		)
+		(fp_line
+			(start 1.38 1.27)
+			(end 1.38 6.46)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a4e291d4-330a-42bc-91bb-667a8e90c847")
+		)
+		(fp_line
+			(start -1.38 1.27)
+			(end 1.38 1.27)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d9535a07-5b7a-450f-9c74-a852c125d0bb")
+		)
+		(fp_line
+			(start -1.38 1.27)
+			(end -1.38 6.46)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e1e56a25-d730-4cad-a4ff-f1819045bfee")
+		)
+		(fp_line
+			(start -1.38 6.46)
+			(end 1.38 6.46)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3c5b2ee7-4b82-4c06-9dca-bd0a1b188d4e")
+		)
+		(fp_rect
+			(start -1.77 -1.77)
+			(end 1.77 6.85)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "da67cec0-1938-4a21-b6a1-b2272b4f745a")
+		)
+		(fp_line
+			(start 1.27 -1.27)
+			(end 1.27 6.35)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "806d65bb-097c-49b3-bd40-ecb00a46c9ca")
+		)
+		(fp_line
+			(start -0.635 -1.27)
+			(end 1.27 -1.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f2d82868-105d-4664-b399-57354b01fe86")
+		)
+		(fp_line
+			(start -1.27 -0.635)
+			(end -0.635 -1.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "7dbacbf8-5f3b-4af2-ab48-1e86341b301d")
+		)
+		(fp_line
+			(start 1.27 6.35)
+			(end -1.27 6.35)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "253b8e97-25a3-4ae2-b222-8f2a6f54f426")
+		)
+		(fp_line
+			(start -1.27 6.35)
+			(end -1.27 -0.635)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f6f52d47-9147-473d-8e77-4ccea9972175")
+		)
+		(fp_text user "-"
+			(at -2.2 5.08 90)
+			(layer "B.SilkS")
+			(uuid "4b55ee70-5606-44a7-b829-5978b0506b21")
+			(effects
+				(font
+					(size 1 0.9)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(fp_text user "+"
+			(at -2.2 2.54 90)
+			(layer "B.SilkS")
+			(uuid "50163b8a-dc39-4abc-8395-4086e1eb2419")
+			(effects
+				(font
+					(size 1 0.9)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(fp_text user "S"
+			(at -2.2 0 90)
+			(layer "B.SilkS")
+			(uuid "77ba933d-e57b-4510-b9c8-7dfd8b93078a")
+			(effects
+				(font
+					(size 1 0.9)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(fp_text user "J14 M6"
+			(at 2.3 2.54 90)
+			(layer "B.SilkS")
+			(uuid "803080cf-842f-4ef4-9985-f5e97f042f5a")
+			(effects
+				(font
+					(size 1 0.9)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.54 0)
+			(layer "F.Fab")
+			(uuid "9e4306d8-4ed1-41b2-b625-945aefdb3254")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" thru_hole rect
+			(at 0 0 90)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 44 "/PWM15")
+			(pinfunction "Pin_1")
+			(pintype "passive")
+			(uuid "1dec8d3b-9238-486d-abd3-61a5f253c23e")
+		)
+		(pad "2" thru_hole circle
+			(at 0 2.54 90)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 24 "VSYS")
+			(pinfunction "Pin_2")
+			(pintype "passive")
+			(uuid "277e9f2d-3366-49cb-b442-84bf01980a7e")
+		)
+		(pad "3" thru_hole circle
+			(at 0 5.08 90)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 6 "GND")
+			(pinfunction "Pin_3")
+			(pintype "passive")
+			(uuid "b8eb61f1-99db-412d-b77c-9e1bf8d96701")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x03_P2.54mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "d9289afd-2945-487a-897b-341d9661955e")
@@ -42295,6 +42614,343 @@
 		)
 		(embedded_fonts no)
 		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "4wd_camera_robot:SG90_Mount_NoHeader"
+		(layer "F.Cu")
+		(uuid "d9745690-5d6f-4d4c-8313-1b5db9491b34")
+		(at 81.42 85.68 -90)
+		(descr "SG90 micro servo, through-board mount: 23.0 x 12.6 mm cut-out, M2 / 2 mm self-tap ear slots 27.8 mm apart, no header (servo plugs in elsewhere). ~16 mm of the case hangs below the board.")
+		(tags "servo SG90 9g mount cutout")
+		(property "Reference" "M6"
+			(at 0 -8.3 270)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "3a9d0903-cef2-4c82-8521-ce9beda1862d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "SG90"
+			(at 0 7.9 270)
+			(layer "F.Fab")
+			(uuid "1b8b5425-44ae-4bdf-8ea9-fcd83ae6236d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bec18714-ef03-4b68-b346-3b888df14ae1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "SG90 9 g micro servo, mechanical only: through-board mount (body cut-out + ear slots), no header. Wire the servo plug elsewhere."
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9cd20331-49cc-4af8-8d30-3a7cb08c06f3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5acc080a-b5a1-4bd0-88f1-902935adc8c6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC_status" "check"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e54ba1cb-c808-479b-b028-45dd55fd46fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "SG90 servo, bought separately"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2adc46e2-5d9c-43b6-b967-52ebf06b95b7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/a4d991ad-3917-4abe-825f-8dd87aac7c30")
+		(sheetname "/")
+		(sheetfile "4wd_camera_robot.kicad_sch")
+		(attr through_hole)
+		(fp_rect
+			(start -16.4 -2.9)
+			(end -11.8 2.9)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "0ca8500c-3f97-417b-b0af-a0e2d8b51ac5")
+		)
+		(fp_rect
+			(start 11.8 -2.9)
+			(end 16.4 2.9)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "d2861736-0dd0-41cd-bede-f60b9ddc12b6")
+		)
+		(fp_line
+			(start 10.9 6.3)
+			(end -10.9 6.3)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "cdc0ae92-159b-4a44-9f3a-3be6572354d1")
+		)
+		(fp_line
+			(start -11.5 5.7)
+			(end -11.5 -5.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "bddd0a57-3f1e-4184-a83c-7145a3513355")
+		)
+		(fp_line
+			(start 11.5 -5.7)
+			(end 11.5 5.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "a822ad30-334c-4d4c-90dc-378f303b2e45")
+		)
+		(fp_line
+			(start -10.9 -6.3)
+			(end 10.9 -6.3)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "a67ee3d9-328b-4a13-9a8c-f8450aa9cf0f")
+		)
+		(fp_arc
+			(start -10.9 6.3)
+			(mid -11.324 6.124)
+			(end -11.5 5.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "5b7376ed-d6de-4338-ab44-9c2597a0e993")
+		)
+		(fp_arc
+			(start 11.5 5.7)
+			(mid 11.324 6.124)
+			(end 10.9 6.3)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "a6d45096-f106-4520-8a5f-6f0f8beb9f9f")
+		)
+		(fp_arc
+			(start -11.5 -5.7)
+			(mid -11.324 -6.124)
+			(end -10.9 -6.3)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "7644a0ed-0ffa-4baa-9393-3465fe40f0e1")
+		)
+		(fp_arc
+			(start 10.9 -6.3)
+			(mid 11.324 -6.124)
+			(end 11.5 -5.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "74072b9b-9139-4915-b530-b24324e9c6e0")
+		)
+		(fp_rect
+			(start -12 -6.8)
+			(end 12 6.8)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.CrtYd")
+			(uuid "533b575a-9be1-4fc2-8575-f45c8cb40d7a")
+		)
+		(fp_rect
+			(start -16.6 -6.8)
+			(end 16.6 6.8)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "02787a4d-7893-45cc-ae66-8dd37ee93949")
+		)
+		(fp_rect
+			(start -16.1 -2.4)
+			(end -11.1 2.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "dbae214b-be47-4b03-a8ff-8e751739c772")
+		)
+		(fp_rect
+			(start 11.1 -2.4)
+			(end 16.1 2.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "a633eba7-459a-4419-aab3-98d7a6702566")
+		)
+		(fp_rect
+			(start -11.1 -5.9)
+			(end 11.1 5.9)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "085b3db1-2339-44e2-bd50-442b1cdc0409")
+		)
+		(fp_circle
+			(center -5.2 0)
+			(end -4.7 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "32ba359d-0f45-4176-8f16-5ae47bcf9bc0")
+		)
+		(fp_circle
+			(center -5.2 0)
+			(end -2.8 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "13cafe0c-9170-4891-8880-cfd207c5c7e0")
+		)
+		(fp_text user "SG90"
+			(at 0 -7.7 270)
+			(layer "F.SilkS")
+			(uuid "c8fb0d18-5f92-487f-be80-3a4205ad269d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(fp_text user "SG90 SERVO"
+			(at 0 -7.7 270)
+			(layer "B.SilkS")
+			(uuid "0f41ffff-09a1-4752-b86d-36c98a75efc0")
+			(effects
+				(font
+					(size 0.9 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(fp_text user "${REFERENCE}"
+			(at 3 0 270)
+			(layer "F.Fab")
+			(uuid "58e41db1-cdb7-4767-b017-2c3bd9fa87e7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole oval
+			(at -13.9 0 270)
+			(size 2.8 2.2)
+			(drill oval 2.8 2.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "135f52ed-41d5-42e0-8703-5b0ddf8a2153")
+		)
+		(pad "" np_thru_hole oval
+			(at 13.9 0 270)
+			(size 2.8 2.2)
+			(drill oval 2.8 2.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "b211ac6b-caa1-44e1-a9c3-7bca3b2fbe97")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/kicad_parts/3dmodels/SERVO.3dshapes/SG90.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -49245,6 +49901,325 @@
 			)
 		)
 	)
+	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+		(layer "F.Cu")
+		(uuid "ecfac438-de3e-447c-a3a7-cfc0a9946a6b")
+		(at 77.83 107.24 90)
+		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
+		(tags "Through hole pin header THT 1x03 2.54mm single row")
+		(property "Reference" "J13"
+			(at 0 -2.38 90)
+			(layer "F.SilkS")
+			(uuid "e95cfbb3-2979-4ba7-898e-45c713c74a81")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Servo M5"
+			(at 0 7.46 90)
+			(layer "F.Fab")
+			(uuid "77660bcc-0319-4e24-9f40-a5ff568b6439")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0ce34a5a-df0b-41e2-905a-1fca4374f393")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "789427ff-0af6-432c-9cad-b262ca4fef0a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2337"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "16eda26b-80e4-4de1-8251-82515b593bf8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC_status" "check"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ed54a197-d765-4508-95e8-31fce2346e30")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "2.54 mm male header, cut from a 1x40 strip"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aab056c9-30b5-4e4f-ac4a-b3ea2cc6d14d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
+		(path "/af76a6ed-8f92-4b0c-8cdb-12ef31c7f31a")
+		(sheetname "/")
+		(sheetfile "4wd_camera_robot.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start -1.38 -1.38)
+			(end 0 -1.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "618b4713-a131-4bd8-bb9a-506f21bc3971")
+		)
+		(fp_line
+			(start -1.38 0)
+			(end -1.38 -1.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "50a25b52-6767-404b-8537-a706ac19e6c4")
+		)
+		(fp_line
+			(start 1.38 1.27)
+			(end 1.38 6.46)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3eb4af62-76f3-4116-a104-9c1331096183")
+		)
+		(fp_line
+			(start -1.38 1.27)
+			(end 1.38 1.27)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6103de46-110f-40ca-8c66-d2078280546f")
+		)
+		(fp_line
+			(start -1.38 1.27)
+			(end -1.38 6.46)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "753bc4c1-cd7f-4897-b895-3d5992510b34")
+		)
+		(fp_line
+			(start -1.38 6.46)
+			(end 1.38 6.46)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "22416d12-cb37-4216-a0ba-e9756ba7aa1a")
+		)
+		(fp_rect
+			(start -1.77 -1.77)
+			(end 1.77 6.85)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "39210fa0-c79f-4195-b94e-c02735e17783")
+		)
+		(fp_line
+			(start 1.27 -1.27)
+			(end 1.27 6.35)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "cb27eec2-cfda-4cdf-a881-167313ad4e31")
+		)
+		(fp_line
+			(start -0.635 -1.27)
+			(end 1.27 -1.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a4e893f9-c3db-4237-aa85-53368d15da2f")
+		)
+		(fp_line
+			(start -1.27 -0.635)
+			(end -0.635 -1.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "609ba7aa-8383-42ef-8ae1-7a6ca14ed8ac")
+		)
+		(fp_line
+			(start 1.27 6.35)
+			(end -1.27 6.35)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e99fec00-bb34-4e90-bf78-6fb0da378ce8")
+		)
+		(fp_line
+			(start -1.27 6.35)
+			(end -1.27 -0.635)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "dc441318-936c-4864-a53a-2ca1d16164e0")
+		)
+		(fp_text user "-"
+			(at -2.2 5.08 90)
+			(layer "B.SilkS")
+			(uuid "447a50de-eb33-4620-814d-6c81bff60d12")
+			(effects
+				(font
+					(size 1 0.9)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(fp_text user "S"
+			(at -2.2 0 90)
+			(layer "B.SilkS")
+			(uuid "8cff8319-b441-4ce0-a2f2-eb68b6fb5362")
+			(effects
+				(font
+					(size 1 0.9)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(fp_text user "+"
+			(at -2.2 2.54 90)
+			(layer "B.SilkS")
+			(uuid "96dc6fe2-26b4-41c6-97f8-b92769daf163")
+			(effects
+				(font
+					(size 1 0.9)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(fp_text user "J13 M5"
+			(at 2.3 2.54 0)
+			(layer "B.SilkS")
+			(uuid "dccbb865-b454-401a-8b8f-4033811d215f")
+			(effects
+				(font
+					(size 1 0.9)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.54 0)
+			(layer "F.Fab")
+			(uuid "c866314f-d302-4ad2-a8a3-404c7b008b7f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" thru_hole rect
+			(at 0 0 90)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 43 "/PWM14")
+			(pinfunction "Pin_1")
+			(pintype "passive")
+			(uuid "d5be35d6-9ae8-4338-b656-1db0cc843dfa")
+		)
+		(pad "2" thru_hole circle
+			(at 0 2.54 90)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 24 "VSYS")
+			(pinfunction "Pin_2")
+			(pintype "passive")
+			(uuid "c067b066-565a-463a-bd91-aa4fbbc16546")
+		)
+		(pad "3" thru_hole circle
+			(at 0 5.08 90)
+			(size 1.7 1.7)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 6 "GND")
+			(pinfunction "Pin_3")
+			(pintype "passive")
+			(uuid "c081892e-c50d-447f-b648-02e55b2fd65f")
+		)
+		(embedded_fonts no)
+		(model "${KICAD9_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x03_P2.54mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "Package_TO_SOT_SMD:SOT-23_Handsoldering"
 		(layer "F.Cu")
 		(uuid "ed620fc4-d335-410c-a947-c8fc8b380c99")
@@ -49537,6 +50512,343 @@
 		)
 		(embedded_fonts no)
 		(model "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "4wd_camera_robot:SG90_Mount_NoHeader"
+		(layer "F.Cu")
+		(uuid "ee736a28-2d12-4dae-98f8-0609bf63c41a")
+		(at 182.32 86.69 -90)
+		(descr "SG90 micro servo, through-board mount: 23.0 x 12.6 mm cut-out, M2 / 2 mm self-tap ear slots 27.8 mm apart, no header (servo plugs in elsewhere). ~16 mm of the case hangs below the board.")
+		(tags "servo SG90 9g mount cutout")
+		(property "Reference" "M5"
+			(at 0 -8.3 270)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a70e41b3-1336-41a9-b73d-4b448d2c1ec2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "SG90"
+			(at 0 7.9 270)
+			(layer "F.Fab")
+			(uuid "85ae048b-3ad9-4b66-80ca-4e7b45af80e2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "476a4e98-9146-4974-947e-9d5e6cc968c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "SG90 9 g micro servo, mechanical only: through-board mount (body cut-out + ear slots), no header. Wire the servo plug elsewhere."
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ad48bcf4-c984-416c-a1e8-f65b68e0ff67")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d87b0f51-a4a9-4efe-a093-691d650ffbfc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC_status" "check"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "92037220-c290-43ca-9e4d-9291fcb24b24")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "SG90 servo, bought separately"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d4a08a3a-5daf-4876-9726-76254c653c0c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/0b5e0096-2d69-4ece-a408-fcdc46308a49")
+		(sheetname "/")
+		(sheetfile "4wd_camera_robot.kicad_sch")
+		(attr through_hole)
+		(fp_rect
+			(start -16.4 -2.9)
+			(end -11.8 2.9)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "66137188-45e9-4fe1-834f-0c6d4540738f")
+		)
+		(fp_rect
+			(start 11.8 -2.9)
+			(end 16.4 2.9)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "6db04ce5-7cc1-4070-b5cd-6131323bcb46")
+		)
+		(fp_line
+			(start 10.9 6.3)
+			(end -10.9 6.3)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "05f67910-ec23-4fde-ac46-88157f401624")
+		)
+		(fp_line
+			(start -11.5 5.7)
+			(end -11.5 -5.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "eec02e18-f419-4993-a8f4-a95d98e255cc")
+		)
+		(fp_line
+			(start 11.5 -5.7)
+			(end 11.5 5.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "fcc8e768-7003-4eb3-9a4c-308b6685a2b2")
+		)
+		(fp_line
+			(start -10.9 -6.3)
+			(end 10.9 -6.3)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "617579ec-b118-4324-9b83-e5fa86a6a006")
+		)
+		(fp_arc
+			(start -10.9 6.3)
+			(mid -11.324 6.124)
+			(end -11.5 5.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "319088ea-35dd-4271-a180-e34b42b96390")
+		)
+		(fp_arc
+			(start 11.5 5.7)
+			(mid 11.324 6.124)
+			(end 10.9 6.3)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "a953a8f6-24ce-4d8c-920c-a4b3fe7e1136")
+		)
+		(fp_arc
+			(start -11.5 -5.7)
+			(mid -11.324 -6.124)
+			(end -10.9 -6.3)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "7a8ab8b2-4d60-40cc-bf46-cf0f268c6295")
+		)
+		(fp_arc
+			(start 10.9 -6.3)
+			(mid 11.324 -6.124)
+			(end 11.5 -5.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "9949109e-c674-4ec1-9de0-ea4ee23f4195")
+		)
+		(fp_rect
+			(start -12 -6.8)
+			(end 12 6.8)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.CrtYd")
+			(uuid "314b5333-c436-4c1b-b561-36e8e673efc8")
+		)
+		(fp_rect
+			(start -16.6 -6.8)
+			(end 16.6 6.8)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "5569f5cc-c3ed-479b-8e12-1f1b5f533275")
+		)
+		(fp_rect
+			(start -16.1 -2.4)
+			(end -11.1 2.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "85347578-b666-4c71-8a33-11ed89f306f2")
+		)
+		(fp_rect
+			(start 11.1 -2.4)
+			(end 16.1 2.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "728c7403-6cf7-49e5-a9e2-74e16cf27541")
+		)
+		(fp_rect
+			(start -11.1 -5.9)
+			(end 11.1 5.9)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "324ab875-56a8-4353-82a4-00fcb15184f6")
+		)
+		(fp_circle
+			(center -5.2 0)
+			(end -4.7 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "ba945d07-a8bb-438b-86e4-0294651941d0")
+		)
+		(fp_circle
+			(center -5.2 0)
+			(end -2.8 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "0c2ff0fa-d127-47c8-9f28-2c21b3d8c345")
+		)
+		(fp_text user "SG90"
+			(at 0 -7.7 270)
+			(layer "F.SilkS")
+			(uuid "2367c2e0-d20d-4948-b9c6-d6c40ab1c866")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(fp_text user "SG90 SERVO"
+			(at 0 -7.7 270)
+			(layer "B.SilkS")
+			(uuid "81e5d9b4-a43c-4e31-8b83-69113f4b06eb")
+			(effects
+				(font
+					(size 0.9 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(fp_text user "${REFERENCE}"
+			(at 3 0 270)
+			(layer "F.Fab")
+			(uuid "e55e75f7-7b47-49a1-9618-51cc31cfb5e2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole oval
+			(at -13.9 0 270)
+			(size 2.8 2.2)
+			(drill oval 2.8 2.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "993b3910-f92f-4ffe-8263-6307cfae353c")
+		)
+		(pad "" np_thru_hole oval
+			(at 13.9 0 270)
+			(size 2.8 2.2)
+			(drill oval 2.8 2.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "b83f7b3b-42a8-4017-be0d-d3131e7ca0d0")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/kicad_parts/3dmodels/SERVO.3dshapes/SG90.wrl"
 			(offset
 				(xyz 0 0 0)
 			)

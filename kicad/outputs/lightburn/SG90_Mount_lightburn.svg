@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SG90_Mount 1:1, mm. Red = cut, blue = score. Origin (footprint centre) at 20.0, 9.0 mm. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="40mm" height="26mm" viewBox="0 0 40 26">
+  <rect x="8.500" y="2.700" width="23.000" height="12.600" rx="0.600" fill="none" stroke="#FF0000" stroke-width="0.05"/>
+  <rect x="4.700" y="7.900" width="2.800" height="2.200" rx="1.100" fill="none" stroke="#FF0000" stroke-width="0.05"/>
+  <rect x="32.500" y="7.900" width="2.800" height="2.200" rx="1.100" fill="none" stroke="#FF0000" stroke-width="0.05"/>
+  <circle cx="22.540" cy="18.300" r="0.500" fill="none" stroke="#FF0000" stroke-width="0.05"/>
+  <circle cx="25.080" cy="18.300" r="0.500" fill="none" stroke="#FF0000" stroke-width="0.05"/>
+  <circle cx="27.620" cy="18.300" r="0.500" fill="none" stroke="#FF0000" stroke-width="0.05"/>
+  <rect x="3.600" y="6.100" width="4.600" height="5.800" fill="none" stroke="#0000FF" stroke-width="0.05"/>
+  <rect x="31.800" y="6.100" width="4.600" height="5.800" fill="none" stroke="#0000FF" stroke-width="0.05"/>
+  <rect x="21.140" y="16.900" width="7.880" height="2.800" fill="none" stroke="#0000FF" stroke-width="0.05"/>
+</svg>
