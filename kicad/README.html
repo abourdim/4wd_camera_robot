@@ -1,4 +1,9 @@
-<!doctype html><html><head><meta charset="utf-8"><title>4WD camera robot (4wd_camera_robot): KiCad project, v1</title><style>body{font-family:system-ui,sans-serif;max-width:960px;margin:2em auto;padding:0 1em;line-height:1.55;color:#222;background:#fafaf7}
+<!doctype html><html><head><meta charset="utf-8"><title>README.html</title><style>body{font-family:system-ui,sans-serif;max-width:960px;margin:2em auto;padding:0 1em;line-height:1.55;color:#222;background:#fafaf7}
+h1,h2,h3{line-height:1.25}h2{border-bottom:1px solid #ddd;padding-bottom:.2em;margin-top:1.6em}
+table{border-collapse:collapse;margin:.6em 0}td,th{border:1px solid #ccc;padding:.3em .6em;vertical-align:top}th{background:#f1efe8;text-align:left}
+code{background:#f1efe8;padding:0 .25em;border-radius:3px}pre{background:#f1efe8;padding:.7em;overflow:auto;border-radius:6px}pre code{background:none;padding:0}
+a{color:#185fa5}img{max-width:100%}footer{margin-top:3em;font-size:.8em;color:#888}</style></head><body><!doctype html>
+<html><head><meta charset="utf-8"><title>4WD camera robot (4wd_camera_robot): KiCad project, v1</title><style>body{font-family:system-ui,sans-serif;max-width:960px;margin:2em auto;padding:0 1em;line-height:1.55;color:#222;background:#fafaf7}
 h1,h2,h3{line-height:1.25}h2{border-bottom:1px solid #ddd;padding-bottom:.2em;margin-top:1.6em}
 table{border-collapse:collapse;margin:.6em 0}td,th{border:1px solid #ccc;padding:.3em .6em;vertical-align:top}th{background:#f1efe8;text-align:left}
 code{background:#f1efe8;padding:0 .25em;border-radius:3px}pre{background:#f1efe8;padding:.7em;overflow:auto;border-radius:6px}pre code{background:none;padding:0}
@@ -88,7 +93,7 @@ overview is <a href="../README.html">../README.md</a>.</p>
 </tr>
 <tr>
 <td>Motors</td>
-<td>4 × N20 on brackets M1–M4; 4 × L9110S drivers (U14, U15, U17, U18); motor pads J5, J6, J10, J11</td>
+<td>4 × N20 on brackets M3–M6; 4 × L9110S drivers (U14, U15, U17, U18); motor pads J5, J6, J10, J11</td>
 </tr>
 <tr>
 <td>PWM</td>
@@ -116,11 +121,15 @@ overview is <a href="../README.html">../README.md</a>.</p>
 </tr>
 <tr>
 <td>Sensors</td>
-<td>1 × VL53L0X time-of-flight on a right-angle socket at the front edge (J12, 0x29); GY-521 / MPU-6050 IMU (J9, 0x68); 4 × bumper micro switches (SW6–SW9)</td>
+<td>1 × VL53L0X time-of-flight on a right-angle socket at the front edge (J14, 0x29); GY-521 / MPU-6050 IMU (J9, 0x68); 4 × bumper micro switches (SW6–SW9)</td>
 </tr>
 <tr>
 <td>User I/O</td>
 <td>USER1/USER2 buttons (SW4, SW5), buzzer BZ1 on IO2</td>
+</tr>
+<tr>
+<td>Servos</td>
+<td>2 × SG90 in through-board cut-outs M1, M2; headers J12 (M1, PCA9685 ch 14) and J13 (M2, ch 15), spare headers J15 (ch 12) and J16 (ch 13); all also on J4; servo + is VSYS</td>
 </tr>
 </tbody>
 </table>
@@ -128,14 +137,18 @@ overview is <a href="../README.html">../README.md</a>.</p>
 U0R/U0T to the CH340C. IO4 (flash LED) and IO16 (PSRAM) are left alone.</p>
 <h2 id="check-results">Check results</h2>
 <ul>
-<li><strong>ERC (7 December 2026): 0 violations.</strong> One error is excluded on purpose: U1 pin 16 (<code>GND_3</code>) reaches GND
+<li><strong>ERC (8 December 2026): 0 violations.</strong> One error is excluded on purpose: U1 pin 16 (<code>GND_3</code>) reaches GND
   only through solder jumper <strong>JP1</strong>, which is open by default, so ERC sees an undriven power pin. The exclusion
   and its comment are stored in <code>4wd_camera_robot.kicad_pro</code>.</li>
-<li><strong>DRC (7 December 2026, after the chassis outline from <code>chassis10.svg</code> and the U6/U7 rework): 0 errors, 0 unconnected items,
-  0 schematic parity issues.</strong></li>
-<li><strong>82 warnings</strong>, all cosmetic: 33 silkscreen past the board edge (the edge-mounted parts' own outlines),
-  22 silkscreen overlaps, 14 silkscreen over copper, 12 text-height warnings (the 0.5 mm NO/NC/COM labels on
+<li><strong>DRC (8 December 2026, after the schematic re-annotation, the J12 → J14 VL53L0X move and the servo headers):
+  0 errors, 0 schematic parity issues, 8 unconnected items</strong> (the servo headers J12, J13, J15 and J16 are not
+  fully routed yet).</li>
+<li><strong>87 warnings</strong>, all cosmetic: 33 silkscreen past the board edge (the edge-mounted parts' own outlines),
+  26 silkscreen overlaps, 15 silkscreen over copper, 12 text-height warnings (the 0.5 mm NO/NC/COM labels on
   SW6–SW9) and one footprint-library note (H1).</li>
+<li><strong>Re-annotation (8 December 2026):</strong> the schematic was re-annotated and the board follows it: VL53L0X J12 → J14,
+  servo headers J13/J14 → J12/J13, SG90 cut-outs M5/M6 → M1/M2. The board-only N20 motor footprints moved from
+  M1–M4 to M3–M6 (FL, FR, RL, RR) to stay unique.</li>
 </ul>
 <h2 id="routing">Routing</h2>
 <ul>
@@ -159,7 +172,7 @@ U0R/U0T to the CH340C. IO4 (flash LED) and IO16 (PSRAM) are left alone.</p>
 <li><strong>Board edge:</strong> no copper within 0.5 mm of Edge.Cuts. Tracks Freerouting put closer were removed and re-routed
   inside a temporary keep-out.</li>
 <li><strong>GND:</strong> pours on F.Cu and B.Cu plus GND tracks. Five GND pads where the pour could not fit 2 thermal spokes
-  are set to a solid connection: J4 pin 10, J12 pin 2, R26 pin 2, SW6 pin 3, SW9 pin 3, U8 pin 14.</li>
+  are set to a solid connection: J4 pin 10, J14 pin 2, R26 pin 2, SW6 pin 3, SW9 pin 3, U8 pin 14.</li>
 <li><strong>Antenna:</strong> copper keep-out on both layers under the ESP32-CAM antenna, plus a board cut-out there.</li>
 <li><strong>Check by eye:</strong> a few short necks remain where Freerouting narrowed a track to reach a fine-pitch pad
   (six default-class segments at 0.15–0.19 mm, short 3V3/VSYS stubs at 0.24 mm). Look at BAT+ around L1 and at
@@ -449,4 +462,4 @@ overwrite that work. The scripts also still contain the Windows paths they were 
 <td>Make the <code>.html</code> version of every Markdown doc. Run it after editing any <code>.md</code> file</td>
 </tr>
 </tbody>
-</table><footer>Generated from README.md by kicad/scripts/md2html.py. Edit the .md file, then run the script again.</footer></body></html>
+</table><footer>Generated from README.md by kicad/scripts/md2html.py. Edit the .md file, then run the script again.</footer></body></html><footer>Generated from README.html by kicad/scripts/md2html.py. Edit the .md file, then run the script again.</footer></body></html>

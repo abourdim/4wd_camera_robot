@@ -28,29 +28,34 @@ overview is [../README.md](../README.md).
 | Battery | 1 × 18650 holder BT1 (bottom) or LiPo on J1 (JST-PH); DW01A (U4) + 2 × AO3400A protection |
 | Power switching | Soft power button SW2 or slide switch SW3 (fit one); AO3401A P-FETs for reverse block, load sharing and the main switch; power hold from the XL9535 |
 | 3.3 V | TPS63001 buck-boost (U6, VSON-10) with 1.5 µH L1 |
-| Motors | 4 × N20 on brackets M1–M4; 4 × L9110S drivers (U14, U15, U17, U18); motor pads J5, J6, J10, J11 |
+| Motors | 4 × N20 on brackets M3–M6; 4 × L9110S drivers (U14, U15, U17, U18); motor pads J5, J6, J10, J11 |
 | PWM | PCA9685 (U8, 0x40): channels 0–7 drive the motors, 8–15 go to the PWM header J4 |
 | I/O expander | XL9535 (U13, 0x20): bumpers, user buttons, IMU interrupt, power sense and hold, ToF XSHUT; interrupt to IO13 |
 | ADC | ADS7830 (U7, 0x48): CH6 battery voltage, CH7 system voltage, CH0–CH5 free |
 | LED rings | 4 rings of 8 × 3 mm LEDs, each driven by its own PCF8574AM (U9–U12, 0x38–0x3B), 330 Ω per LED; LED → chip/pin map in [../docs/ring_channels.csv](../docs/ring_channels.csv) |
 | NeoPixels | 8 × XL-5050RGBC-2812B: one at each ring centre on top, one under it on the bottom; data from IO12 |
 | Displays | 2 × 0.96" OLED (J7 left, J8 right, both 0x3C) behind a PCA9546A I²C switch (U16, 0x71) |
-| Sensors | 1 × VL53L0X time-of-flight on a right-angle socket at the front edge (J12, 0x29); GY-521 / MPU-6050 IMU (J9, 0x68); 4 × bumper micro switches (SW6–SW9) |
+| Sensors | 1 × VL53L0X time-of-flight on a right-angle socket at the front edge (J14, 0x29); GY-521 / MPU-6050 IMU (J9, 0x68); 4 × bumper micro switches (SW6–SW9) |
 | User I/O | USER1/USER2 buttons (SW4, SW5), buzzer BZ1 on IO2 |
+| Servos | 2 × SG90 in through-board cut-outs M1, M2; headers J12 (M1, PCA9685 ch 14) and J13 (M2, ch 15), spare headers J15 (ch 12) and J16 (ch 13); all also on J4; servo + is VSYS |
 
 ESP32-CAM pins: IO14 SDA, IO15 SCL, IO13 XL9535 interrupt, IO12 NeoPixel data, IO2 buzzer, IO0 boot,
 U0R/U0T to the CH340C. IO4 (flash LED) and IO16 (PSRAM) are left alone.
 
 ## Check results
 
-- **ERC (7 December 2026): 0 violations.** One error is excluded on purpose: U1 pin 16 (`GND_3`) reaches GND
+- **ERC (8 December 2026): 0 violations.** One error is excluded on purpose: U1 pin 16 (`GND_3`) reaches GND
   only through solder jumper **JP1**, which is open by default, so ERC sees an undriven power pin. The exclusion
   and its comment are stored in `4wd_camera_robot.kicad_pro`.
-- **DRC (7 December 2026, after the chassis outline from `chassis10.svg` and the U6/U7 rework): 0 errors, 0 unconnected items,
-  0 schematic parity issues.**
-- **82 warnings**, all cosmetic: 33 silkscreen past the board edge (the edge-mounted parts' own outlines),
-  22 silkscreen overlaps, 14 silkscreen over copper, 12 text-height warnings (the 0.5 mm NO/NC/COM labels on
+- **DRC (8 December 2026, after the schematic re-annotation, the J12 → J14 VL53L0X move and the servo headers):
+  0 errors, 0 schematic parity issues, 8 unconnected items** (the servo headers J12, J13, J15 and J16 are not
+  fully routed yet).
+- **87 warnings**, all cosmetic: 33 silkscreen past the board edge (the edge-mounted parts' own outlines),
+  26 silkscreen overlaps, 15 silkscreen over copper, 12 text-height warnings (the 0.5 mm NO/NC/COM labels on
   SW6–SW9) and one footprint-library note (H1).
+- **Re-annotation (8 December 2026):** the schematic was re-annotated and the board follows it: VL53L0X J12 → J14,
+  servo headers J13/J14 → J12/J13, SG90 cut-outs M5/M6 → M1/M2. The board-only N20 motor footprints moved from
+  M1–M4 to M3–M6 (FL, FR, RL, RR) to stay unique.
 
 ## Routing
 
@@ -74,7 +79,7 @@ U0R/U0T to the CH340C. IO4 (flash LED) and IO16 (PSRAM) are left alone.
 - **Board edge:** no copper within 0.5 mm of Edge.Cuts. Tracks Freerouting put closer were removed and re-routed
   inside a temporary keep-out.
 - **GND:** pours on F.Cu and B.Cu plus GND tracks. Five GND pads where the pour could not fit 2 thermal spokes
-  are set to a solid connection: J4 pin 10, J12 pin 2, R26 pin 2, SW6 pin 3, SW9 pin 3, U8 pin 14.
+  are set to a solid connection: J4 pin 10, J14 pin 2, R26 pin 2, SW6 pin 3, SW9 pin 3, U8 pin 14.
 - **Antenna:** copper keep-out on both layers under the ESP32-CAM antenna, plus a board cut-out there.
 - **Check by eye:** a few short necks remain where Freerouting narrowed a track to reach a fine-pitch pad
   (six default-class segments at 0.15–0.19 mm, short 3V3/VSYS stubs at 0.24 mm). Look at BAT+ around L1 and at

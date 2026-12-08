@@ -359,7 +359,7 @@
     <li><strong>Sensor:</strong> ST VL53L1X laser time-of-flight (940 nm), on a small breakout module (about 13 × 18 mm, with its own 2.8 V regulator and I²C level shifting). Range about 4 cm to 2 m indoors (up to 4 m in the dark), up to 50 readings per second, 27° field of view that the firmware can narrow.</li>
     <li><strong>Why a module:</strong> easy to replace if broken, hand-solderable, no optical design needed around the sensor.</li>
     <li><strong>Alternatives rejected:</strong> VL53L0X (cheaper but only about 1.2 m and noisier in bright light), VL53L4CD (only 1.3 m), HC-SR04 ultrasonic (needs 5 V and 2 ESP32 pins), Sharp GP2Y0A21 analog IR (uses an ADC input, blind under 10 cm).</li>
-    <li><strong>Mounting (v1):</strong> on a right-angle 6-pin female socket (J12) at the front edge, between the two OLED eyes, facing straight ahead. The OLED sockets moved 6.4 mm outward to make room. No cover in front of the sensor window.</li>
+    <li><strong>Mounting (v1):</strong> on a right-angle 6-pin female socket (J14) at the front edge, between the two OLED eyes, facing straight ahead. The OLED sockets moved 6.4 mm outward to make room. No cover in front of the sensor window.</li>
     <li><strong>Wiring:</strong> VIN to 3.3 V, GND, SDA and SCL on the main I²C bus, XSHUT to XL9535 P11, GPIO1 not connected. It keeps its default address 0x29.</li>
     <li><strong>Start-up:</strong> write 0 to the XL9535 output register for P11 before making it an output, then set it high to wake the sensor. Holding XSHUT low resets it, which also clears a sensor stuck after an ESP32 restart.</li>
     <li><strong>Measuring:</strong> about 20–50 readings per second; at 0.67 m/s that is one reading every 1–3 cm.</li>
