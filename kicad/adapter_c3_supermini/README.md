@@ -10,6 +10,8 @@ A small board that takes the place of the AI-Thinker ESP32-CAM in the main board
 |---|---|
 | Outline | 27 × 40.5 mm, the ESP32-CAM outline, 2 layers |
 | J1, J2 | 1×8 male headers **on the bottom side**, at the ESP32-CAM pin geometry (rows 22.86 mm apart) |
+| Logo (G2) | WORKSHOP DIY in gold (copper with the mask open), copied from the main board. **Parked to the right of the board, under the QR code: place it by hand** |
+| QR code (G1) | Links to the project page, https://github.com/abourdim/4wd_camera_robot. 11.5 × 11.5 mm on the back silkscreen, reading correctly from below (white background, dark modules show the mask; 0.35 mm modules with a 2-module border). **Parked to the right of the board: place it by hand** |
 | J3, J4 | 1×8 female sockets on top for the SuperMini (rows 15.24 mm apart), mounted crosswise |
 | JP1 | solder jumper, bridged: robot 3V3 rail ↔ SuperMini 3V3 |
 | State | schematic and placement done (ERC 0 / 0). **Not routed**, no copper zones (one keep-out rule area); route by hand. |

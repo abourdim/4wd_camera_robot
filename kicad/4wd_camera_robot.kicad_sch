@@ -6437,6 +6437,196 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:Screw_Terminal_01x02"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Screw_Terminal_01x02"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "screw terminal"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "TerminalBlock*:*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Screw_Terminal_01x02_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.5334 0.3302) (xy 0.3302 -0.508)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.5334 -2.2098) (xy 0.3302 -3.048)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 0.508) (xy 0.508 -0.3302)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.3556 -2.032) (xy 0.508 -2.8702)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.635)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:TestPoint"
 			(pin_numbers
 				(hide yes)
@@ -14710,19 +14900,6 @@
 		(uuid 8e861a1a-2bfc-4e57-9231-73f429930097)
 	)
 	(rectangle
-		(start 763.02 205.49)
-		(end 835.02 293.83)
-		(stroke
-			(width 0.2)
-			(type dash)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid 938494ce-cf71-4c92-b6bd-2412f3cf3f16)
-	)
-	(rectangle
 		(start 838.02 205.49)
 		(end 910.02 293.83)
 		(stroke
@@ -14736,8 +14913,8 @@
 		(uuid 938494ce-cf71-4c92-b6bd-2412f3cf3f16)
 	)
 	(rectangle
-		(start 988.02 205.49)
-		(end 1060.02 293.83)
+		(start 763.02 205.49)
+		(end 835.02 293.83)
 		(stroke
 			(width 0.2)
 			(type dash)
@@ -14751,6 +14928,19 @@
 	(rectangle
 		(start 913.02 205.49)
 		(end 985.02 293.83)
+		(stroke
+			(width 0.2)
+			(type dash)
+			(color 72 72 72 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 938494ce-cf71-4c92-b6bd-2412f3cf3f16)
+	)
+	(rectangle
+		(start 988.02 205.49)
+		(end 1060.02 293.83)
 		(stroke
 			(width 0.2)
 			(type dash)
@@ -17223,6 +17413,16 @@
 	)
 	(wire
 		(pts
+			(xy 478.79 48.26) (xy 478.79 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c1dc5eb-ae0a-4dff-a25a-d2e6cbae4da8")
+	)
+	(wire
+		(pts
 			(xy 294.64 365.76) (xy 292.1 365.76)
 		)
 		(stroke
@@ -17853,6 +18053,16 @@
 	)
 	(wire
 		(pts
+			(xy 476.25 50.8) (xy 478.79 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94af1eff-3ec3-4180-93fc-3247cbc03997")
+	)
+	(wire
+		(pts
 			(xy 269.24 50.8) (xy 269.24 55.88)
 		)
 		(stroke
@@ -17930,6 +18140,16 @@
 			(type default)
 		)
 		(uuid "9dbca3bc-f44e-4bfc-9f12-5e68ade11ec7")
+	)
+	(wire
+		(pts
+			(xy 476.25 48.26) (xy 478.79 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e1507fa-e97a-4657-b198-c2dfe1bc59ba")
 	)
 	(wire
 		(pts
@@ -18050,6 +18270,16 @@
 			(type default)
 		)
 		(uuid "a76f1f52-c053-489b-a077-a46525278938")
+	)
+	(wire
+		(pts
+			(xy 478.79 54.61) (xy 478.79 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7881dda-707f-4861-a706-a3f393770c9e")
 	)
 	(wire
 		(pts
@@ -19891,6 +20121,16 @@
 		)
 		(uuid "5be2b017-31c4-41b2-b931-b998158c3d20")
 	)
+	(label "BAT_RAW"
+		(at 478.79 45.72 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5c0ac814-3c54-457f-8f06-a5685f2f65ae")
+	)
 	(label "M_RR_IA"
 		(at 439.42 421.64 0)
 		(effects
@@ -20180,6 +20420,16 @@
 			(justify right bottom)
 		)
 		(uuid "8975157f-2356-4993-85fe-f08991f251a8")
+	)
+	(label "BAT-"
+		(at 478.79 54.61 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8990989f-164c-49d3-b1f1-62089c223910")
 	)
 	(label "PWM14"
 		(at 322.58 264.16 0)
@@ -24037,7 +24287,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "110513ba-a1dc-4156-ab81-ba211a28bb88")
-		(property "Reference" "J20"
+		(property "Reference" "J21"
 			(at 318.77 505.46 0)
 			(effects
 				(font
@@ -24119,7 +24369,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "J20")
+					(reference "J21")
 					(unit 1)
 				)
 			)
@@ -26293,7 +26543,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "22c53803-6b8e-46eb-9896-68aabe979708")
-		(property "Reference" "J10"
+		(property "Reference" "J11"
 			(at 212.08 361.95 0)
 			(effects
 				(font
@@ -26378,7 +26628,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "J10")
+					(reference "J11")
 					(unit 1)
 				)
 			)
@@ -26571,6 +26821,85 @@
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR099")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Screw_Terminal_01x02")
+		(at 471.17 48.26 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "25c8a454-9325-4425-983c-7439c8c3fa75")
+		(property "Reference" "J3"
+			(at 468.63 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Screw_Terminal_01x02"
+			(at 466.09 58.42 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MPT-0,5-2-2.54_1x02_P2.54mm_Horizontal"
+			(at 471.17 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 471.17 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 471.17 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5188442"
+			(at 471.17 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e3201264-4709-496a-b740-8c9f7dcecd50")
+		)
+		(pin "2"
+			(uuid "c06512d4-5ae1-4deb-a2ce-f0bc687533b8")
+		)
+		(instances
+			(project "4wd_camera_robot"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -29109,7 +29438,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "341f8824-782d-4cfc-9a51-8596dc1a8729")
-		(property "Reference" "J3"
+		(property "Reference" "J4"
 			(at 242.57 34.425 0)
 			(effects
 				(font
@@ -29233,7 +29562,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "J3")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -29695,7 +30024,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "373ffe8c-9de9-40b5-8cd6-686fb9623234")
-		(property "Reference" "J22"
+		(property "Reference" "J23"
 			(at 67.8 514.35 0)
 			(effects
 				(font
@@ -29795,7 +30124,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "J22")
+					(reference "J23")
 					(unit 1)
 				)
 			)
@@ -30650,7 +30979,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3d9a3714-e399-4731-8636-8b10e351e0fa")
-		(property "Reference" "J18"
+		(property "Reference" "J19"
 			(at 318.77 488.95 0)
 			(effects
 				(font
@@ -30732,7 +31061,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "J18")
+					(reference "J19")
 					(unit 1)
 				)
 			)
@@ -35502,7 +35831,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5a7b52aa-51d1-42e6-bffd-734d329e0a6a")
-		(property "Reference" "J17"
+		(property "Reference" "J18"
 			(at 499.6 417.83 0)
 			(effects
 				(font
@@ -35581,7 +35910,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "J17")
+					(reference "J18")
 					(unit 1)
 				)
 			)
@@ -36413,7 +36742,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6095aac7-32c4-4bff-ae75-d2cab168f818")
-		(property "Reference" "J6"
+		(property "Reference" "J7"
 			(at 380.22 356.87 0)
 			(effects
 				(font
@@ -36492,7 +36821,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "J6")
+					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -38013,7 +38342,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6aa80b62-d1d3-477d-b20c-1f5ac1a21d1d")
-		(property "Reference" "J8"
+		(property "Reference" "J9"
 			(at 502.14 356.87 0)
 			(effects
 				(font
@@ -38092,7 +38421,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "J8")
+					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -40565,7 +40894,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "741cae66-0011-4279-8e63-8982b5f7ccd2")
-		(property "Reference" "J16"
+		(property "Reference" "J17"
 			(at 483.38 415.29 0)
 			(effects
 				(font
@@ -40644,7 +40973,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "J16")
+					(reference "J17")
 					(unit 1)
 				)
 			)
@@ -45702,7 +46031,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "95e368ab-650f-452e-9094-96e670b84411")
-		(property "Reference" "J21"
+		(property "Reference" "J22"
 			(at 363.22 505.46 0)
 			(effects
 				(font
@@ -45784,7 +46113,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "J21")
+					(reference "J22")
 					(unit 1)
 				)
 			)
@@ -47581,7 +47910,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "9ffa0c16-9a35-4d56-96ee-fff77c3c1461")
-		(property "Reference" "J23"
+		(property "Reference" "J24"
 			(at 127.49 515.62 0)
 			(effects
 				(font
@@ -47657,7 +47986,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "J23")
+					(reference "J24")
 					(unit 1)
 				)
 			)
@@ -50114,7 +50443,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "af76a6ed-8f92-4b0c-8cdb-12ef31c7f31a")
-		(property "Reference" "J19"
+		(property "Reference" "J20"
 			(at 364.49 490.22 0)
 			(effects
 				(font
@@ -50196,7 +50525,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "J19")
+					(reference "J20")
 					(unit 1)
 				)
 			)
@@ -50275,7 +50604,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "afa29f2f-e68d-4c2d-85cc-4f5f405cc45a")
-		(property "Reference" "J13"
+		(property "Reference" "J14"
 			(at 212.08 379.73 0)
 			(effects
 				(font
@@ -50360,7 +50689,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "J13")
+					(reference "J14")
 					(unit 1)
 				)
 			)
@@ -52995,7 +53324,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "beab823c-b04d-4747-8492-0a90136dc0fb")
-		(property "Reference" "J7"
+		(property "Reference" "J8"
 			(at 483.38 356.87 0)
 			(effects
 				(font
@@ -53074,7 +53403,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "J7")
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -53529,7 +53858,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c2190410-330f-4ab4-9491-88c5e90749e2")
-		(property "Reference" "J4"
+		(property "Reference" "J5"
 			(at 411.48 214.765 0)
 			(effects
 				(font
@@ -53632,7 +53961,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "J4")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -55772,7 +56101,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "cf782a50-2d19-4841-87a6-28f01d19a6ff")
-		(property "Reference" "J15"
+		(property "Reference" "J16"
 			(at 381.49 415.29 0)
 			(effects
 				(font
@@ -55851,7 +56180,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "J15")
+					(reference "J16")
 					(unit 1)
 				)
 			)
@@ -55930,7 +56259,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d020622f-d8ad-4143-b5d6-03fb22391070")
-		(property "Reference" "J14"
+		(property "Reference" "J15"
 			(at 364 415.29 0)
 			(effects
 				(font
@@ -56009,7 +56338,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "J14")
+					(reference "J15")
 					(unit 1)
 				)
 			)
@@ -58212,7 +58541,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "dbd123bd-1f3c-42e5-bf02-244a9328e827")
-		(property "Reference" "J11"
+		(property "Reference" "J12"
 			(at 153.66 367.03 0)
 			(effects
 				(font
@@ -58309,7 +58638,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "J11")
+					(reference "J12")
 					(unit 1)
 				)
 			)
@@ -60838,7 +61167,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ed93f6a1-aea6-4879-8ff4-910132590062")
-		(property "Reference" "J12"
+		(property "Reference" "J13"
 			(at 189.22 379.73 0)
 			(effects
 				(font
@@ -60923,7 +61252,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "J12")
+					(reference "J13")
 					(unit 1)
 				)
 			)
@@ -63605,7 +63934,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "fb1d6683-e7c4-4899-99fe-294db0bfbec4")
-		(property "Reference" "J5"
+		(property "Reference" "J6"
 			(at 364.5 356.87 0)
 			(effects
 				(font
@@ -63684,7 +64013,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "J5")
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -64049,7 +64378,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "fd756dfc-4cef-4d40-8a4f-5872b9420795")
-		(property "Reference" "J9"
+		(property "Reference" "J10"
 			(at 189.22 361.95 0)
 			(effects
 				(font
@@ -64134,7 +64463,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "J9")
+					(reference "J10")
 					(unit 1)
 				)
 			)

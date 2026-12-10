@@ -1,6 +1,6 @@
 # 4WD camera robot (4wd_camera_robot): KiCad project, v1
 
-One 2-layer board, 84 × 130 mm, routed. Design intent and background are in the spec,
+One 2-layer board in the chassis outline (about 135 × 152 mm with the corner ears), routed. Design intent and background are in the spec,
 [../docs/4wd_camera_robot_spec.html](../docs/4wd_camera_robot_spec.html) (draft 0.27). The top-level
 overview is [../README.md](../README.md).
 
@@ -12,10 +12,14 @@ overview is [../README.md](../README.md).
 | `fp-lib-table`, `sym-lib-table` | Project library tables (`4wd_camera_robot` symbol and footprint libraries) |
 | `kicad_parts/` | Project symbols, footprints (copies from v5.2/v8 plus hand-solder variants) and 3D models |
 | `outputs/4wd_camera_robot_schematic.pdf` | Schematic, one A0 sheet: a framed section per function, a dashed box per circuit group |
-| `outputs/4wd_camera_robot_bom.csv` | BOM grouped by value, with `LCSC`, `LCSC status` (ok = checked, check = proposed) and `MPN / note`. **Not yet refreshed for v1** (still lists the removed sensor-bar parts) |
+| `outputs/4wd_camera_robot_bom.csv` | BOM grouped by value, with `LCSC`, `LCSC status` (ok = checked, check = proposed) and `MPN / note`. Last refreshed 8 December 2026: it misses J24 and the bulk capacitors C13–C16 |
+| `production/` | JLCPCB files from the Fabrication Toolkit plugin (9 December 2026): Gerber zip, `bom.csv`, `positions.csv`, `designators.csv`, `netlist.ipc`; `bom_cms.csv` / `bom_tht.csv` split SMD and through-hole. Settings in `fabrication-toolkit-options.json` |
+| `svg/` | SVG exports of board layers (Edge.Cuts, courtyards, F.Cu) and LightBurn parts (caster, N20 bracket) |
+| `adapter_c3_supermini/` | ESP32-C3 SuperMini plug-in adapter for the U1 sockets. See its [README](adapter_c3_supermini/README.md) |
+| `adapter_sr04_riser/`, `adapter_vl53l0x_riser/` | Risers that lift the HC-SR04P or the VL53L0X above the OLED eyes. See their READMEs ([SR04](adapter_sr04_riser/README.md), [VL53L0X](adapter_vl53l0x_riser/README.md)) |
 | `outputs/4wd_camera_robot.net` | Netlist |
 | `outputs/erc.rpt`, `outputs/drc.rpt` | Check reports |
-| `outputs/renders/` | 3D renders: `routed_top.png`, `routed_bottom.png`, module and charge-port views |
+| `outputs/renders/` | 3D renders (refreshed 10 December 2026): `routed_top.png`, `routed_bottom.png`, `render_top.png`, `render_bottom.png`, `render_iso.png`; `front_modules.png` and `j18_charge_port.png` are older views |
 | `scripts/` | Python scripts that generated the first schematic and board, plus helpers (see below) |
 
 ## What is on the board (v1)
@@ -23,41 +27,48 @@ overview is [../README.md](../README.md).
 | Function | Parts |
 |---|---|
 | Brain | ESP32-CAM (U1) on two 1 × 8 sockets, camera at the front |
-| USB and programming | USB-C data port J3 (rear) → USBLC6-2SC6 (U2) → CH340C (U5); BOOT button SW1 on IO0. No EN pin on the ESP32-CAM header, so no reset or auto-boot: flashing needs a power cycle |
+| USB and programming | USB-C data port J4 (rear) → USBLC6-2SC6 (U2) → CH340C (U5); BOOT button SW1 on IO0. No EN pin on the ESP32-CAM header, so no reset or auto-boot: flashing needs a power cycle |
 | Charging | Second USB-C J2 (charge only); each port feeds the TP4056 (U3) through its own B5819W; red CHG / green FULL LEDs |
-| Battery | 1 × 18650 holder BT1 (bottom) or LiPo on J1 (JST-PH); DW01A (U4) + 2 × AO3400A protection |
+| Battery | 1 × 18650 holder BT1, LiPo on J1 (JST-PH) or wires on the 2-pin screw terminal J3 (Phoenix MPT 2.54 mm, added 10 December 2026); DW01A (U4) + 2 × AO3400A protection |
+| Bulk capacitors | On VSYS, one per top corner, fit one of each pair: C13/C14 4700 µF 16 V (D16 × 20 mm, LCSC C47896) or C15/C16 10000 µF 16 V (D16 × 35 mm, C240406), 7.5 mm pitch. The pairs share holes. C12 470 µF stays |
 | Power switching | Soft power button SW2 or slide switch SW3 (fit one); AO3401A P-FETs for reverse block, load sharing and the main switch; power hold from the XL9535 |
 | 3.3 V | TPS63001 buck-boost (U6, VSON-10) with 1.5 µH L1 |
-| Motors | 4 × N20 on brackets M3–M6; 4 × L9110S drivers (U14, U15, U17, U18); motor pads J5, J6, J10, J11. The 3D view shows 43 mm mecanum wheels (top rollers form an X seen from above: FL and RR hand A, FR and RL hand B); `scripts/set_mecanum.py plain` switches back to the plain wheels, `scripts/make_mecanum_wrl.py` rebuilds the models. Renders: `outputs/renders/render_mecanum_top.png`, `render_mecanum_iso.png` |
-| PWM | PCA9685 (U8, 0x40): channels 0–7 drive the motors, 8–15 go to the PWM header J4 |
+| Motors | 4 × N20 on brackets M3–M6; 4 × L9110S drivers (U14, U15, U17, U18); motor pads J6, J8, J15, J17 next to the drivers, each with a parallel 2-pin pad near its motor (J7, J9, J16, J18).* The 3D view shows 43 mm mecanum wheels (top rollers form an X seen from above: FL and RR hand A, FR and RL hand B); `scripts/set_mecanum.py plain` switches back to the plain wheels, `scripts/make_mecanum_wrl.py` rebuilds the models. Renders: `outputs/renders/render_mecanum_top.png`, `render_mecanum_iso.png` |
+| PWM | PCA9685 (U8, 0x40): channels 0–7 drive the motors, 8–15 go to the PWM header J5 |
 | I/O expander | XL9535 (U13, 0x20): bumpers, user buttons, IMU interrupt, power sense and hold, ToF XSHUT; interrupt to IO13 |
 | ADC | ADS7830 (U7, 0x48): CH5 light sensor, CH6 battery voltage, CH7 system voltage, CH0–CH4 free |
 | Light sensor | GL5528 LDR (R78) from 3V3 to CH5 with a 10k pull-down (R79) and 100 nF filter (C47). The ADS7830 uses its internal 2.5 V reference, so readings clip in bright light. R78 sits at (151.5, 56.5), with R79 and C47 just below it; the AIN5 track runs to U7 pin 6 |
 | LED rings | 4 rings of 8 × 3 mm LEDs, each driven by its own PCF8574AM (U9–U12, 0x38–0x3B), 330 Ω per LED; LED → chip/pin map in [../docs/ring_channels.csv](../docs/ring_channels.csv) |
 | NeoPixels | 8 × XL-5050RGBC-2812B: one at each ring centre on top, one under it on the bottom; data from IO12 |
-| Displays | 2 × 0.96" OLED (J7 left, J8 right, both 0x3C) behind a PCA9546A I²C switch (U16, 0x71). J17 and J18 are spare vertical 1x4 sockets wired in parallel with J7 and J8, for mounting an OLED flat; fit one socket per side. They sit just in front of J7 and J8 and are routed to them; the VSYS track now runs in front of them. Their courtyards overlap J7 and J8 on purpose (fit one socket per side). |
-| Sensors | 1 × VL53L0X time-of-flight on a right-angle socket at the front edge (J14, 0x29); GY-521 / MPU-6050 IMU (J9, 0x68); 4 × bumper micro switches (SW6–SW9) |
+| Displays | 2 × 0.96" OLED (J10 left, J11 right, both 0x3C) behind a PCA9546A I²C switch (U16, 0x71). J13 and J14 are vertical 1x4 sockets wired in parallel with J10 and J11, for mounting an OLED flat; fit one socket per side (their courtyards overlap on purpose) |
+| Sensors | Front distance sensor, fit one: VL53L0X time-of-flight on a right-angle socket (J23, 0x29, XSHUT on XL9535 P11) or HC-SR04P 3.3 V ultrasonic on a 1x4 socket (J24: TRIG from XL9535 P05, ECHO to ESP32-CAM IO4). Either can sit higher on a riser (see Files). GY-521 / MPU-6050 IMU (J12, 0x68); 4 × bumper micro switches (SW6–SW9) |
 | User I/O | USER1/USER2 buttons (SW4, SW5), buzzer BZ1 on IO2 |
-| Servos | 2 × SG90 in through-board cut-outs M1, M2; headers J12 (M1, PCA9685 ch 14) and J13 (M2, ch 15), spare headers J15 (ch 12) and J16 (ch 13); all also on J4; servo + is VSYS |
+| Servos | 2 × SG90 in through-board cut-outs M1, M2; headers J20 (M1, PCA9685 ch 14) and J19 (M2, ch 15), spare headers J21 (ch 12) and J22 (ch 13); all also on J5; servo + is VSYS |
+| Mounting | One M3 hole H1 near the centre; ball caster CST1 on two M3 standoffs at the front |
+| Logo and QR code | WORKSHOP DIY logo on the front (gold: copper with the mask open). QR code G1 on the bottom silkscreen, about (114–126, 99–111) mm, reading from below: it opens https://github.com/abourdim/4wd_camera_robot. A second copy, G2, goes on the top silkscreen (parked to the right of the board until placed). Every add-on board carries the same QR code on its back |
+
+\* The board values of the far motor pads J7, J9, J16 and J18 all read "Motor FR"; go by the reference.
 
 ESP32-CAM pins: IO14 SDA, IO15 SCL, IO13 XL9535 interrupt, IO12 NeoPixel data, IO2 buzzer, IO0 boot,
-U0R/U0T to the CH340C. IO4 (flash LED) and IO16 (PSRAM) are left alone.
+IO4 HC-SR04P ECHO (shared with the module's flash LED, which glows with each echo pulse), U0R/U0T to the
+CH340C. IO16 (PSRAM) is left alone.
 
-## Check results
+## Check results (10 December 2026)
 
-- **ERC (8 December 2026): 0 violations.** One error is excluded on purpose: U1 pin 16 (`GND_3`) reaches GND
-  only through solder jumper **JP1**, which is open by default, so ERC sees an undriven power pin. The exclusion
-  and its comment are stored in `4wd_camera_robot.kicad_pro`.
-- **DRC (8 December 2026, after adding the flat-mount OLED sockets J17/J18):
-  2 errors, 0 schematic parity issues, 0 unconnected items** (light sensor and servo headers routed; J17/J18 routed to J7/J8). The 2 errors are the
-  J7/J17 and J8/J18 courtyard overlaps, accepted: only one socket per side is fitted.
-- **220 warnings**, all cosmetic: 33 silkscreen past the board edge (the edge-mounted parts' own outlines),
-  119 silkscreen overlaps and 55 silkscreen over copper (about 125 of them are the J7/J8 and
-  J17/J18 outlines on top of each other), 12 text-height warnings (the 0.5 mm NO/NC/COM labels on SW6–SW9) and one
-  footprint-library note (H1).
-- **Re-annotation (8 December 2026):** the schematic was re-annotated and the board follows it: VL53L0X J12 → J14,
-  servo headers J13/J14 → J12/J13, SG90 cut-outs M5/M6 → M1/M2. The board-only N20 motor footprints moved from
-  M1–M4 to M3–M6 (FL, FR, RL, RR) to stay unique.
+- **ERC: 0 violations.** One error is excluded on purpose: U1 pin 16 (`GND_3`) reaches GND only through
+  solder jumper **JP1**, which is open by default, so ERC sees an undriven power pin. The exclusion and its
+  comment are stored in `4wd_camera_robot.kicad_pro`.
+- **DRC: 5 errors, 0 unconnected items, 0 schematic parity issues.** The 5 errors are courtyard overlaps
+  between either/or footprints, accepted: J10/J13 and J11/J14 (OLED upright or flat), J23/J24 (VL53L0X or
+  HC-SR04P), C13/C16 and C14/C15 (4700 µF or 10000 µF).
+- **Warnings, all accepted:** silkscreen past the board edge (the 16 mm capacitor outlines and the edge-mounted
+  parts) and silkscreen overlaps (KiCad caps each list at 199), 35 silkscreen over copper, 4 co-located holes
+  (the either/or capacitors share holes) and one footprint-library note (H1).
+- **Re-annotation (8, 9 and 10 December 2026):** the schematic was re-annotated and the board follows it.
+  On 10 December the new screw terminal took J3, so every connector from the USB-C port up moved one number
+  (USB-C J3 → J4, … VL53L0X J22 → J23, HC-SR04P J23 → J24). Board text labels were renamed to match (J10 OLED,
+  J11 OLED, J12 IMU, J23 TOF, J19 M2, J20 M1, …), and so were the riser labels (J23 / J24 -> 52 mm). The N20
+  motor footprints are board-only, M3–M6 (FL, FR, RL, RR).
 
 ## Routing
 
@@ -65,8 +76,13 @@ U0R/U0T to the CH340C. IO4 (flash LED) and IO16 (PSRAM) are left alone.
   default 0.25 mm; clearance 0.2 mm; vias 0.6 mm / 0.3 mm drill. Board minimums 0.15 mm, copper to edge 0.5 mm.
 - **How (re-routed 7 December 2026 after the placement rework):** Freerouting 2.6 from the command line
   (20 passes, optimizer off), then a second Freerouting pass that routed GND as tracks instead of relying on the
-  pours, then a clearance-checked grid router for the last connections. 2714 track segments, 320 vias.
-- **Chassis outline (7 December 2026):** Edge.Cuts imported from `chassis10.svg`. The bumper switches SW6–SW9
+  pours, then a clearance-checked grid router for the last connections. Later additions (J24, the bulk
+capacitors, VSYS at 0.6 mm to C15/C16) were routed on top. The screw terminal J3 (10 December 2026): its
+  BAT- pad runs 0.8 mm on F.Cu to the BAT- via near U4; its BAT_RAW pad reaches BT1 pin 1 at 0.8 mm through
+  6 vias, because it has to cross the busy middle of the board. BUMP_RL was moved off J3's pad, round its right side.
+- **Wire slot above J3 (10 December 2026):** the B.Cu SDA, +3V3 and BUMP_FL runs that crossed the new Edge.Cuts
+  slot at (142.5–147.7, 81.8–84.5) were re-routed round it, keeping 0.5 mm from the edge.
+- **Chassis outline (7 December 2026):** Edge.Cuts imported from `chassis/chassis10.svg` (repo root). The bumper switches SW6–SW9
   sit on the four corner ears; SW6–SW9, C20/C21 and J2 were moved by hand to fit. BUMP_FL/FR/RL/RR run down the
   middle of each ear's 4 mm arm; USB_DM's bottom run was lifted above the rear-right notch. Ball caster CST1
   (W420 rhomboid on 2 × M3 × 6.5 mm standoffs) sits on the two chassis holes 40 mm apart at the front.
@@ -74,19 +90,18 @@ U0R/U0T to the CH340C. IO4 (flash LED) and IO16 (PSRAM) are left alone.
   divider) moved up 0.7 mm to clear L1's courtyard.
 - **U6 switch nodes:** hand-routed and locked. U6 pin 4 → L1 upper pad, pin 2 → L1 lower pad, 0.35 mm neck off the
   0.5 mm-pitch pins, then 0.8 mm.
-- **USB-C VBUS (Net-(D1-A), J3 A4/B9 and A9/B4):** 0.4 mm, necking to 0.3 mm at the J3 pads, the widest that fits
-  between the connector pins. Vias stay outside the pads and clear of J3's plastic pegs. Fine for charging
+- **USB-C VBUS (Net-(D1-A), J4 A4/B9 and A9/B4):** 0.4 mm, necking to 0.3 mm at the J4 pads, the widest that fits
+  between the connector pins. Vias stay outside the pads and clear of J4's plastic pegs. Fine for charging
   current up to about 1.5 A.
 - **BAT+:** the Q2/R7 end reaches the rest of BAT+ the long way round L1: 24.8 mm at 0.8 mm with 6 vias.
 - **Board edge:** no copper within 0.5 mm of Edge.Cuts. Tracks Freerouting put closer were removed and re-routed
   inside a temporary keep-out.
 - **GND:** pours on F.Cu and B.Cu plus GND tracks. Five GND pads where the pour could not fit 2 thermal spokes
-  are set to a solid connection: J4 pin 10, J14 pin 2, R26 pin 2, SW6 pin 3, SW9 pin 3, U8 pin 14.
+  are set to a solid connection: J5 pin 10, J15 pin 2, R26 pin 2, SW6 pin 3, SW9 pin 3, U8 pin 14.
 - **Antenna:** copper keep-out on both layers under the ESP32-CAM antenna, plus a board cut-out there.
 - **Check by eye:** a few short necks remain where Freerouting narrowed a track to reach a fine-pitch pad
   (six default-class segments at 0.15–0.19 mm, short 3V3/VSYS stubs at 0.24 mm). Look at BAT+ around L1 and at
-  the J3 VBUS necks before ordering.
-- **Renders** in `outputs/renders/` show the old routing and still need regenerating.
+  the J4 VBUS necks before ordering.
 
 ### Ring LED colours
 
@@ -135,6 +150,13 @@ Each ring is driven by one PCF8574AM, output low = LED on. The LED-to-bit assign
 | LED | D28 | D29 | D30 | D34 | D35 | D36 | D40 | D41 |
 | angle | 211° | 166° | 121° | 301° | 31° | 256° | 76° | 346° |
 
+## Silkscreen labels
+
+Every reference on the main board and on the add-on boards is 0.6 mm (0.1 mm line), placed centred beside its
+part, clear of pads and other silkscreen (10 December 2026). Four have no clean spot and keep their place: C2,
+SW7, and C13/C14 (which sit on top of C16/C15). Pin labels on the add-on boards are 0.6 mm too, lined up
+0.25 mm from their connector outline; the boards' minimum text height is set to 0.6 mm.
+
 ## Hand-solder footprints
 
 - **Passives and LEDs:** 0805 `_HandSolder`.
@@ -163,15 +185,19 @@ Each ring is driven by one PCF8574AM, output low = LED on. The LED-to-bit assign
    on the prototype.
 9. **Decoupling:** 14 capacitors sit about 2 mm from their supply pins; C2 at the TP4056 stays at 5 mm (no room).
    The TP4056 exposed pad has 6 GND vias for heat.
-10. **Two USB-C ports at the rear:** J3 for data and programming, J2 for charging only. Each feeds the charger
+10. **Two USB-C ports at the rear:** J4 for data and programming, J2 for charging only. Each feeds the charger
     through its own Schottky, so two sources never back-feed.
 
 ## Open items
 
-- **No mounting holes** on the v1 board yet.
-- **BOM** (`outputs/4wd_camera_robot_bom.csv`) and the schematic PDF need regenerating for v1.
+- **Mounting holes:** only H1 (centre) so far; the chassis holes are in the LightBurn file
+  (`../chassis/chassis.lbrn2`).
+- **BOM:** `outputs/4wd_camera_robot_bom.csv` misses J24 and C13–C16; `production/bom.csv` is current.
+  The schematic PDF was regenerated on 10 December 2026.
+- **Risers:** both riser boards are placed but not routed.
+- **Motor pad values:** J7, J9, J16, J18 all read "Motor FR" on the board.
 - **IMU orientation:** the socket is the v8 footprint (module standing up); the spec had it lying flat.
-- **Courtyard overlaps** J7/D8 and J8/D23 are accepted; check the OLED modules clear D8/D23 when fitted.
+- **Ring LEDs near the OLED sockets:** check the OLED modules clear the nearest ring LEDs when fitted.
 - **LCSC numbers** still marked `check` in the BOM.
 
 ## Scripts (`scripts/`)

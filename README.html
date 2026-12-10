@@ -3,21 +3,29 @@ h1,h2,h3{line-height:1.25}h2{border-bottom:1px solid #ddd;padding-bottom:.2em;ma
 table{border-collapse:collapse;margin:.6em 0}td,th{border:1px solid #ccc;padding:.3em .6em;vertical-align:top}th{background:#f1efe8;text-align:left}
 code{background:#f1efe8;padding:0 .25em;border-radius:3px}pre{background:#f1efe8;padding:.7em;overflow:auto;border-radius:6px}pre code{background:none;padding:0}
 a{color:#185fa5}img{max-width:100%}footer{margin-top:3em;font-size:.8em;color:#888}</style></head><body><h1 id="4wd-camera-robot-4wd_camera_robot">4WD camera robot (4wd_camera_robot)</h1>
-<p>A four-wheel-drive robot built around an ESP32-CAM: one 2-layer board (84 × 130 mm) carries the
-battery, charger, power switch, four motor drivers, four LED rings with NeoPixels, two OLED eyes, a
-time-of-flight distance sensor, an IMU, bumpers and buttons. Designed in KiCad 9, parts chosen for hand
+<p>A four-wheel-drive robot built around an ESP32-CAM: one 2-layer board (the chassis outline, about
+135 × 152 mm with its corner ears) carries the battery, charger, power switch, four motor drivers, four LED
+rings with NeoPixels, two OLED eyes, a time-of-flight or ultrasonic distance sensor, an IMU, bumpers and
+buttons. Designed in KiCad 9, parts chosen for hand
 soldering.</p>
-<h2 id="status-v1-6-december-2026">Status: v1 (6 December 2026)</h2>
+<h2 id="status-v1-checked-10-december-2026">Status: v1 (checked 10 December 2026)</h2>
 <ul>
 <li>Schematic done: <strong>ERC 0</strong> (one intended error excluded: U1 pin 16 goes to GND through solder jumper JP1,
   open by default).</li>
-<li>Board placed and <strong>fully routed</strong> (re-routed 7 December 2026 after the placement rework, JP1 added the same
-  day, chassis outline from <code>chassis10.svg</code> the same day): DRC shows 0 errors, 0 unconnected items and 0 schematic parity issues; the rest are silkscreen and text
-  warnings.</li>
+<li>Board placed and <strong>fully routed</strong> (re-routed 7 December 2026 after the placement rework; chassis outline
+  from <a href="chassis/chassis10.svg"><code>chassis/chassis10.svg</code></a>): DRC shows <strong>0 unconnected items and 0 schematic
+  parity issues</strong>. Its 5 errors are intended courtyard overlaps between either/or footprints (fit one of
+  each pair); the warnings are silkscreen, four shared holes of the either/or capacitors, and one library note.</li>
+<li>Added 9 December 2026: an <strong>HC-SR04P ultrasonic header J24</strong> (either/or with the VL53L0X J23), <strong>bulk
+  capacitors on VSYS</strong> (4700 µF C13/C14 or 10000 µF C15/C16, one per top corner), board labels renamed to
+  the current references, and JLCPCB files in <code>kicad/production/</code>.</li>
+<li><strong>Add-on boards</strong> in <code>kicad/</code>: an ESP32-C3 SuperMini adapter for the U1 sockets, and two risers that lift
+  the HC-SR04P or the VL53L0X above the OLED eyes (the risers are not routed yet).</li>
 <li>v1 changes from the spec draft 0.26: the front sensor bar is gone (no floor IR sensors, one VL53L0X instead
   of three, no Qwiic socket), the LED rings use 4 × PCF8574AM, the I/O expander is an XL9535, the OLED
   I²C switch moved to 0x71, and the auto-boot transistor was removed.</li>
-<li>Still open: mounting holes, BOM and schematic PDF refresh for v1, IMU orientation. See
+<li>Still open: more mounting holes, <code>kicad/outputs/</code> BOM refresh (<code>kicad/production/bom.csv</code> is current),
+  IMU orientation, routing the two risers. See
   <a href="kicad/README.html#open-items">kicad/README.md</a>.</li>
 <li>To make the design ready to sell (firmware, testing, guides, license, buyer package, a cheaper Lite version):
   see <a href="docs/todo.html">docs/todo.md</a> and <a href="docs/enhancements.html">docs/enhancements.md</a>.</li>
@@ -52,8 +60,32 @@ soldering.</p>
 <td>Spec (<a href="docs/4wd_camera_robot_spec.html">4wd_camera_robot_spec.html</a>), <a href="docs/todo.html">to do before selling</a>, <a href="docs/enhancements.html">enhancements</a>, <a href="docs/battery_2cell_study.html">two-cell battery study</a>, hardware explainers, design-session export, LED ring channel map</td>
 </tr>
 <tr>
+<td><code>kicad/adapter_c3_supermini/</code></td>
+<td>ESP32-C3 SuperMini plug-in adapter board</td>
+</tr>
+<tr>
+<td><code>kicad/adapter_sr04_riser/</code>, <code>kicad/adapter_vl53l0x_riser/</code></td>
+<td>Riser boards that lift the HC-SR04P and the VL53L0X above the OLEDs</td>
+</tr>
+<tr>
+<td><code>kicad/production/</code></td>
+<td>Fabrication Toolkit output for JLCPCB (gerber zip, BOM, positions)</td>
+</tr>
+<tr>
+<td><code>kicad/svg/</code></td>
+<td>SVG exports of board layers and LightBurn parts</td>
+</tr>
+<tr>
+<td><code>chassis/</code></td>
+<td>Laser-cut chassis: LightBurn file <code>chassis.lbrn2</code> and the outline iterations <code>chassis*.svg</code> (<code>chassis27.svg</code> is the latest)</td>
+</tr>
+<tr>
+<td><code>chassis/holes/</code></td>
+<td>Hole and cut-out templates (3.6 mm, 7 mm, 25 × 50 mm, M3 pairs)</td>
+</tr>
+<tr>
 <td><code>archive/</code></td>
-<td>Old zip snapshots of the KiCad folder (not tracked by git)</td>
+<td>Old snapshots and leftovers: zip snapshots, the 6 Dec <code>v1/</code> copy, KiCad 5 <code>.pro</code> (not tracked by git)</td>
 </tr>
 </tbody>
 </table>

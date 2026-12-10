@@ -1,6 +1,10 @@
-ERC report (2026-12-08T17:34:29+0100, Encoding UTF8)
-Report includes: Errors, Warnings
+ERC report (2026-12-10T04:27:49+0100, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
 
 ***** Sheet /
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error (excluded)
+    @(63,50 mm, 53,34 mm): Symbol U1 Pin 16 [GND_3, Power input, Line]
+    U1 pin 16 reaches GND only through solder jumper JP1 (open by default)
 
- ** ERC messages: 0  Errors 0  Warnings 0
+ ** ERC messages: 1  Errors 1  Warnings 0

@@ -6,7 +6,7 @@ a{color:#185fa5}img{max-width:100%}footer{margin-top:3em;font-size:.8em;color:#8
 <p>What the 4WD camera robot design still needs before it is attractive to buyers of the design files
 (digital download on Etsy, Gumroad or similar). Started 7 December 2026, for the <code>route-v1</code> board
 (placement rework, VL53L0X, re-routed). Details and reasons for the ideas: <a href="enhancements.html">enhancements.md</a>.</p>
-<p>☐ = open · ☑ = done</p>
+<p>☐ = open · ◐ = started · ☑ = done</p>
 <h2 id="1-must-have">1. Must have</h2>
 <p>Without these, few people will buy.</p>
 <table>
@@ -40,20 +40,20 @@ a{color:#185fa5}img{max-width:100%}footer{margin-top:3em;font-size:.8em;color:#8
 <tr>
 <td>☐</td>
 <td><strong>Mounting holes</strong></td>
-<td>The board has one M3 hole (H1, centre). Buyers need corner holes to fix it to a chassis or lid.</td>
+<td>The board has one M3 hole (H1, centre) plus the caster standoffs. Buyers need more holes to fix it to a chassis or lid; the laser-cut chassis in <code>chassis/</code> has its own hole pattern to match.</td>
 <td>Open item in <a href="../kicad/README.html#open-items">kicad/README.md</a>.</td>
 </tr>
 <tr>
 <td>☐</td>
-<td><strong>BOM and schematic PDF for v1</strong></td>
-<td>Both files in <code>kicad/outputs/</code> are out of date; some LCSC numbers are still marked <code>check</code>.</td>
+<td><strong>BOM for v1</strong></td>
+<td>The schematic PDF was regenerated on 10 December 2026. <code>kicad/outputs/4wd_camera_robot_bom.csv</code> still misses J24 and C13–C16 (<code>kicad/production/bom.csv</code> is current); some LCSC numbers are still marked <code>check</code>.</td>
 <td></td>
 </tr>
 <tr>
 <td>☐</td>
-<td><strong>JLCPCB production files and order guide</strong></td>
+<td><strong>Order guide and cost</strong></td>
 <td>Buyers need Gerbers, BOM and positions ready to upload, and the cost per robot.</td>
-<td>Already done on the older <code>v1-one-board</code> branch (<code>docs/order_and_cost.html</code>, <code>kicad/production/</code>); redo for this board.</td>
+<td>Production files for this board are in <code>kicad/production/</code> (Fabrication Toolkit, 9 December 2026). Still to write: the order guide and cost (the older <code>v1-one-board</code> branch had <code>docs/order_and_cost.html</code>).</td>
 </tr>
 <tr>
 <td>☐</td>
@@ -114,9 +114,9 @@ a{color:#185fa5}img{max-width:100%}footer{margin-top:3em;font-size:.8em;color:#8
 <td>Soldering order, photo per step, first power-on checks (rail voltages before plugging in modules), flashing (hold BOOT while switching on).</td>
 </tr>
 <tr>
-<td>☐</td>
+<td>◐</td>
 <td><strong>Chassis or mounting</strong></td>
-<td>3D-printable chassis or motor brackets (STL/STEP), or a named commercial chassis that fits.</td>
+<td>Laser-cut chassis in progress: <code>chassis/chassis.lbrn2</code> and the outline iterations <code>chassis/chassis*.svg</code>. Still to add: a cut guide, material and thickness, and an STL/STEP option.</td>
 </tr>
 <tr>
 <td>☐</td>

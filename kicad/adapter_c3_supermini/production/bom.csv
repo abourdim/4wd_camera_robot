@@ -1,0 +1,6 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+J1,PinHeader_1x08_P2.54mm_Vertical,1,ESP32-CAM pins 1-8,C492407
+J2,PinSocket_1x08_P2.54mm_Vertical,1,SuperMini 5V..GPIO0,C27438
+J3,PinHeader_1x08_P2.54mm_Vertical,1,ESP32-CAM pins 9-16,C492407
+J4,PinSocket_1x08_P2.54mm_Vertical,1,SuperMini GPIO5..21,C27438
+JP1,SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm,1,3V3 link,"PCB solder jumper, bridged"

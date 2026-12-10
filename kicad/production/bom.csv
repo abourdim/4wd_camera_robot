@@ -1,0 +1,74 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+BT1,BatteryHolder_18650_1x_THT,1,18650,C5339083
+BZ1,Buzzer_TDK_PS1240P02BT_D12.2mm_H6.5mm,1,PS1240P02BT,C76871
+"C1, C2, C3, C31, C33, C38, C42, C44, C8",0805,9,10µF,C386085
+"C10, C11",0805,2,22µF,C45783
+C12,CP_Elec_6.3x7.7_HandSolder,1,470µF,C335982
+"C13, C14",CP_Radial_D16.0mm_P7.50mm,2,4700µF,C47896
+"C15, C16",CP_Radial_D16.0mm_P7.50mm,2,10000µF,C240406
+"C17, C18, C19, C20, C21, C22, C23, C24, C25, C26, C27, C29, C30, C32, C34, C35, C36, C37, C39, C4, C40, C41, C43, C45, C46, C47, C48, C49, C5, C50, C51, C6, C7, C9",0805,34,100nF,C314285
+C28,0805,1,1µF,C344178
+"D1, D2, D7",D_SOD-123_HandSolder,3,B5819W,C8598
+"D10, D12, D13, D14, D19, D34, D36, D37, D39, D41, D42, D9",LED_D3.0mm,12,XL-302SYGD yel-green,C2895478
+"D11, D15, D16, D17, D18, D20, D21, D22, D23, D35, D38, D40, D43, D8",LED_D3.0mm,14,XL-302UYD yellow,C2895472
+"D24, D25, D26, D27, D44, D45, D46, D47",led_tx1812cxa_5050_hand_soldering,8,XL-5050RGBC-2812B,C2843785
+"D28, D29, D30, D31, D32, D33",LED_D3.0mm,6,XL-302SURD red,C2895470
+"D3, D4",D_SOD-123_HandSolder,2,1N4148W,C81598
+D5,0805,1,red CHG,C7496834
+D6,0805,1,green FULL,C7496832
+J1,JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,1,LiPo JST-PH,C173752
+J10,PinSocket_1x04_P2.54mm_Horizontal,1,OLED R 0x3C (ch 1),C54876733
+J11,GY-521_MPU6050_PinSocket_1x08_Vertical,1,GY-521 IMU,C42431840
+J12,PinSocket_1x04_P2.54mm_Vertical,1,OLED L flat (alt J7),C2718488
+J13,PinSocket_1x04_P2.54mm_Vertical,1,OLED R flat (alt J8),C2718488
+J14,PinHeader_1x02_P2.54mm_Vertical,1,Motor RL,"pads only: motor wires soldered next to the driver (or MX128 C5188442 terminal, in stock)"
+"J15, J17, J6, J7, J8",PinHeader_1x02_P2.54mm_Vertical,5,Motor FR,"pads only: motor wires soldered next to the driver (or MX128 C5188442 terminal, in stock)"
+J16,PinHeader_1x02_P2.54mm_Vertical,1,Motor RR,"pads only: motor wires soldered next to the driver (or MX128 C5188442 terminal, in stock)"
+J18,PinHeader_1x03_P2.54mm_Vertical,1,Servo M2,C2337
+J19,PinHeader_1x03_P2.54mm_Vertical,1,Servo M1,C2337
+J2,USB_C_Receptacle_HRO_TYPE-C-31-M-17_HandSolder,1,USB-C charge,C283540
+J20,PinHeader_1x03_P2.54mm_Vertical,1,Servo 3,C2337
+J21,PinHeader_1x03_P2.54mm_Vertical,1,Servo 4,C2337
+J22,PinSocket_1x06_P2.54mm_Horizontal,1,VL53L0X,C54876735
+J23,PinSocket_1x04_P2.54mm_Vertical,1,HC-SR04P 3V3 ultrasonic,1x4 2.54 mm female header; 3.3 V HC-SR04P/RCWL-9610 module bought separately
+J3,USB_C_Receptacle_HRO_TYPE-C-31-M-12_HandSolder,1,USB-C,C165948
+J4,PinHeader_1x10_P2.54mm_Vertical,1,PWM 8-15,C2337
+J5,PinHeader_1x02_P2.54mm_Vertical,1,Motor FL,"pads only: motor wires soldered next to the driver (or MX128 C5188442 terminal, in stock)"
+J9,PinSocket_1x04_P2.54mm_Horizontal,1,OLED L 0x3C (ch 0),C54876733
+L1,L_Changjiang_FXL0630,1,1.5µH,C167217
+"M1, M2",SG90_Mount_NoHeader,2,SG90,"SG90 servo, bought separately"
+"Q1, Q2, Q6",SOT-23_Handsoldering,3,AO3401A,C15127
+"Q3, Q4, Q5",SOT-23_Handsoldering,3,AO3400A,C20917
+"R1, R12, R15, R2",0805,4,5.1k,C27834
+"R10, R19, R23",0805,3,100k,C149504
+"R11, R13, R16, R25, R26, R27, R28, R29, R30, R31, R32, R33, R34, R35, R36, R37, R38, R39, R40, R5, R57, R6, R79",0805,23,10k,C2930231
+R14,0805,1,33 Ω,C17634
+"R17, R7",0805,2,470k,C17709
+R18,0805,1,1.2k,C17379
+"R20, R22, R8, R9",0805,4,1k,C95781
+R21,0805,1,100 Ω,C17408
+R24,0805,1,0 Ω,C17477
+"R3, R4, R53, R54, R55, R56",0805,6,4.7k,C17673
+"R41, R42, R43, R44, R45, R46, R47, R48, R49, R50, R51, R52, R58, R59, R60, R61, R62, R63, R64, R65, R66, R67, R68, R69, R70, R71, R72, R73, R74, R75, R76, R77",0805,32,330 Ω,C17630
+R78,R_LDR_5.1x4.3mm_P3.4mm_Vertical,1,GL5528,C10081
+SW1,SW_SPST_Omron_B3FS-100xP_HandSolder,1,BOOT,C412375
+SW2,SW_PUSH-12mm_Wuerth-430476085716,1,POWER 12x12,C17702627
+SW3,SK12D07VG4,1,SK12D07VG4,C393937
+SW4,SW_SPST_Omron_B3FS-100xP_HandSolder,1,USER1,C412375
+SW5,SW_SPST_Omron_B3FS-100xP_HandSolder,1,USER2,C412375
+SW6,SW_ROCPU_DS037-01C_THT_Horizontal,1,bumper FL,C19191548
+SW7,SW_ROCPU_DS037-01C_THT_Horizontal,1,bumper FR,C19191548
+SW8,SW_ROCPU_DS037-01C_THT_Horizontal,1,bumper RL,C19191548
+SW9,SW_ROCPU_DS037-01C_THT_Horizontal,1,bumper RR,C19191548
+U1,ESP32-CAM,1,ESP32-CAM,"AI-Thinker ESP32-CAM module + OV2640, on 2 x 8-pin female headers (buy separately)"
+"U10, U11, U12, U9",SOIC-16_3.9x9.9mm_P1.27mm_HandSolder,4,PCF8574AM,C5310793
+U13,TSSOP-24_4.4x7.8mm_P0.65mm_HandSolder,1,XL9535,C561273
+"U14, U15, U17, U18",so-8_HandSolder,4,L9110S,C19272815
+U16,TSSOP-16_4.4x5mm_P0.65mm_HandSolder,1,PCA9546APW,C149507
+U2,SOT-23-6_Handsoldering,1,USBLC6-2SC6,C7519
+U3,ESOP-8_EP_HandSolder,1,TP4056,C16581
+U4,SOT-23-6_Handsoldering,1,DW01A,C351410
+U5,SOIC-16_3.9x9.9mm_P1.27mm_HandSolder,1,CH340C,C84681
+U6,Texas_DRC0010J_ThermalVias_HandSolder,1,TPS63001,C28060
+U7,TSSOP-16_4.4x5mm_P0.65mm_HandSolder,1,ADS7830IPWR,C161747
+U8,TSSOP-28_4.4x9.7mm_P0.65mm_HandSolder,1,PCA9685PW,C2678753

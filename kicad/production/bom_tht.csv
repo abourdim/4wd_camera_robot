@@ -1,0 +1,31 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+BT1,BatteryHolder_18650_1x_THT,1,18650,C5339083
+BZ1,Buzzer_TDK_PS1240P02BT_D12.2mm_H6.5mm,1,PS1240P02BT,C76871
+"D10, D12, D13, D14, D19, D34, D36, D37, D39, D41, D42, D9",LED_D3.0mm,12,XL-302SYGD yel-green,C2895478
+"D11, D15, D16, D17, D18, D20, D21, D22, D23, D35, D38, D40, D43, D8",LED_D3.0mm,14,XL-302UYD yellow,C2895472
+"D28, D29, D30, D31, D32, D33",LED_D3.0mm,6,XL-302SURD red,C2895470
+J1,JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,1,LiPo JST-PH,C173752
+J10,PinHeader_1x02_P2.54mm_Vertical,1,Motor RL,"pads only: motor wires soldered next to the driver (or MX128 C5188442 terminal, in stock)"
+J11,PinHeader_1x02_P2.54mm_Vertical,1,Motor RR,"pads only: motor wires soldered next to the driver (or MX128 C5188442 terminal, in stock)"
+J12,PinHeader_1x03_P2.54mm_Vertical,1,Servo M1,C2337
+J13,PinHeader_1x03_P2.54mm_Vertical,1,Servo M2,C2337
+J14,PinSocket_1x06_P2.54mm_Horizontal,1,VL53L0X,C54876735
+J15,PinHeader_1x03_P2.54mm_Vertical,1,Servo 3,C2337
+J16,PinHeader_1x03_P2.54mm_Vertical,1,Servo 4,C2337
+J17,PinSocket_1x04_P2.54mm_Vertical,1,OLED L flat (alt J7),C2718488
+J18,PinSocket_1x04_P2.54mm_Vertical,1,OLED R flat (alt J8),C2718488
+J4,PinHeader_1x10_P2.54mm_Vertical,1,PWM 8-15,C2337
+J5,PinHeader_1x02_P2.54mm_Vertical,1,Motor FL,"pads only: motor wires soldered next to the driver (or MX128 C5188442 terminal, in stock)"
+J6,PinHeader_1x02_P2.54mm_Vertical,1,Motor FR,"pads only: motor wires soldered next to the driver (or MX128 C5188442 terminal, in stock)"
+J7,PinSocket_1x04_P2.54mm_Horizontal,1,OLED L 0x3C (ch 0),C54876733
+J8,PinSocket_1x04_P2.54mm_Horizontal,1,OLED R 0x3C (ch 1),C54876733
+J9,GY-521_MPU6050_PinSocket_1x08_Vertical,1,GY-521 IMU,C42431840
+"M1, M2",SG90_Mount_NoHeader,2,SG90,"SG90 servo, bought separately"
+R78,R_LDR_5.1x4.3mm_P3.4mm_Vertical,1,GL5528,C10081
+SW2,SW_PUSH-12mm_Wuerth-430476085716,1,POWER 12x12,C17702627
+SW3,SK12D07VG4,1,SK12D07VG4,C393937
+SW6,SW_ROCPU_DS037-01C_THT_Horizontal,1,bumper FL,C19191548
+SW7,SW_ROCPU_DS037-01C_THT_Horizontal,1,bumper FR,C19191548
+SW8,SW_ROCPU_DS037-01C_THT_Horizontal,1,bumper RL,C19191548
+SW9,SW_ROCPU_DS037-01C_THT_Horizontal,1,bumper RR,C19191548
+U1,ESP32-CAM,1,ESP32-CAM,"AI-Thinker ESP32-CAM module + OV2640, on 2 x 8-pin female headers (buy separately)"
