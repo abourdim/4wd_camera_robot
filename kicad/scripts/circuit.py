@@ -63,7 +63,7 @@ def C(val, a, b, grp, **kw):
 
 def FET(kind, d, g, s, grp, **kw):
     lib = 'Transistor_FET:AO3400A' if kind == 'N' else 'Transistor_FET:AO3401A'
-    lc = ('C20917', 'ok', 'AO3400A') if kind == 'N' else ('C15127', 'ok', 'AO3401A')
+    lc = ('C347475', 'ok', 'AO3400A') if kind == 'N' else ('C347476', 'ok', 'AO3401A')
     return P('Q?', lib, lib.split(':')[1], SOT23, lc, {'1': g, '2': s, '3': d}, grp, **kw)
 
 
@@ -106,7 +106,7 @@ P('J2', 'Connector:USB_C_Receptacle_USB2.0_16P', 'USB-C', NR + 'USB_C_Receptacle
   {'A1': 'GND', 'B1': 'GND', 'A12': 'GND', 'B12': 'GND', 'A4': 'VBUS_DATA', 'A9': 'VBUS_DATA', 'B4': 'VBUS_DATA', 'B9': 'VBUS_DATA',
    'A5': 'CC1', 'B5': 'CC2', 'A6': 'USB_DP', 'B6': 'USB_DP', 'A7': 'USB_DM', 'B7': 'USB_DM', 'S1': 'GND'}, 'usbc')
 R('5.1k', 'CC1', 'GND', 'usbc'); R('5.1k', 'CC2', 'GND', 'usbc')
-P('U3', 'Power_Protection:USBLC6-2SC6', 'USBLC6-2SC6', SOT236, ('C7519', 'ok', 'USBLC6-2SC6'),
+P('U3', 'Power_Protection:USBLC6-2SC6', 'USBLC6-2SC6', SOT236, ('C2827654', 'ok', 'USBLC6-2SC6'),
   {'1': 'USB_DP', '6': 'USB_DP', '3': 'USB_DM', '4': 'USB_DM', '2': 'GND', '5': 'VBUS_DATA'}, 'usbc')
 # each USB-C feeds the charger through its own Schottky, so two plugged-in sources never back-feed each other
 P('D?', 'Device:D_Schottky', 'B5819W', SOD123, ('C8598', 'ok', 'B5819W'), {'1': 'VBUS', '2': 'VBUS_DATA'}, 'usbc', note='USB-C data port')

@@ -501,6 +501,10 @@ overwrite that work. The scripts also still contain the Windows paths they were 
 <td>Placement and board checks</td>
 </tr>
 <tr>
+<td><code>lcsc_cart.py</code></td>
+<td>Build an LCSC cart for N hand-assembled robots: <code>docs/lcsc_cart_&lt;N&gt;_robots.csv</code> (what earlier LCSC orders in <code>00_inventory/csvs</code> don't cover), <code>_full.csv</code> (everything) and a formatted <a href="../docs/lcsc_cart_5_robots.html">HTML page</a>. Run <code>python kicad/scripts/lcsc_cart.py 5</code> from the repo root</td>
+</tr>
+<tr>
 <td><code>order_cost.py</code></td>
 <td>Fetch live JLCPCB/LCSC prices and write <a href="../docs/order_and_cost.html"><code>docs/order_and_cost.html</code></a> (costs for 5 to 100 boards). Reads <code>production/bom.csv</code> and the board; either/or alternatives are listed in <code>ALTERNATIVES</code> at the top. Run from the repo root after regenerating the production files</td>
 </tr>

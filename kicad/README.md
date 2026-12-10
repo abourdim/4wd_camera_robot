@@ -213,5 +213,6 @@ overwrite that work. The scripts also still contain the Windows paths they were 
 | `route.py`, `textfit.py`, `silk.py`, `silkclip.py` | Schematic wiring, text placement, silkscreen placement and clipping |
 | `fill_zones.py` | Refill the GND pours |
 | `review.py`, `analyze.py` | Placement and board checks |
+| `lcsc_cart.py` | Build an LCSC cart for N hand-assembled robots: `docs/lcsc_cart_<N>_robots.csv` (what earlier LCSC orders in `00_inventory/csvs` don't cover), `_full.csv` (everything) and a formatted [HTML page](../docs/lcsc_cart_5_robots.html). Run `python kicad/scripts/lcsc_cart.py 5` from the repo root |
 | `order_cost.py` | Fetch live JLCPCB/LCSC prices and write [`docs/order_and_cost.html`](../docs/order_and_cost.html) (costs for 5 to 100 boards). Reads `production/bom.csv` and the board; either/or alternatives are listed in `ALTERNATIVES` at the top. Run from the repo root after regenerating the production files |
 | `md2html.py` | Make the `.html` version of every Markdown doc. Run it after editing any `.md` file |

@@ -38,8 +38,8 @@ J5,PinHeader_1x10_P2.54mm_Vertical,1,PWM 8-15,C2337
 J6,PinHeader_1x02_P2.54mm_Vertical,1,Motor FL,"pads only: motor wires soldered next to the driver (or MX128 C5188442 terminal, in stock)"
 L1,L_Changjiang_FXL0630,1,1.5µH,C167217
 "M1, M2",SG90_Mount_NoHeader,2,SG90,"SG90 servo, bought separately"
-"Q1, Q2, Q6",SOT-23_Handsoldering,3,AO3401A,C15127
-"Q3, Q4, Q5",SOT-23_Handsoldering,3,AO3400A,C20917
+"Q1, Q2, Q6",SOT-23_Handsoldering,3,AO3401A,C347476
+"Q3, Q4, Q5",SOT-23_Handsoldering,3,AO3400A,C347475
 "R1, R12, R15, R2",0805,4,5.1k,C27834
 "R10, R19, R23",0805,3,100k,C149504
 "R11, R13, R16, R25, R26, R27, R28, R29, R30, R31, R32, R33, R34, R35, R36, R37, R38, R39, R40, R5, R57, R6, R79",0805,23,10k,C2930231
@@ -66,7 +66,7 @@ U1,ESP32-CAM,1,ESP32-CAM,"AI-Thinker ESP32-CAM module + OV2640, on 2 x 8-pin fem
 U13,TSSOP-24_4.4x7.8mm_P0.65mm_HandSolder,1,XL9535,C561273
 "U14, U15, U17, U18",so-8_HandSolder,4,L9110S,C19272815
 U16,TSSOP-16_4.4x5mm_P0.65mm_HandSolder,1,PCA9546APW,C149507
-U2,SOT-23-6_Handsoldering,1,USBLC6-2SC6,C7519
+U2,SOT-23-6_Handsoldering,1,USBLC6-2SC6,C2827654
 U3,ESOP-8_EP_HandSolder,1,TP4056,C16581
 U4,SOT-23-6_Handsoldering,1,DW01A,C351410
 U5,SOIC-16_3.9x9.9mm_P1.27mm_HandSolder,1,CH340C,C84681
