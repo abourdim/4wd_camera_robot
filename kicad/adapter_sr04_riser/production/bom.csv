@@ -1,6 +1,6 @@
 ﻿Designator,Footprint,Quantity,Value,LCSC Part #
 C1,0805,1,100nF,C314285
 D1,0805,1,red PWR,C7496834
-J1,PinHeader_1x04_P2.54mm_Horizontal,1,"to main J23 (right-angle pins, down)",
+J1,PinHeader_1x04_P2.54mm_Horizontal,1,"to main J24 (right-angle pins, down)",
 J2,PinSocket_1x04_P2.54mm_Horizontal,1,"HC-SR04P (right-angle socket, up)",
 R1,0805,1,1k,C95781
