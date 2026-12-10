@@ -1,16 +1,16 @@
 ** Drc report for 4wd_camera_robot.kicad_pcb **
-** Created on 2026-12-10T04:34:11+0100 **
+** Created on 2026-12-10T10:17:49+0100 **
 ** Report includes: Errors, Warnings, Exclusions **
 
-** Found 442 DRC violations **
+** Found 439 DRC violations **
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
     @(108,9600 mm, 34,9100 mm): Footprint J10
     @(101,3300 mm, 32,2500 mm): Footprint J13
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
-    @(187,6300 mm, 19,3400 mm): Footprint C15
-    @(187,6300 mm, 19,3400 mm): Footprint C14
+    @(187,6300 mm, 156,2000 mm): Footprint C15
+    @(187,6300 mm, 156,2000 mm): Footprint C14
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
     @(138,7525 mm, 34,8500 mm): Footprint J23
@@ -21,820 +21,808 @@
     @(162,4600 mm, 34,9100 mm): Footprint J11
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
-    @(69,7000 mm, 19,3000 mm): Footprint C16
-    @(69,7000 mm, 19,3000 mm): Footprint C13
+    @(69,8072 mm, 156,3100 mm): Footprint C16
+    @(69,8072 mm, 156,3100 mm): Footprint C13
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(133,0204 mm, 6,9300 mm): Polygon on Edge.Cuts
+    @(93,3962 mm, 6,9427 mm): Polygon on Edge.Cuts
     @(100,0100 mm, 24,8200 mm): Segment of J10 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(133,0204 mm, 6,9300 mm): Polygon on Edge.Cuts
+    @(93,3962 mm, 6,9427 mm): Polygon on Edge.Cuts
     @(110,2900 mm, 24,8200 mm): Segment of J10 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(133,0204 mm, 6,9300 mm): Polygon on Edge.Cuts
+    @(93,3962 mm, 6,9427 mm): Polygon on Edge.Cuts
     @(154,4100 mm, 150,7150 mm): Segment of SW3 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(133,0204 mm, 6,9300 mm): Polygon on Edge.Cuts
+    @(93,3962 mm, 6,9427 mm): Polygon on Edge.Cuts
     @(162,4100 mm, 152,7150 mm): Segment of SW3 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(133,0204 mm, 6,9300 mm): Polygon on Edge.Cuts
+    @(93,3962 mm, 6,9427 mm): Polygon on Edge.Cuts
     @(177,4600 mm, 16,6450 mm): Reference field of SW7
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(133,0204 mm, 6,9300 mm): Polygon on Edge.Cuts
+    @(93,3962 mm, 6,9427 mm): Polygon on Edge.Cuts
     @(170,4100 mm, 6,8700 mm): Polygon of SW7 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(174,7073 mm, 10,3070 mm): Polygon on Edge.Cuts
+    @(174,7319 mm, 10,3255 mm): Polygon on Edge.Cuts
     @(174,4600 mm, 13,2700 mm): Footprint text of SW7 (NO)
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(133,0204 mm, 6,9300 mm): Polygon on Edge.Cuts
-    @(182,6905 mm, 14,7850 mm): Segment of C15 on F.Silkscreen
+    @(93,3962 mm, 6,9427 mm): Polygon on Edge.Cuts
+    @(182,6905 mm, 151,6450 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,3800 mm, 11,2600 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,3800 mm, 148,1200 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,4200 mm, 11,2600 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,4200 mm, 148,1200 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,4600 mm, 11,2600 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,4600 mm, 148,1200 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,5000 mm, 11,2610 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,5000 mm, 148,1210 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,5400 mm, 11,2620 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,5400 mm, 148,1220 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,5800 mm, 11,2620 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,5800 mm, 148,1220 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,6200 mm, 11,2640 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,6200 mm, 148,1240 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,6600 mm, 11,2650 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,6600 mm, 148,1250 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,7000 mm, 11,2660 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,7000 mm, 148,1260 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,7400 mm, 11,2680 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,7400 mm, 148,1280 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,7800 mm, 11,2700 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,7800 mm, 148,1300 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,8200 mm, 11,2720 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,8200 mm, 148,1320 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,8600 mm, 11,2740 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,8600 mm, 148,1340 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,9000 mm, 11,2770 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,9000 mm, 148,1370 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,9400 mm, 11,2790 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,9400 mm, 148,1390 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,9800 mm, 11,2820 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,9800 mm, 148,1420 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,0200 mm, 11,2850 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,0200 mm, 148,1450 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,0600 mm, 11,2890 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,0600 mm, 148,1490 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,1000 mm, 11,2920 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,1000 mm, 148,1520 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,1400 mm, 11,2960 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,1400 mm, 148,1560 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,1800 mm, 11,3000 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,1800 mm, 148,1600 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,2200 mm, 11,3040 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,2200 mm, 148,1640 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,2600 mm, 11,3080 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,2600 mm, 148,1680 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,3000 mm, 11,3120 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,3000 mm, 148,1720 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,3400 mm, 11,3170 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,3400 mm, 148,1770 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,3800 mm, 11,3220 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,3800 mm, 148,1820 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,4200 mm, 11,3270 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,4200 mm, 148,1870 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,4600 mm, 11,3320 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,4600 mm, 148,1920 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,5000 mm, 11,3380 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,5000 mm, 148,1980 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,5400 mm, 11,3430 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,5400 mm, 148,2030 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,5800 mm, 11,3490 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,5800 mm, 148,2090 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,6200 mm, 11,3550 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,6200 mm, 148,2150 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,6600 mm, 11,3620 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,6600 mm, 148,2220 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,7000 mm, 11,3680 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,7000 mm, 148,2280 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,7400 mm, 11,3750 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,7400 mm, 148,2350 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,7800 mm, 11,3820 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,7800 mm, 148,2420 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,8200 mm, 11,3890 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,8200 mm, 148,2490 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,8600 mm, 11,3960 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,8600 mm, 148,2560 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,9000 mm, 11,4040 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,9000 mm, 148,2640 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,9400 mm, 11,4110 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,9400 mm, 148,2710 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,9800 mm, 11,4190 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,9800 mm, 148,2790 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(193,0200 mm, 11,4270 mm): Segment of C15 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(193,0200 mm, 148,2870 mm): Segment of C15 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(133,0204 mm, 6,9300 mm): Polygon on Edge.Cuts
-    @(182,6905 mm, 14,7850 mm): Segment of C14 on F.Silkscreen
+    @(93,3962 mm, 6,9427 mm): Polygon on Edge.Cuts
+    @(182,6905 mm, 151,6450 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,3800 mm, 11,2600 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,3800 mm, 148,1200 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,4200 mm, 11,2600 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,4200 mm, 148,1200 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,4600 mm, 11,2600 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,4600 mm, 148,1200 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,5000 mm, 11,2610 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,5000 mm, 148,1210 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,5400 mm, 11,2620 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,5400 mm, 148,1220 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,5800 mm, 11,2620 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,5800 mm, 148,1220 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,6200 mm, 11,2640 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,6200 mm, 148,1240 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,6600 mm, 11,2650 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,6600 mm, 148,1250 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,7000 mm, 11,2660 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,7000 mm, 148,1260 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,7400 mm, 11,2680 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,7400 mm, 148,1280 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,7800 mm, 11,2700 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,7800 mm, 148,1300 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,8200 mm, 11,2720 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,8200 mm, 148,1320 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,8600 mm, 11,2740 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,8600 mm, 148,1340 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,9000 mm, 11,2770 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,9000 mm, 148,1370 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,9400 mm, 11,2790 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,9400 mm, 148,1390 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(191,9800 mm, 11,2820 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(191,9800 mm, 148,1420 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,0200 mm, 11,2850 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,0200 mm, 148,1450 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,0600 mm, 11,2890 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,0600 mm, 148,1490 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,1000 mm, 11,2920 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,1000 mm, 148,1520 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,1400 mm, 11,2960 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,1400 mm, 148,1560 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,1800 mm, 11,3000 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,1800 mm, 148,1600 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,2200 mm, 11,3040 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,2200 mm, 148,1640 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,2600 mm, 11,3080 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,2600 mm, 148,1680 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,3000 mm, 11,3120 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,3000 mm, 148,1720 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,3400 mm, 11,3170 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,3400 mm, 148,1770 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,3800 mm, 11,3220 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,3800 mm, 148,1820 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,4200 mm, 11,3270 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,4200 mm, 148,1870 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,4600 mm, 11,3320 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,4600 mm, 148,1920 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,5000 mm, 11,3380 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,5000 mm, 148,1980 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,5400 mm, 11,3430 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,5400 mm, 148,2030 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,5800 mm, 11,3490 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,5800 mm, 148,2090 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,6200 mm, 11,3550 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,6200 mm, 148,2150 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,6600 mm, 11,3620 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,6600 mm, 148,2220 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,7000 mm, 11,3680 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,7000 mm, 148,2280 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,7400 mm, 11,3750 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,7400 mm, 148,2350 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,7800 mm, 11,3820 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,7800 mm, 148,2420 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,8200 mm, 11,3890 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,8200 mm, 148,2490 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,8600 mm, 11,3960 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,8600 mm, 148,2560 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,9000 mm, 11,4040 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,9000 mm, 148,2640 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,9400 mm, 11,4110 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,9400 mm, 148,2710 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(192,9800 mm, 11,4190 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(192,9800 mm, 148,2790 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(191,4569 mm, 17,7841 mm): Polygon on Edge.Cuts
-    @(193,0200 mm, 11,4270 mm): Segment of C14 on F.Silkscreen
+    @(191,5983 mm, 154,6117 mm): Polygon on Edge.Cuts
+    @(193,0200 mm, 148,2870 mm): Segment of C14 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
     @(129,7000 mm, 94,7585 mm): Polygon on Edge.Cuts
     @(93,4150 mm, 95,0800 mm): Rectangle of BT1 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(133,0204 mm, 6,9300 mm): Polygon on Edge.Cuts
-    @(64,7605 mm, 14,7450 mm): Segment of C16 on F.Silkscreen
+    @(93,3962 mm, 6,9427 mm): Polygon on Edge.Cuts
+    @(64,8678 mm, 151,7550 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,4500 mm, 11,2200 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(73,5572 mm, 148,2300 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,4900 mm, 11,2200 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(73,5972 mm, 148,2300 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,5300 mm, 11,2200 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(73,6372 mm, 148,2300 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,5700 mm, 11,2210 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(73,6772 mm, 148,2310 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,6100 mm, 11,2220 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(73,7172 mm, 148,2320 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,6500 mm, 11,2220 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(73,7572 mm, 148,2320 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,6900 mm, 11,2240 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(73,7972 mm, 148,2340 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,7300 mm, 11,2250 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(73,8372 mm, 148,2350 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,7700 mm, 11,2260 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(73,8772 mm, 148,2360 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,8100 mm, 11,2280 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(73,9172 mm, 148,2380 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,8500 mm, 11,2300 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(73,9572 mm, 148,2400 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,8900 mm, 11,2320 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(73,9972 mm, 148,2420 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,9300 mm, 11,2340 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,0372 mm, 148,2440 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,9700 mm, 11,2370 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,0772 mm, 148,2470 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,0100 mm, 11,2390 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,1172 mm, 148,2490 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,0500 mm, 11,2420 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,1572 mm, 148,2520 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,0900 mm, 11,2450 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,1972 mm, 148,2550 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,1300 mm, 11,2490 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,2372 mm, 148,2590 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,1700 mm, 11,2520 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,2772 mm, 148,2620 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,2100 mm, 11,2560 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,3172 mm, 148,2660 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,2500 mm, 11,2600 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,3572 mm, 148,2700 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,2900 mm, 11,2640 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,3972 mm, 148,2740 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,3300 mm, 11,2680 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,4372 mm, 148,2780 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,3700 mm, 11,2720 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,4772 mm, 148,2820 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,4100 mm, 11,2770 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,5172 mm, 148,2870 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,4500 mm, 11,2820 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,5572 mm, 148,2920 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,4900 mm, 11,2870 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,5972 mm, 148,2970 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,5300 mm, 11,2920 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,6372 mm, 148,3020 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,5700 mm, 11,2980 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,6772 mm, 148,3080 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,6100 mm, 11,3030 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,7172 mm, 148,3130 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,6500 mm, 11,3090 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,7572 mm, 148,3190 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,6900 mm, 11,3150 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,7972 mm, 148,3250 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,7300 mm, 11,3220 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,8372 mm, 148,3320 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,7700 mm, 11,3280 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,8772 mm, 148,3380 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,8100 mm, 11,3350 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,9172 mm, 148,3450 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,8500 mm, 11,3420 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,9572 mm, 148,3520 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,8900 mm, 11,3490 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,9972 mm, 148,3590 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,9300 mm, 11,3560 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(75,0372 mm, 148,3660 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,9700 mm, 11,3640 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(75,0772 mm, 148,3740 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(75,0100 mm, 11,3710 mm): Segment of C16 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(75,1172 mm, 148,3810 mm): Segment of C16 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(75,0500 mm, 11,3790 mm): Segment of C16 on F.Silkscreen
-[silk_edge_clearance]: Silkscreen clipped by board edge
-    Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(75,0900 mm, 11,3870 mm): Segment of C16 on F.Silkscreen
-[silk_edge_clearance]: Silkscreen clipped by board edge
-    Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(75,1300 mm, 11,3960 mm): Segment of C16 on F.Silkscreen
-[silk_edge_clearance]: Silkscreen clipped by board edge
-    Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(75,1700 mm, 11,4040 mm): Segment of C16 on F.Silkscreen
-[silk_edge_clearance]: Silkscreen clipped by board edge
-    Rule: board setup constraints silk; warning
-    @(133,0204 mm, 6,9300 mm): Polygon on Edge.Cuts
+    @(93,3962 mm, 6,9427 mm): Polygon on Edge.Cuts
     @(86,1600 mm, 7,0000 mm): Polygon of SW6 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(90,3898 mm, 10,3354 mm): Polygon on Edge.Cuts
+    @(90,3985 mm, 10,3527 mm): Polygon on Edge.Cuts
     @(90,2100 mm, 13,4000 mm): Footprint text of SW6 (NO)
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(133,0204 mm, 6,9300 mm): Polygon on Edge.Cuts
-    @(94,1900 mm, 158,4600 mm): Polygon of SW8 on F.Silkscreen
+    @(93,3962 mm, 6,9427 mm): Polygon on Edge.Cuts
+    @(95,3900 mm, 157,7500 mm): Segment of SW8 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(90,2270 mm, 151,8034 mm): Polygon on Edge.Cuts
-    @(90,1400 mm, 152,0600 mm): Footprint text of SW8 (NO)
+    @(93,3962 mm, 6,9427 mm): Polygon on Edge.Cuts
+    @(95,2300 mm, 164,9100 mm): Polygon of SW8 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(133,0204 mm, 6,9300 mm): Polygon on Edge.Cuts
+    @(91,0001 mm, 158,1826 mm): Polygon on Edge.Cuts
+    @(91,1800 mm, 158,5100 mm): Footprint text of SW8 (NO)
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(93,3962 mm, 6,9427 mm): Polygon on Edge.Cuts
     @(138,5200 mm, 152,6300 mm): Segment of SW2 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(133,0204 mm, 6,9300 mm): Polygon on Edge.Cuts
+    @(93,3962 mm, 6,9427 mm): Polygon on Edge.Cuts
     @(150,8200 mm, 150,5100 mm): Segment of SW2 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(133,0204 mm, 6,9300 mm): Polygon on Edge.Cuts
-    @(64,7605 mm, 14,7450 mm): Segment of C13 on F.Silkscreen
+    @(93,3962 mm, 6,9427 mm): Polygon on Edge.Cuts
+    @(64,8678 mm, 151,7550 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,4500 mm, 11,2200 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(73,5572 mm, 148,2300 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,4900 mm, 11,2200 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(73,5972 mm, 148,2300 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,5300 mm, 11,2200 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(73,6372 mm, 148,2300 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,5700 mm, 11,2210 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(73,6772 mm, 148,2310 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,6100 mm, 11,2220 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(73,7172 mm, 148,2320 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,6500 mm, 11,2220 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(73,7572 mm, 148,2320 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,6900 mm, 11,2240 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(73,7972 mm, 148,2340 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,7300 mm, 11,2250 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(73,8372 mm, 148,2350 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,7700 mm, 11,2260 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(73,8772 mm, 148,2360 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,8100 mm, 11,2280 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(73,9172 mm, 148,2380 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,8500 mm, 11,2300 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(73,9572 mm, 148,2400 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,8900 mm, 11,2320 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(73,9972 mm, 148,2420 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,9300 mm, 11,2340 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,0372 mm, 148,2440 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(73,9700 mm, 11,2370 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,0772 mm, 148,2470 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,0100 mm, 11,2390 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,1172 mm, 148,2490 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,0500 mm, 11,2420 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,1572 mm, 148,2520 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,0900 mm, 11,2450 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,1972 mm, 148,2550 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,1300 mm, 11,2490 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,2372 mm, 148,2590 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,1700 mm, 11,2520 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,2772 mm, 148,2620 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,2100 mm, 11,2560 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,3172 mm, 148,2660 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,2500 mm, 11,2600 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,3572 mm, 148,2700 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,2900 mm, 11,2640 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,3972 mm, 148,2740 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,3300 mm, 11,2680 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,4372 mm, 148,2780 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,3700 mm, 11,2720 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,4772 mm, 148,2820 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,4100 mm, 11,2770 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,5172 mm, 148,2870 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,4500 mm, 11,2820 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,5572 mm, 148,2920 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,4900 mm, 11,2870 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,5972 mm, 148,2970 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,5300 mm, 11,2920 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,6372 mm, 148,3020 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,5700 mm, 11,2980 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,6772 mm, 148,3080 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,6100 mm, 11,3030 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,7172 mm, 148,3130 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,6500 mm, 11,3090 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,7572 mm, 148,3190 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,6900 mm, 11,3150 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,7972 mm, 148,3250 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,7300 mm, 11,3220 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,8372 mm, 148,3320 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,7700 mm, 11,3280 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,8772 mm, 148,3380 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,8100 mm, 11,3350 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,9172 mm, 148,3450 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,8500 mm, 11,3420 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,9572 mm, 148,3520 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,8900 mm, 11,3490 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(74,9972 mm, 148,3590 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,9300 mm, 11,3560 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(75,0372 mm, 148,3660 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(74,9700 mm, 11,3640 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(75,0772 mm, 148,3740 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(75,0100 mm, 11,3710 mm): Segment of C13 on F.Silkscreen
+    @(73,5498 mm, 154,6530 mm): Polygon on Edge.Cuts
+    @(75,1172 mm, 148,3810 mm): Segment of C13 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(75,0500 mm, 11,3790 mm): Segment of C13 on F.Silkscreen
-[silk_edge_clearance]: Silkscreen clipped by board edge
-    Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(75,0900 mm, 11,3870 mm): Segment of C13 on F.Silkscreen
-[silk_edge_clearance]: Silkscreen clipped by board edge
-    Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(75,1300 mm, 11,3960 mm): Segment of C13 on F.Silkscreen
-[silk_edge_clearance]: Silkscreen clipped by board edge
-    Rule: board setup constraints silk; warning
-    @(73,6270 mm, 17,7760 mm): Polygon on Edge.Cuts
-    @(75,1700 mm, 11,4040 mm): Segment of C13 on F.Silkscreen
-[silk_edge_clearance]: Silkscreen clipped by board edge
-    Rule: board setup constraints silk; warning
-    @(133,0204 mm, 6,9300 mm): Polygon on Edge.Cuts
+    @(93,3962 mm, 6,9427 mm): Polygon on Edge.Cuts
     @(114,1600 mm, 145,1750 mm): Segment of J1 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(133,0204 mm, 6,9300 mm): Polygon on Edge.Cuts
+    @(93,3962 mm, 6,9427 mm): Polygon on Edge.Cuts
     @(115,4200 mm, 150,7350 mm): Segment of J1 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(133,0204 mm, 6,9300 mm): Polygon on Edge.Cuts
+    @(93,3962 mm, 6,9427 mm): Polygon on Edge.Cuts
     @(115,9200 mm, 150,7350 mm): Segment of J1 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(133,0204 mm, 6,9300 mm): Polygon on Edge.Cuts
+    @(93,3962 mm, 6,9427 mm): Polygon on Edge.Cuts
     @(116,7200 mm, 152,9950 mm): Segment of J1 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(133,0204 mm, 6,9300 mm): Polygon on Edge.Cuts
+    @(93,3962 mm, 6,9427 mm): Polygon on Edge.Cuts
     @(117,7200 mm, 148,6350 mm): Segment of J1 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(133,0204 mm, 6,9300 mm): Polygon on Edge.Cuts
+    @(93,3962 mm, 6,9427 mm): Polygon on Edge.Cuts
     @(120,2800 mm, 152,9950 mm): Segment of J1 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(133,0204 mm, 6,9300 mm): Polygon on Edge.Cuts
+    @(93,3962 mm, 6,9427 mm): Polygon on Edge.Cuts
     @(125,5100 mm, 150,6350 mm): Segment of J4 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(133,0204 mm, 6,9300 mm): Polygon on Edge.Cuts
+    @(93,3962 mm, 6,9427 mm): Polygon on Edge.Cuts
     @(125,5100 mm, 152,4750 mm): Segment of J4 on F.Silkscreen
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
-    @(133,0204 mm, 6,9300 mm): Polygon on Edge.Cuts
+    @(93,3962 mm, 6,9427 mm): Polygon on Edge.Cuts
     @(134,9100 mm, 150,6350 mm): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(93,3962 mm, 6,9427 mm): Polygon on Edge.Cuts
+    @(169,5500 mm, 157,7400 mm): Segment of SW9 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(93,3962 mm, 6,9427 mm): Polygon on Edge.Cuts
+    @(169,5500 mm, 164,0600 mm): Segment of SW9 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(93,3962 mm, 6,9427 mm): Polygon on Edge.Cuts
+    @(177,8100 mm, 164,9000 mm): Polygon of SW9 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(173,9552 mm, 158,1289 mm): Polygon on Edge.Cuts
+    @(173,7600 mm, 158,5000 mm): Footprint text of SW9 (NO)
 [holes_co_located]: Drilled holes co-located
     Local override; warning
-    @(187,6300 mm, 19,3400 mm): PTH pad 1 [VSYS] of C14
-    @(187,6300 mm, 19,3400 mm): PTH pad 1 [VSYS] of C15
+    @(187,6300 mm, 156,2000 mm): PTH pad 1 [VSYS] of C14
+    @(187,6300 mm, 156,2000 mm): PTH pad 1 [VSYS] of C15
 [holes_co_located]: Drilled holes co-located
     Local override; warning
-    @(195,1300 mm, 19,3400 mm): PTH pad 2 [GND] of C15
-    @(195,1300 mm, 19,3400 mm): PTH pad 2 [GND] of C14
+    @(195,1300 mm, 156,2000 mm): PTH pad 2 [GND] of C15
+    @(195,1300 mm, 156,2000 mm): PTH pad 2 [GND] of C14
 [holes_co_located]: Drilled holes co-located
     Local override; warning
-    @(69,7000 mm, 19,3000 mm): PTH pad 1 [VSYS] of C16
-    @(69,7000 mm, 19,3000 mm): PTH pad 1 [VSYS] of C13
+    @(69,8072 mm, 156,3100 mm): PTH pad 1 [VSYS] of C16
+    @(69,8072 mm, 156,3100 mm): PTH pad 1 [VSYS] of C13
 [holes_co_located]: Drilled holes co-located
     Local override; warning
-    @(77,2000 mm, 19,3000 mm): PTH pad 2 [GND] of C13
-    @(77,2000 mm, 19,3000 mm): PTH pad 2 [GND] of C16
+    @(77,3072 mm, 156,3100 mm): PTH pad 2 [GND] of C13
+    @(77,3072 mm, 156,3100 mm): PTH pad 2 [GND] of C16
 [lib_footprint_mismatch]: Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'.
     Local override; warning
     @(132,3250 mm, 105,0400 mm): Footprint H1
@@ -1378,360 +1366,360 @@
     @(102,6100 mm, 24,8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(182,6905 mm, 14,7850 mm): Segment of C14 on F.Silkscreen
-    @(182,6905 mm, 14,7850 mm): Segment of C15 on F.Silkscreen
+    @(81,6372 mm, 155,5450 mm): Segment of C13 on F.Silkscreen
+    @(81,6372 mm, 155,5450 mm): Segment of C16 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(183,4905 mm, 13,9850 mm): Segment of C14 on F.Silkscreen
-    @(182,6905 mm, 14,7850 mm): Segment of C15 on F.Silkscreen
+    @(73,5572 mm, 156,3100 mm): Circle of C13 on F.Silkscreen
+    @(81,6372 mm, 155,5450 mm): Segment of C16 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(182,6905 mm, 14,7850 mm): Segment of C14 on F.Silkscreen
-    @(183,4905 mm, 13,9850 mm): Segment of C15 on F.Silkscreen
+    @(81,5572 mm, 154,9590 mm): Segment of C13 on F.Silkscreen
+    @(81,6372 mm, 155,5450 mm): Segment of C16 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(183,4905 mm, 13,9850 mm): Segment of C15 on F.Silkscreen
-    @(183,4905 mm, 13,9850 mm): Segment of C14 on F.Silkscreen
+    @(81,6372 mm, 155,5450 mm): Segment of C16 on F.Silkscreen
+    @(81,5972 mm, 155,2130 mm): Segment of C13 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(193,8200 mm, 11,6350 mm): Segment of C15 on F.Silkscreen
-    @(193,7400 mm, 11,6110 mm): Segment of C14 on F.Silkscreen
+    @(182,6905 mm, 151,6450 mm): Segment of C14 on F.Silkscreen
+    @(182,6905 mm, 151,6450 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(193,7800 mm, 11,6230 mm): Segment of C14 on F.Silkscreen
-    @(193,8200 mm, 11,6350 mm): Segment of C15 on F.Silkscreen
+    @(183,4905 mm, 150,8450 mm): Segment of C14 on F.Silkscreen
+    @(182,6905 mm, 151,6450 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(193,8200 mm, 11,6350 mm): Segment of C15 on F.Silkscreen
-    @(193,8200 mm, 11,6350 mm): Segment of C14 on F.Silkscreen
+    @(193,8200 mm, 148,4950 mm): Segment of C15 on F.Silkscreen
+    @(193,7400 mm, 148,4710 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(193,8200 mm, 11,6350 mm): Segment of C15 on F.Silkscreen
-    @(193,8600 mm, 11,6480 mm): Segment of C14 on F.Silkscreen
+    @(193,7800 mm, 148,4830 mm): Segment of C14 on F.Silkscreen
+    @(193,8200 mm, 148,4950 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(193,9000 mm, 11,6610 mm): Segment of C14 on F.Silkscreen
-    @(193,8200 mm, 11,6350 mm): Segment of C15 on F.Silkscreen
+    @(193,8200 mm, 148,4950 mm): Segment of C15 on F.Silkscreen
+    @(193,8200 mm, 148,4950 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(191,3800 mm, 19,3400 mm): Circle of C14 on F.Silkscreen
-    @(193,8200 mm, 11,6350 mm): Segment of C15 on F.Silkscreen
+    @(193,8200 mm, 148,4950 mm): Segment of C15 on F.Silkscreen
+    @(193,8600 mm, 148,5080 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(193,7800 mm, 11,6230 mm): Segment of C14 on F.Silkscreen
-    @(193,8600 mm, 11,6480 mm): Segment of C15 on F.Silkscreen
+    @(193,9000 mm, 148,5210 mm): Segment of C14 on F.Silkscreen
+    @(193,8200 mm, 148,4950 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(193,8600 mm, 11,6480 mm): Segment of C15 on F.Silkscreen
-    @(193,8200 mm, 11,6350 mm): Segment of C14 on F.Silkscreen
+    @(191,3800 mm, 156,2000 mm): Circle of C14 on F.Silkscreen
+    @(193,8200 mm, 148,4950 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(193,8600 mm, 11,6480 mm): Segment of C15 on F.Silkscreen
-    @(193,8600 mm, 11,6480 mm): Segment of C14 on F.Silkscreen
+    @(193,7800 mm, 148,4830 mm): Segment of C14 on F.Silkscreen
+    @(193,8600 mm, 148,5080 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(193,9000 mm, 11,6610 mm): Segment of C14 on F.Silkscreen
-    @(193,8600 mm, 11,6480 mm): Segment of C15 on F.Silkscreen
+    @(193,8600 mm, 148,5080 mm): Segment of C15 on F.Silkscreen
+    @(193,8200 mm, 148,4950 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(193,8600 mm, 11,6480 mm): Segment of C15 on F.Silkscreen
-    @(193,9400 mm, 11,6740 mm): Segment of C14 on F.Silkscreen
+    @(193,8600 mm, 148,5080 mm): Segment of C15 on F.Silkscreen
+    @(193,8600 mm, 148,5080 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(193,8600 mm, 11,6480 mm): Segment of C15 on F.Silkscreen
-    @(191,3800 mm, 19,3400 mm): Circle of C14 on F.Silkscreen
+    @(193,9000 mm, 148,5210 mm): Segment of C14 on F.Silkscreen
+    @(193,8600 mm, 148,5080 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(193,8200 mm, 11,6350 mm): Segment of C14 on F.Silkscreen
-    @(193,9000 mm, 11,6610 mm): Segment of C15 on F.Silkscreen
+    @(193,8600 mm, 148,5080 mm): Segment of C15 on F.Silkscreen
+    @(193,9400 mm, 148,5340 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(193,8600 mm, 11,6480 mm): Segment of C14 on F.Silkscreen
-    @(193,9000 mm, 11,6610 mm): Segment of C15 on F.Silkscreen
+    @(193,8600 mm, 148,5080 mm): Segment of C15 on F.Silkscreen
+    @(191,3800 mm, 156,2000 mm): Circle of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(193,9000 mm, 11,6610 mm): Segment of C14 on F.Silkscreen
-    @(193,9000 mm, 11,6610 mm): Segment of C15 on F.Silkscreen
+    @(193,8200 mm, 148,4950 mm): Segment of C14 on F.Silkscreen
+    @(193,9000 mm, 148,5210 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(193,9400 mm, 11,6740 mm): Segment of C14 on F.Silkscreen
-    @(193,9000 mm, 11,6610 mm): Segment of C15 on F.Silkscreen
+    @(193,8600 mm, 148,5080 mm): Segment of C14 on F.Silkscreen
+    @(193,9000 mm, 148,5210 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(193,9800 mm, 11,6880 mm): Segment of C14 on F.Silkscreen
-    @(193,9000 mm, 11,6610 mm): Segment of C15 on F.Silkscreen
+    @(193,9000 mm, 148,5210 mm): Segment of C14 on F.Silkscreen
+    @(193,9000 mm, 148,5210 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(191,3800 mm, 19,3400 mm): Circle of C14 on F.Silkscreen
-    @(193,9000 mm, 11,6610 mm): Segment of C15 on F.Silkscreen
+    @(193,9400 mm, 148,5340 mm): Segment of C14 on F.Silkscreen
+    @(193,9000 mm, 148,5210 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(193,9400 mm, 11,6740 mm): Segment of C15 on F.Silkscreen
-    @(193,8600 mm, 11,6480 mm): Segment of C14 on F.Silkscreen
+    @(193,9800 mm, 148,5480 mm): Segment of C14 on F.Silkscreen
+    @(193,9000 mm, 148,5210 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(193,9000 mm, 11,6610 mm): Segment of C14 on F.Silkscreen
-    @(193,9400 mm, 11,6740 mm): Segment of C15 on F.Silkscreen
+    @(191,3800 mm, 156,2000 mm): Circle of C14 on F.Silkscreen
+    @(193,9000 mm, 148,5210 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(193,9400 mm, 11,6740 mm): Segment of C15 on F.Silkscreen
-    @(193,9400 mm, 11,6740 mm): Segment of C14 on F.Silkscreen
+    @(193,9400 mm, 148,5340 mm): Segment of C15 on F.Silkscreen
+    @(193,8600 mm, 148,5080 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(193,9400 mm, 11,6740 mm): Segment of C15 on F.Silkscreen
-    @(193,9800 mm, 11,6880 mm): Segment of C14 on F.Silkscreen
+    @(193,9000 mm, 148,5210 mm): Segment of C14 on F.Silkscreen
+    @(193,9400 mm, 148,5340 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(193,9400 mm, 11,6740 mm): Segment of C15 on F.Silkscreen
-    @(194,0200 mm, 11,7010 mm): Segment of C14 on F.Silkscreen
+    @(193,9400 mm, 148,5340 mm): Segment of C15 on F.Silkscreen
+    @(193,9400 mm, 148,5340 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(193,9400 mm, 11,6740 mm): Segment of C15 on F.Silkscreen
-    @(191,3800 mm, 19,3400 mm): Circle of C14 on F.Silkscreen
+    @(193,9400 mm, 148,5340 mm): Segment of C15 on F.Silkscreen
+    @(193,9800 mm, 148,5480 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(193,9000 mm, 11,6610 mm): Segment of C14 on F.Silkscreen
-    @(193,9800 mm, 11,6880 mm): Segment of C15 on F.Silkscreen
+    @(193,9400 mm, 148,5340 mm): Segment of C15 on F.Silkscreen
+    @(194,0200 mm, 148,5610 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(193,9400 mm, 11,6740 mm): Segment of C14 on F.Silkscreen
-    @(193,9800 mm, 11,6880 mm): Segment of C15 on F.Silkscreen
+    @(193,9400 mm, 148,5340 mm): Segment of C15 on F.Silkscreen
+    @(191,3800 mm, 156,2000 mm): Circle of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(193,9800 mm, 11,6880 mm): Segment of C14 on F.Silkscreen
-    @(193,9800 mm, 11,6880 mm): Segment of C15 on F.Silkscreen
+    @(193,9000 mm, 148,5210 mm): Segment of C14 on F.Silkscreen
+    @(193,9800 mm, 148,5480 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(193,9800 mm, 11,6880 mm): Segment of C15 on F.Silkscreen
-    @(194,0200 mm, 11,7010 mm): Segment of C14 on F.Silkscreen
+    @(193,9400 mm, 148,5340 mm): Segment of C14 on F.Silkscreen
+    @(193,9800 mm, 148,5480 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,0600 mm, 11,7150 mm): Segment of C14 on F.Silkscreen
-    @(193,9800 mm, 11,6880 mm): Segment of C15 on F.Silkscreen
+    @(193,9800 mm, 148,5480 mm): Segment of C14 on F.Silkscreen
+    @(193,9800 mm, 148,5480 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(191,3800 mm, 19,3400 mm): Circle of C14 on F.Silkscreen
-    @(193,9800 mm, 11,6880 mm): Segment of C15 on F.Silkscreen
+    @(193,9800 mm, 148,5480 mm): Segment of C15 on F.Silkscreen
+    @(194,0200 mm, 148,5610 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,0200 mm, 11,7010 mm): Segment of C15 on F.Silkscreen
-    @(193,9400 mm, 11,6740 mm): Segment of C14 on F.Silkscreen
+    @(194,0600 mm, 148,5750 mm): Segment of C14 on F.Silkscreen
+    @(193,9800 mm, 148,5480 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,0200 mm, 11,7010 mm): Segment of C15 on F.Silkscreen
-    @(193,9800 mm, 11,6880 mm): Segment of C14 on F.Silkscreen
+    @(191,3800 mm, 156,2000 mm): Circle of C14 on F.Silkscreen
+    @(193,9800 mm, 148,5480 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,0200 mm, 11,7010 mm): Segment of C15 on F.Silkscreen
-    @(194,0200 mm, 11,7010 mm): Segment of C14 on F.Silkscreen
+    @(194,0200 mm, 148,5610 mm): Segment of C15 on F.Silkscreen
+    @(193,9400 mm, 148,5340 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,0600 mm, 11,7150 mm): Segment of C14 on F.Silkscreen
-    @(194,0200 mm, 11,7010 mm): Segment of C15 on F.Silkscreen
+    @(194,0200 mm, 148,5610 mm): Segment of C15 on F.Silkscreen
+    @(193,9800 mm, 148,5480 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,1000 mm, 11,7290 mm): Segment of C14 on F.Silkscreen
-    @(194,0200 mm, 11,7010 mm): Segment of C15 on F.Silkscreen
+    @(194,0200 mm, 148,5610 mm): Segment of C15 on F.Silkscreen
+    @(194,0200 mm, 148,5610 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(191,3800 mm, 19,3400 mm): Circle of C14 on F.Silkscreen
-    @(194,0200 mm, 11,7010 mm): Segment of C15 on F.Silkscreen
+    @(194,0600 mm, 148,5750 mm): Segment of C14 on F.Silkscreen
+    @(194,0200 mm, 148,5610 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,0600 mm, 11,7150 mm): Segment of C15 on F.Silkscreen
-    @(193,9800 mm, 11,6880 mm): Segment of C14 on F.Silkscreen
+    @(194,1000 mm, 148,5890 mm): Segment of C14 on F.Silkscreen
+    @(194,0200 mm, 148,5610 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,0600 mm, 11,7150 mm): Segment of C15 on F.Silkscreen
-    @(194,0200 mm, 11,7010 mm): Segment of C14 on F.Silkscreen
+    @(191,3800 mm, 156,2000 mm): Circle of C14 on F.Silkscreen
+    @(194,0200 mm, 148,5610 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,0600 mm, 11,7150 mm): Segment of C15 on F.Silkscreen
-    @(194,0600 mm, 11,7150 mm): Segment of C14 on F.Silkscreen
+    @(194,0600 mm, 148,5750 mm): Segment of C15 on F.Silkscreen
+    @(193,9800 mm, 148,5480 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,1000 mm, 11,7290 mm): Segment of C14 on F.Silkscreen
-    @(194,0600 mm, 11,7150 mm): Segment of C15 on F.Silkscreen
+    @(194,0600 mm, 148,5750 mm): Segment of C15 on F.Silkscreen
+    @(194,0200 mm, 148,5610 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,0600 mm, 11,7150 mm): Segment of C15 on F.Silkscreen
-    @(194,1400 mm, 11,7430 mm): Segment of C14 on F.Silkscreen
+    @(194,0600 mm, 148,5750 mm): Segment of C15 on F.Silkscreen
+    @(194,0600 mm, 148,5750 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,0600 mm, 11,7150 mm): Segment of C15 on F.Silkscreen
-    @(191,3800 mm, 19,3400 mm): Circle of C14 on F.Silkscreen
+    @(194,1000 mm, 148,5890 mm): Segment of C14 on F.Silkscreen
+    @(194,0600 mm, 148,5750 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,1000 mm, 11,7290 mm): Segment of C15 on F.Silkscreen
-    @(194,0200 mm, 11,7010 mm): Segment of C14 on F.Silkscreen
+    @(194,0600 mm, 148,5750 mm): Segment of C15 on F.Silkscreen
+    @(194,1400 mm, 148,6030 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,0600 mm, 11,7150 mm): Segment of C14 on F.Silkscreen
-    @(194,1000 mm, 11,7290 mm): Segment of C15 on F.Silkscreen
+    @(194,0600 mm, 148,5750 mm): Segment of C15 on F.Silkscreen
+    @(191,3800 mm, 156,2000 mm): Circle of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,1000 mm, 11,7290 mm): Segment of C14 on F.Silkscreen
-    @(194,1000 mm, 11,7290 mm): Segment of C15 on F.Silkscreen
+    @(194,1000 mm, 148,5890 mm): Segment of C15 on F.Silkscreen
+    @(194,0200 mm, 148,5610 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,1000 mm, 11,7290 mm): Segment of C15 on F.Silkscreen
-    @(194,1400 mm, 11,7430 mm): Segment of C14 on F.Silkscreen
+    @(194,0600 mm, 148,5750 mm): Segment of C14 on F.Silkscreen
+    @(194,1000 mm, 148,5890 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,1000 mm, 11,7290 mm): Segment of C15 on F.Silkscreen
-    @(194,1800 mm, 11,7580 mm): Segment of C14 on F.Silkscreen
+    @(194,1000 mm, 148,5890 mm): Segment of C14 on F.Silkscreen
+    @(194,1000 mm, 148,5890 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,1000 mm, 11,7290 mm): Segment of C15 on F.Silkscreen
-    @(191,3800 mm, 19,3400 mm): Circle of C14 on F.Silkscreen
+    @(194,1000 mm, 148,5890 mm): Segment of C15 on F.Silkscreen
+    @(194,1400 mm, 148,6030 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,0600 mm, 11,7150 mm): Segment of C14 on F.Silkscreen
-    @(194,1400 mm, 11,7430 mm): Segment of C15 on F.Silkscreen
+    @(194,1000 mm, 148,5890 mm): Segment of C15 on F.Silkscreen
+    @(194,1800 mm, 148,6180 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,1000 mm, 11,7290 mm): Segment of C14 on F.Silkscreen
-    @(194,1400 mm, 11,7430 mm): Segment of C15 on F.Silkscreen
+    @(194,1000 mm, 148,5890 mm): Segment of C15 on F.Silkscreen
+    @(191,3800 mm, 156,2000 mm): Circle of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,1400 mm, 11,7430 mm): Segment of C15 on F.Silkscreen
-    @(194,1400 mm, 11,7430 mm): Segment of C14 on F.Silkscreen
+    @(194,0600 mm, 148,5750 mm): Segment of C14 on F.Silkscreen
+    @(194,1400 mm, 148,6030 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,1400 mm, 11,7430 mm): Segment of C15 on F.Silkscreen
-    @(194,1800 mm, 11,7580 mm): Segment of C14 on F.Silkscreen
+    @(194,1000 mm, 148,5890 mm): Segment of C14 on F.Silkscreen
+    @(194,1400 mm, 148,6030 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,1400 mm, 11,7430 mm): Segment of C15 on F.Silkscreen
-    @(194,2200 mm, 11,7730 mm): Segment of C14 on F.Silkscreen
+    @(194,1400 mm, 148,6030 mm): Segment of C15 on F.Silkscreen
+    @(194,1400 mm, 148,6030 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,1400 mm, 11,7430 mm): Segment of C15 on F.Silkscreen
-    @(191,3800 mm, 19,3400 mm): Circle of C14 on F.Silkscreen
+    @(194,1400 mm, 148,6030 mm): Segment of C15 on F.Silkscreen
+    @(194,1800 mm, 148,6180 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,1000 mm, 11,7290 mm): Segment of C14 on F.Silkscreen
-    @(194,1800 mm, 11,7580 mm): Segment of C15 on F.Silkscreen
+    @(194,1400 mm, 148,6030 mm): Segment of C15 on F.Silkscreen
+    @(194,2200 mm, 148,6330 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,1800 mm, 11,7580 mm): Segment of C15 on F.Silkscreen
-    @(194,1400 mm, 11,7430 mm): Segment of C14 on F.Silkscreen
+    @(194,1400 mm, 148,6030 mm): Segment of C15 on F.Silkscreen
+    @(191,3800 mm, 156,2000 mm): Circle of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,1800 mm, 11,7580 mm): Segment of C15 on F.Silkscreen
-    @(194,1800 mm, 11,7580 mm): Segment of C14 on F.Silkscreen
+    @(194,1000 mm, 148,5890 mm): Segment of C14 on F.Silkscreen
+    @(194,1800 mm, 148,6180 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,2200 mm, 11,7730 mm): Segment of C14 on F.Silkscreen
-    @(194,1800 mm, 11,7580 mm): Segment of C15 on F.Silkscreen
+    @(194,1800 mm, 148,6180 mm): Segment of C15 on F.Silkscreen
+    @(194,1400 mm, 148,6030 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,2600 mm, 11,7880 mm): Segment of C14 on F.Silkscreen
-    @(194,1800 mm, 11,7580 mm): Segment of C15 on F.Silkscreen
+    @(194,1800 mm, 148,6180 mm): Segment of C15 on F.Silkscreen
+    @(194,1800 mm, 148,6180 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(191,3800 mm, 19,3400 mm): Circle of C14 on F.Silkscreen
-    @(194,1800 mm, 11,7580 mm): Segment of C15 on F.Silkscreen
+    @(194,2200 mm, 148,6330 mm): Segment of C14 on F.Silkscreen
+    @(194,1800 mm, 148,6180 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,2200 mm, 11,7730 mm): Segment of C15 on F.Silkscreen
-    @(194,1400 mm, 11,7430 mm): Segment of C14 on F.Silkscreen
+    @(194,2600 mm, 148,6480 mm): Segment of C14 on F.Silkscreen
+    @(194,1800 mm, 148,6180 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,2200 mm, 11,7730 mm): Segment of C15 on F.Silkscreen
-    @(194,1800 mm, 11,7580 mm): Segment of C14 on F.Silkscreen
+    @(191,3800 mm, 156,2000 mm): Circle of C14 on F.Silkscreen
+    @(194,1800 mm, 148,6180 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,2200 mm, 11,7730 mm): Segment of C15 on F.Silkscreen
-    @(194,2200 mm, 11,7730 mm): Segment of C14 on F.Silkscreen
+    @(194,2200 mm, 148,6330 mm): Segment of C15 on F.Silkscreen
+    @(194,1400 mm, 148,6030 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,2200 mm, 11,7730 mm): Segment of C15 on F.Silkscreen
-    @(194,2600 mm, 11,7880 mm): Segment of C14 on F.Silkscreen
+    @(194,2200 mm, 148,6330 mm): Segment of C15 on F.Silkscreen
+    @(194,1800 mm, 148,6180 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,2200 mm, 11,7730 mm): Segment of C15 on F.Silkscreen
-    @(194,3000 mm, 11,8030 mm): Segment of C14 on F.Silkscreen
+    @(194,2200 mm, 148,6330 mm): Segment of C15 on F.Silkscreen
+    @(194,2200 mm, 148,6330 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,2200 mm, 11,7730 mm): Segment of C15 on F.Silkscreen
-    @(191,3800 mm, 19,3400 mm): Circle of C14 on F.Silkscreen
+    @(194,2200 mm, 148,6330 mm): Segment of C15 on F.Silkscreen
+    @(194,2600 mm, 148,6480 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,2600 mm, 11,7880 mm): Segment of C15 on F.Silkscreen
-    @(194,1800 mm, 11,7580 mm): Segment of C14 on F.Silkscreen
+    @(194,2200 mm, 148,6330 mm): Segment of C15 on F.Silkscreen
+    @(194,3000 mm, 148,6630 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,2600 mm, 11,7880 mm): Segment of C15 on F.Silkscreen
-    @(194,2200 mm, 11,7730 mm): Segment of C14 on F.Silkscreen
+    @(194,2200 mm, 148,6330 mm): Segment of C15 on F.Silkscreen
+    @(191,3800 mm, 156,2000 mm): Circle of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,2600 mm, 11,7880 mm): Segment of C15 on F.Silkscreen
-    @(194,2600 mm, 11,7880 mm): Segment of C14 on F.Silkscreen
+    @(194,2600 mm, 148,6480 mm): Segment of C15 on F.Silkscreen
+    @(194,1800 mm, 148,6180 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,2600 mm, 11,7880 mm): Segment of C15 on F.Silkscreen
-    @(194,3000 mm, 11,8030 mm): Segment of C14 on F.Silkscreen
+    @(194,2600 mm, 148,6480 mm): Segment of C15 on F.Silkscreen
+    @(194,2200 mm, 148,6330 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,2600 mm, 11,7880 mm): Segment of C15 on F.Silkscreen
-    @(194,3400 mm, 11,8190 mm): Segment of C14 on F.Silkscreen
+    @(194,2600 mm, 148,6480 mm): Segment of C15 on F.Silkscreen
+    @(194,2600 mm, 148,6480 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,2600 mm, 11,7880 mm): Segment of C15 on F.Silkscreen
-    @(191,3800 mm, 19,3400 mm): Circle of C14 on F.Silkscreen
+    @(194,2600 mm, 148,6480 mm): Segment of C15 on F.Silkscreen
+    @(194,3000 mm, 148,6630 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,2200 mm, 11,7730 mm): Segment of C14 on F.Silkscreen
-    @(194,3000 mm, 11,8030 mm): Segment of C15 on F.Silkscreen
+    @(194,2600 mm, 148,6480 mm): Segment of C15 on F.Silkscreen
+    @(194,3400 mm, 148,6790 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,2600 mm, 11,7880 mm): Segment of C14 on F.Silkscreen
-    @(194,3000 mm, 11,8030 mm): Segment of C15 on F.Silkscreen
+    @(194,2600 mm, 148,6480 mm): Segment of C15 on F.Silkscreen
+    @(191,3800 mm, 156,2000 mm): Circle of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,3000 mm, 11,8030 mm): Segment of C14 on F.Silkscreen
-    @(194,3000 mm, 11,8030 mm): Segment of C15 on F.Silkscreen
+    @(194,2200 mm, 148,6330 mm): Segment of C14 on F.Silkscreen
+    @(194,3000 mm, 148,6630 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,3000 mm, 11,8030 mm): Segment of C15 on F.Silkscreen
-    @(194,3400 mm, 11,8190 mm): Segment of C14 on F.Silkscreen
+    @(194,2600 mm, 148,6480 mm): Segment of C14 on F.Silkscreen
+    @(194,3000 mm, 148,6630 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,3800 mm, 11,8350 mm): Segment of C14 on F.Silkscreen
-    @(194,3000 mm, 11,8030 mm): Segment of C15 on F.Silkscreen
+    @(194,3000 mm, 148,6630 mm): Segment of C14 on F.Silkscreen
+    @(194,3000 mm, 148,6630 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,3000 mm, 11,8030 mm): Segment of C15 on F.Silkscreen
-    @(191,3800 mm, 19,3400 mm): Circle of C14 on F.Silkscreen
+    @(194,3000 mm, 148,6630 mm): Segment of C15 on F.Silkscreen
+    @(194,3400 mm, 148,6790 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,2600 mm, 11,7880 mm): Segment of C14 on F.Silkscreen
-    @(194,3400 mm, 11,8190 mm): Segment of C15 on F.Silkscreen
+    @(194,3800 mm, 148,6950 mm): Segment of C14 on F.Silkscreen
+    @(194,3000 mm, 148,6630 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,3000 mm, 11,8030 mm): Segment of C14 on F.Silkscreen
-    @(194,3400 mm, 11,8190 mm): Segment of C15 on F.Silkscreen
+    @(194,3000 mm, 148,6630 mm): Segment of C15 on F.Silkscreen
+    @(191,3800 mm, 156,2000 mm): Circle of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,3400 mm, 11,8190 mm): Segment of C15 on F.Silkscreen
-    @(194,3400 mm, 11,8190 mm): Segment of C14 on F.Silkscreen
+    @(194,2600 mm, 148,6480 mm): Segment of C14 on F.Silkscreen
+    @(194,3400 mm, 148,6790 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,3800 mm, 11,8350 mm): Segment of C14 on F.Silkscreen
-    @(194,3400 mm, 11,8190 mm): Segment of C15 on F.Silkscreen
+    @(194,3000 mm, 148,6630 mm): Segment of C14 on F.Silkscreen
+    @(194,3400 mm, 148,6790 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,4200 mm, 11,8510 mm): Segment of C14 on F.Silkscreen
-    @(194,3400 mm, 11,8190 mm): Segment of C15 on F.Silkscreen
+    @(194,3400 mm, 148,6790 mm): Segment of C15 on F.Silkscreen
+    @(194,3400 mm, 148,6790 mm): Segment of C14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(191,3800 mm, 19,3400 mm): Circle of C14 on F.Silkscreen
-    @(194,3400 mm, 11,8190 mm): Segment of C15 on F.Silkscreen
+    @(194,3800 mm, 148,6950 mm): Segment of C14 on F.Silkscreen
+    @(194,3400 mm, 148,6790 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(194,3800 mm, 11,8350 mm): Segment of C15 on F.Silkscreen
-    @(194,3000 mm, 11,8030 mm): Segment of C14 on F.Silkscreen
+    @(194,4200 mm, 148,7110 mm): Segment of C14 on F.Silkscreen
+    @(194,3400 mm, 148,6790 mm): Segment of C15 on F.Silkscreen
 
 ** Found 0 unconnected pads **
 

@@ -25,9 +25,9 @@ QTYS = [5, 10, 20, 30, 100]   # quantity table: every board assembled
 # JLCPCB Economic PCBA fees, from https://jlcpcb.com/help/article/pcb-assembly-price (updated 22 Oct 2026)
 SETUP, STENCIL, JOINT, EXT_FEE, CONFIRM = 8.18, 1.53, 0.0016, 3.07, 0.45
 # Not on a page we could read: estimates, check in the JLCPCB quote tool
-# bare PCB (2-layer, about 135 x 152 mm outline with cut-outs, 1.6 mm, HASL, green) and shipping to France,
+# bare PCB (2-layer, about 135 x 158 mm outline with cut-outs, 1.6 mm, HASL, green) and shipping to France,
 # low-high, by quantity
-BOARD_MM = (135, 152)
+BOARD_MM = (135, 158)
 PCB_Q = {5: (12, 22), 10: (18, 32), 20: (30, 50), 30: (40, 65), 100: (110, 170)}
 SHIP_Q = {5: (15, 25), 10: (18, 30), 20: (22, 35), 30: (28, 45), 100: (55, 95)}
 PCB_EST, SHIP_EST = PCB_Q[PCBS], SHIP_Q[PCBS]

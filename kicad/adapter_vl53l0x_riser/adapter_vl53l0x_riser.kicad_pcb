@@ -3876,7 +3876,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "to main J22 (straight pins, back)"
+		(property "Value" "to main J23 (straight pins, back)"
 			(at 0 -15.08 270)
 			(layer "B.Fab")
 			(uuid "bfdbee18-068d-47d1-96d6-9bd037a82319")

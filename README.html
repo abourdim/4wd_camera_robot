@@ -4,7 +4,7 @@ table{border-collapse:collapse;margin:.6em 0}td,th{border:1px solid #ccc;padding
 code{background:#f1efe8;padding:0 .25em;border-radius:3px}pre{background:#f1efe8;padding:.7em;overflow:auto;border-radius:6px}pre code{background:none;padding:0}
 a{color:#185fa5}img{max-width:100%}footer{margin-top:3em;font-size:.8em;color:#888}</style></head><body><h1 id="4wd-camera-robot-4wd_camera_robot">4WD camera robot (4wd_camera_robot)</h1>
 <p>A four-wheel-drive robot built around an ESP32-CAM: one 2-layer board (the chassis outline, about
-135 × 152 mm with its corner ears) carries the battery, charger, power switch, four motor drivers, four LED
+135 × 158 mm with its corner ears) carries the battery, charger, power switch, four motor drivers, four LED
 rings with NeoPixels, two OLED eyes, a time-of-flight or ultrasonic distance sensor, an IMU, bumpers and
 buttons. Designed in KiCad 9, parts chosen for hand
 soldering.</p>
@@ -17,7 +17,7 @@ soldering.</p>
   parity issues</strong>. Its 5 errors are intended courtyard overlaps between either/or footprints (fit one of
   each pair); the warnings are silkscreen, four shared holes of the either/or capacitors, and one library note.</li>
 <li>Added 9 December 2026: an <strong>HC-SR04P ultrasonic header J24</strong> (either/or with the VL53L0X J23), <strong>bulk
-  capacitors on VSYS</strong> (4700 µF C13/C14 or 10000 µF C15/C16, one per top corner), board labels renamed to
+  capacitors on VSYS</strong> (4700 µF C13/C14 or 10000 µF C15/C16, one per rear corner), board labels renamed to
   the current references, and JLCPCB files in <code>kicad/production/</code>.</li>
 <li><strong>Add-on boards</strong> in <code>kicad/</code>: an ESP32-C3 SuperMini adapter for the U1 sockets, and two risers that lift
   the HC-SR04P or the VL53L0X above the OLED eyes (all three are routed).</li>

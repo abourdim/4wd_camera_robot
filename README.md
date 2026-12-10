@@ -1,7 +1,7 @@
 # 4WD camera robot (4wd_camera_robot)
 
 A four-wheel-drive robot built around an ESP32-CAM: one 2-layer board (the chassis outline, about
-135 × 152 mm with its corner ears) carries the battery, charger, power switch, four motor drivers, four LED
+135 × 158 mm with its corner ears) carries the battery, charger, power switch, four motor drivers, four LED
 rings with NeoPixels, two OLED eyes, a time-of-flight or ultrasonic distance sensor, an IMU, bumpers and
 buttons. Designed in KiCad 9, parts chosen for hand
 soldering.
@@ -15,7 +15,7 @@ soldering.
   parity issues**. Its 5 errors are intended courtyard overlaps between either/or footprints (fit one of
   each pair); the warnings are silkscreen, four shared holes of the either/or capacitors, and one library note.
 - Added 9 December 2026: an **HC-SR04P ultrasonic header J24** (either/or with the VL53L0X J23), **bulk
-  capacitors on VSYS** (4700 µF C13/C14 or 10000 µF C15/C16, one per top corner), board labels renamed to
+  capacitors on VSYS** (4700 µF C13/C14 or 10000 µF C15/C16, one per rear corner), board labels renamed to
   the current references, and JLCPCB files in `kicad/production/`.
 - **Add-on boards** in `kicad/`: an ESP32-C3 SuperMini adapter for the U1 sockets, and two risers that lift
   the HC-SR04P or the VL53L0X above the OLED eyes (all three are routed).

@@ -3,7 +3,7 @@ h1,h2,h3{line-height:1.25}h2{border-bottom:1px solid #ddd;padding-bottom:.2em;ma
 table{border-collapse:collapse;margin:.6em 0}td,th{border:1px solid #ccc;padding:.3em .6em;vertical-align:top}th{background:#f1efe8;text-align:left}
 code{background:#f1efe8;padding:0 .25em;border-radius:3px}pre{background:#f1efe8;padding:.7em;overflow:auto;border-radius:6px}pre code{background:none;padding:0}
 a{color:#185fa5}img{max-width:100%}footer{margin-top:3em;font-size:.8em;color:#888}</style></head><body><h1 id="4wd-camera-robot-4wd_camera_robot-kicad-project-v1">4WD camera robot (4wd_camera_robot): KiCad project, v1</h1>
-<p>One 2-layer board in the chassis outline (about 135 × 152 mm with the corner ears), routed. Design intent and background are in the spec,
+<p>One 2-layer board in the chassis outline (about 135 × 158 mm with the corner ears), routed. Design intent and background are in the spec,
 <a href="../docs/4wd_camera_robot_spec.html">../docs/4wd_camera_robot_spec.html</a> (draft 0.27). The top-level
 overview is <a href="../README.html">../README.md</a>.</p>
 <h2 id="files">Files</h2>
@@ -96,7 +96,7 @@ overview is <a href="../README.html">../README.md</a>.</p>
 </tr>
 <tr>
 <td>Bulk capacitors</td>
-<td>On VSYS, one per top corner, fit one of each pair: C13/C14 4700 µF 16 V (D16 × 20 mm, LCSC C47896) or C15/C16 10000 µF 16 V (D16 × 35 mm, C240406), 7.5 mm pitch. The pairs share holes. C12 470 µF stays</td>
+<td>On VSYS, one per rear corner, fit one of each pair: C13/C14 4700 µF 16 V (D16 × 20 mm, LCSC C47896) or C15/C16 10000 µF 16 V (D16 × 35 mm, C240406), 7.5 mm pitch. The pairs share holes. C12 470 µF stays</td>
 </tr>
 <tr>
 <td>Power switching</td>
@@ -193,6 +193,12 @@ capacitors, VSYS at 0.6 mm to C15/C16) were routed on top. The screw terminal J3
   6 vias, because it has to cross the busy middle of the board. BUMP_RL was moved off J3's pad, round its right side.</li>
 <li><strong>Wire slot above J3 (10 December 2026):</strong> the B.Cu SDA, +3V3 and BUMP_FL runs that crossed the new Edge.Cuts
   slot at (142.5–147.7, 81.8–84.5) were re-routed round it, keeping 0.5 mm from the edge.</li>
+<li><strong>Longer rear and bulk capacitors moved (10 December 2026):</strong> the outline was stretched about 6 mm at the
+  rear; the rear bumpers SW8/SW9 and the corner holes moved with it, and the bulk capacitors C13–C16 moved from
+  the front corners to the rear corners. The old VSYS runs to the front corners were removed; VSYS now runs
+  0.6 mm on F.Cu to C15/C16 and BUMP_RL/RR were extended to the new switch pads. The front-left GND pour round
+  SW6 had relied on the capacitors' through-hole pads to join the bottom pour, so 2 GND vias at (104.0, 23.75)
+  and (105.0, 23.75) now stitch it.</li>
 <li><strong>Chassis outline (7 December 2026):</strong> Edge.Cuts imported from <code>chassis/chassis10.svg</code> (repo root). The bumper switches SW6–SW9
   sit on the four corner ears; SW6–SW9, C20/C21 and J2 were moved by hand to fit. BUMP_FL/FR/RL/RR run down the
   middle of each ear's 4 mm arm; USB_DM's bottom run was lifted above the rear-right notch. Ball caster CST1

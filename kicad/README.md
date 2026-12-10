@@ -1,6 +1,6 @@
 # 4WD camera robot (4wd_camera_robot): KiCad project, v1
 
-One 2-layer board in the chassis outline (about 135 × 152 mm with the corner ears), routed. Design intent and background are in the spec,
+One 2-layer board in the chassis outline (about 135 × 158 mm with the corner ears), routed. Design intent and background are in the spec,
 [../docs/4wd_camera_robot_spec.html](../docs/4wd_camera_robot_spec.html) (draft 0.27). The top-level
 overview is [../README.md](../README.md).
 
@@ -30,7 +30,7 @@ overview is [../README.md](../README.md).
 | USB and programming | USB-C data port J4 (rear) → USBLC6-2SC6 (U2) → CH340C (U5); BOOT button SW1 on IO0. No EN pin on the ESP32-CAM header, so no reset or auto-boot: flashing needs a power cycle |
 | Charging | Second USB-C J2 (charge only); each port feeds the TP4056 (U3) through its own B5819W; red CHG / green FULL LEDs |
 | Battery | 1 × 18650 holder BT1, LiPo on J1 (JST-PH) or wires on the 2-pin screw terminal J3 (Phoenix MPT 2.54 mm, added 10 December 2026); DW01A (U4) + 2 × AO3400A protection |
-| Bulk capacitors | On VSYS, one per top corner, fit one of each pair: C13/C14 4700 µF 16 V (D16 × 20 mm, LCSC C47896) or C15/C16 10000 µF 16 V (D16 × 35 mm, C240406), 7.5 mm pitch. The pairs share holes. C12 470 µF stays |
+| Bulk capacitors | On VSYS, one per rear corner, fit one of each pair: C13/C14 4700 µF 16 V (D16 × 20 mm, LCSC C47896) or C15/C16 10000 µF 16 V (D16 × 35 mm, C240406), 7.5 mm pitch. The pairs share holes. C12 470 µF stays |
 | Power switching | Soft power button SW2 or slide switch SW3 (fit one); AO3401A P-FETs for reverse block, load sharing and the main switch; power hold from the XL9535 |
 | 3.3 V | TPS63001 buck-boost (U6, VSON-10) with 1.5 µH L1 |
 | Motors | 4 × N20 on brackets M3–M6; 4 × L9110S drivers (U14, U15, U17, U18); motor pads J6, J8, J15, J17 next to the drivers, each with a parallel 2-pin pad near its motor (J7, J9, J16, J18).* The 3D view shows 43 mm mecanum wheels (top rollers form an X seen from above: FL and RR hand A, FR and RL hand B); `scripts/set_mecanum.py plain` switches back to the plain wheels, `scripts/make_mecanum_wrl.py` rebuilds the models. Renders: `outputs/renders/render_mecanum_top.png`, `render_mecanum_iso.png` |
@@ -82,6 +82,12 @@ capacitors, VSYS at 0.6 mm to C15/C16) were routed on top. The screw terminal J3
   6 vias, because it has to cross the busy middle of the board. BUMP_RL was moved off J3's pad, round its right side.
 - **Wire slot above J3 (10 December 2026):** the B.Cu SDA, +3V3 and BUMP_FL runs that crossed the new Edge.Cuts
   slot at (142.5–147.7, 81.8–84.5) were re-routed round it, keeping 0.5 mm from the edge.
+- **Longer rear and bulk capacitors moved (10 December 2026):** the outline was stretched about 6 mm at the
+  rear; the rear bumpers SW8/SW9 and the corner holes moved with it, and the bulk capacitors C13–C16 moved from
+  the front corners to the rear corners. The old VSYS runs to the front corners were removed; VSYS now runs
+  0.6 mm on F.Cu to C15/C16 and BUMP_RL/RR were extended to the new switch pads. The front-left GND pour round
+  SW6 had relied on the capacitors' through-hole pads to join the bottom pour, so 2 GND vias at (104.0, 23.75)
+  and (105.0, 23.75) now stitch it.
 - **Chassis outline (7 December 2026):** Edge.Cuts imported from `chassis/chassis10.svg` (repo root). The bumper switches SW6–SW9
   sit on the four corner ears; SW6–SW9, C20/C21 and J2 were moved by hand to fit. BUMP_FL/FR/RL/RR run down the
   middle of each ear's 4 mm arm; USB_DM's bottom run was lifted above the rear-right notch. Ball caster CST1
