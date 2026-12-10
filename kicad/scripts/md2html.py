@@ -26,9 +26,13 @@ def convert(path):
     m = re.search(r'^#\s+(.+)$', src, re.M)
     title = html.escape(re.sub(r'[`*]', '', m.group(1)).strip()) if m else os.path.basename(path)
     out = os.path.splitext(path)[0] + '.html'
-    page = ('<!doctype html><html><head><meta charset="utf-8"><title>%s</title><style>%s</style></head><body>%s'
+    # Arabic pages (*_ar.md) read right to left.
+    rtl = path.endswith('_ar.md')
+    head = '<html lang="ar" dir="rtl">' if rtl else '<html>'
+    css = CSS + ('th{text-align:right}' if rtl else '')
+    page = ('<!doctype html>%s<head><meta charset="utf-8"><title>%s</title><style>%s</style></head><body>%s'
             '<footer>Generated from %s by kicad/scripts/md2html.py. Edit the .md file, then run the script again.</footer></body></html>\n'
-            % (title, CSS, body, html.escape(os.path.basename(path))))
+            % (head, title, css, body, html.escape(os.path.basename(path))))
     open(out, 'w', encoding='utf-8').write(page)
     print(os.path.relpath(out, ROOT))
 
