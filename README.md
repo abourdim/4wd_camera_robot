@@ -36,7 +36,7 @@ soldering.
 | `kicad/kicad_parts/` | Project symbol library, footprint library and 3D models (`4wd_camera_robot`) |
 | `kicad/outputs/` | Generated files: BOM, schematic PDF, netlist, ERC/DRC reports, renders |
 | `kicad/scripts/` | Python scripts that generated the first schematic and board, plus helpers such as `md2html.py` |
-| `docs/` | Spec ([4wd_camera_robot_spec.html](docs/4wd_camera_robot_spec.html)), [to do before selling](docs/todo.md), [enhancements](docs/enhancements.md), [two-cell battery study](docs/battery_2cell_study.md), hardware explainers, design-session export, LED ring channel map |
+| `docs/` | Spec ([4wd_camera_robot_spec.html](docs/4wd_camera_robot_spec.html)), [order and cost](docs/order_and_cost.html) (from the older v1 board, to regenerate), [to do before selling](docs/todo.md), [enhancements](docs/enhancements.md), [two-cell battery study](docs/battery_2cell_study.md), hardware explainers, design-session export, LED ring channel map |
 | `kicad/adapter_c3_supermini/` | ESP32-C3 SuperMini plug-in adapter board |
 | `kicad/adapter_sr04_riser/`, `kicad/adapter_vl53l0x_riser/` | Riser boards that lift the HC-SR04P and the VL53L0X above the OLEDs |
 | `kicad/production/` | Fabrication Toolkit output for JLCPCB (gerber zip, BOM, positions) |
