@@ -9,7 +9,7 @@
 	(paper "A4")
 	(title_block
 		(title "4wd_camera_robot")
-		(date "2026-12-09")
+		(date "2026-12-10")
 		(rev "v1")
 		(company "workshop-diy")
 	)
@@ -81741,7 +81741,7 @@
 			)
 		)
 	)
-	(gr_text "2026-12-08"
+	(gr_text "2026-12-10"
 		(at 70.75 44.74 90)
 		(layer "F.SilkS")
 		(uuid "3c6fa371-5212-4bc9-99a7-284ab53810e5")
@@ -82005,7 +82005,7 @@
 			)
 		)
 	)
-	(gr_text "4wd_camera_robot"
+	(gr_text "4wd_camera_robot v1"
 		(at 69.4 44.74 90)
 		(layer "F.SilkS")
 		(uuid "a0f74593-423e-4939-8bb1-244c1b4fc2d8")

@@ -17,24 +17,25 @@ C28,0805,1,1µF,C344178
 D5,0805,1,red CHG,C7496834
 D6,0805,1,green FULL,C7496832
 J1,JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal,1,LiPo JST-PH,C173752
-J10,PinSocket_1x04_P2.54mm_Horizontal,1,OLED R 0x3C (ch 1),C54876733
-J11,GY-521_MPU6050_PinSocket_1x08_Vertical,1,GY-521 IMU,C42431840
-J12,PinSocket_1x04_P2.54mm_Vertical,1,OLED L flat (alt J7),C2718488
-J13,PinSocket_1x04_P2.54mm_Vertical,1,OLED R flat (alt J8),C2718488
-J14,PinHeader_1x02_P2.54mm_Vertical,1,Motor RL,"pads only: motor wires soldered next to the driver (or MX128 C5188442 terminal, in stock)"
-"J15, J17, J6, J7, J8",PinHeader_1x02_P2.54mm_Vertical,5,Motor FR,"pads only: motor wires soldered next to the driver (or MX128 C5188442 terminal, in stock)"
-J16,PinHeader_1x02_P2.54mm_Vertical,1,Motor RR,"pads only: motor wires soldered next to the driver (or MX128 C5188442 terminal, in stock)"
-J18,PinHeader_1x03_P2.54mm_Vertical,1,Servo M2,C2337
-J19,PinHeader_1x03_P2.54mm_Vertical,1,Servo M1,C2337
+J10,PinSocket_1x04_P2.54mm_Horizontal,1,OLED L 0x3C (ch 0),C54876733
+J11,PinSocket_1x04_P2.54mm_Horizontal,1,OLED R 0x3C (ch 1),C54876733
+J12,GY-521_MPU6050_PinSocket_1x08_Vertical,1,GY-521 IMU,C42431840
+J13,PinSocket_1x04_P2.54mm_Vertical,1,OLED L flat (alt J7),C2718488
+J14,PinSocket_1x04_P2.54mm_Vertical,1,OLED R flat (alt J8),C2718488
+J15,PinHeader_1x02_P2.54mm_Vertical,1,Motor RL,"pads only: motor wires soldered next to the driver (or MX128 C5188442 terminal, in stock)"
+"J16, J18, J7, J8, J9",PinHeader_1x02_P2.54mm_Vertical,5,Motor FR,"pads only: motor wires soldered next to the driver (or MX128 C5188442 terminal, in stock)"
+J17,PinHeader_1x02_P2.54mm_Vertical,1,Motor RR,"pads only: motor wires soldered next to the driver (or MX128 C5188442 terminal, in stock)"
+J19,PinHeader_1x03_P2.54mm_Vertical,1,Servo M2,C2337
 J2,USB_C_Receptacle_HRO_TYPE-C-31-M-17_HandSolder,1,USB-C charge,C283540
-J20,PinHeader_1x03_P2.54mm_Vertical,1,Servo 3,C2337
-J21,PinHeader_1x03_P2.54mm_Vertical,1,Servo 4,C2337
-J22,PinSocket_1x06_P2.54mm_Horizontal,1,VL53L0X,C54876735
-J23,PinSocket_1x04_P2.54mm_Vertical,1,HC-SR04P 3V3 ultrasonic,1x4 2.54 mm female header; 3.3 V HC-SR04P/RCWL-9610 module bought separately
-J3,USB_C_Receptacle_HRO_TYPE-C-31-M-12_HandSolder,1,USB-C,C165948
-J4,PinHeader_1x10_P2.54mm_Vertical,1,PWM 8-15,C2337
-J5,PinHeader_1x02_P2.54mm_Vertical,1,Motor FL,"pads only: motor wires soldered next to the driver (or MX128 C5188442 terminal, in stock)"
-J9,PinSocket_1x04_P2.54mm_Horizontal,1,OLED L 0x3C (ch 0),C54876733
+J20,PinHeader_1x03_P2.54mm_Vertical,1,Servo M1,C2337
+J21,PinHeader_1x03_P2.54mm_Vertical,1,Servo 3,C2337
+J22,PinHeader_1x03_P2.54mm_Vertical,1,Servo 4,C2337
+J23,PinSocket_1x06_P2.54mm_Horizontal,1,VL53L0X,C54876735
+J24,PinSocket_1x04_P2.54mm_Vertical,1,HC-SR04P 3V3 ultrasonic,1x4 2.54 mm female header; 3.3 V HC-SR04P/RCWL-9610 module bought separately
+J3,"TerminalBlock_Phoenix_MPT-0,5-2-2.54_1x02_P2.54mm_Horizontal",1,Screw_Terminal_01x02,C5188442
+J4,USB_C_Receptacle_HRO_TYPE-C-31-M-12_HandSolder,1,USB-C,C165948
+J5,PinHeader_1x10_P2.54mm_Vertical,1,PWM 8-15,C2337
+J6,PinHeader_1x02_P2.54mm_Vertical,1,Motor FL,"pads only: motor wires soldered next to the driver (or MX128 C5188442 terminal, in stock)"
 L1,L_Changjiang_FXL0630,1,1.5µH,C167217
 "M1, M2",SG90_Mount_NoHeader,2,SG90,"SG90 servo, bought separately"
 "Q1, Q2, Q6",SOT-23_Handsoldering,3,AO3401A,C15127

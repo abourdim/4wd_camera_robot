@@ -194,7 +194,6 @@ SW7, and C13/C14 (which sit on top of C16/C15). Pin labels on the add-on boards 
   (`../chassis/chassis.lbrn2`).
 - **BOM:** `outputs/4wd_camera_robot_bom.csv` misses J24 and C13–C16; `production/bom.csv` is current.
   The schematic PDF was regenerated on 10 December 2026.
-- **Risers:** both riser boards are placed but not routed.
 - **Motor pad values:** J7, J9, J16, J18 all read "Motor FR" on the board.
 - **IMU orientation:** the socket is the v8 footprint (module standing up); the spec had it lying flat.
 - **Ring LEDs near the OLED sockets:** check the OLED modules clear the nearest ring LEDs when fitted.

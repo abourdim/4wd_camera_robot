@@ -15,7 +15,7 @@ A small vertical board that plugs into the main board's **J23** right-angle sock
 | D1, R1 | power LED on the front, marked PWR: red 0805 LED (C7496834) with 1 kΩ (C95781) from +3V3, about 1.3 mA. It lights when the sensor has power |
 | Logo | WORKSHOP DIY in gold (copper with the mask open), copied from the main board, on the front |
 | QR code (G1) | Links to the project page, https://github.com/abourdim/4wd_camera_robot. 11.5 × 11.5 mm on the back silkscreen, reading correctly from below (white background, dark modules show the mask; 0.35 mm modules with a 2-module border). **Parked to the right of the board: place it by hand** |
-| State | Schematic and placement done (ERC 0 / 0, DRC 0 errors). **Not routed**: 11 connections to route by hand (the 6 pin-to-pin tracks, plus C1, R1 and D1). |
+| State | **Routed** (10 December 2026): ERC 0, DRC 0 errors, 0 unconnected. The 6 pin-to-pin runs are straight tracks on the back (0.5 mm for VIN/GND, 0.3 mm for the signals), clear of the front copper logo; C1, R1 and D1 join them on the front through 2 vias. |
 
 ## Coordinates and heights
 

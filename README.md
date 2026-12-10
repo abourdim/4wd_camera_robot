@@ -18,12 +18,12 @@ soldering.
   capacitors on VSYS** (4700 µF C13/C14 or 10000 µF C15/C16, one per top corner), board labels renamed to
   the current references, and JLCPCB files in `kicad/production/`.
 - **Add-on boards** in `kicad/`: an ESP32-C3 SuperMini adapter for the U1 sockets, and two risers that lift
-  the HC-SR04P or the VL53L0X above the OLED eyes (the risers are not routed yet).
+  the HC-SR04P or the VL53L0X above the OLED eyes (all three are routed).
 - v1 changes from the spec draft 0.26: the front sensor bar is gone (no floor IR sensors, one VL53L0X instead
   of three, no Qwiic socket), the LED rings use 4 × PCF8574AM, the I/O expander is an XL9535, the OLED
   I²C switch moved to 0x71, and the auto-boot transistor was removed.
 - Still open: more mounting holes, `kicad/outputs/` BOM refresh (`kicad/production/bom.csv` is current),
-  IMU orientation, routing the two risers. See
+  IMU orientation. See
   [kicad/README.md](kicad/README.md#open-items).
 - To make the design ready to sell (firmware, testing, guides, license, buyer package, a cheaper Lite version):
   see [docs/todo.md](docs/todo.md) and [docs/enhancements.md](docs/enhancements.md).
