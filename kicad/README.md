@@ -213,5 +213,5 @@ overwrite that work. The scripts also still contain the Windows paths they were 
 | `route.py`, `textfit.py`, `silk.py`, `silkclip.py` | Schematic wiring, text placement, silkscreen placement and clipping |
 | `fill_zones.py` | Refill the GND pours |
 | `review.py`, `analyze.py` | Placement and board checks |
-| `order_cost.py` | Fetch live JLCPCB/LCSC prices and write `docs/order_and_cost.html` (costs for 5 to 100 boards). Merged from the old `v1-one-board` branch: its off-board part list still names the older references, update it before rerunning |
+| `order_cost.py` | Fetch live JLCPCB/LCSC prices and write [`docs/order_and_cost.html`](../docs/order_and_cost.html) (costs for 5 to 100 boards). Reads `production/bom.csv` and the board; either/or alternatives are listed in `ALTERNATIVES` at the top. Run from the repo root after regenerating the production files |
 | `md2html.py` | Make the `.html` version of every Markdown doc. Run it after editing any `.md` file |

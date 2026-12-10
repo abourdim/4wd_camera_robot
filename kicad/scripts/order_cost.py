@@ -1,6 +1,7 @@
 """Build docs/order_and_cost.html: JLCPCB order steps and cost estimate for the v1 board.
 
-Reads the schematic BOM (kicad/outputs/4wd_camera_robot_bom.csv) and the board (side, SMD/THT, pad count),
+Reads the production BOM (kicad/production/bom.csv, from the Fabrication Toolkit) and the board (side, SMD/THT,
+pad count, DNP flags),
 looks up live stock and prices on the JLCPCB parts API and LCSC, and writes one HTML page.
 
     python3 kicad/scripts/order_cost.py            # from the repo root
@@ -9,12 +10,13 @@ Assumptions (edit the constants below):
   - 5 bare boards, 2 assembled by JLCPCB Economic PCBA, top side only.
   - JLC places every top-side SMD part with an LCSC number that is not DNP.
   - Bottom SMD parts, all through-hole parts and the off-board modules are bought separately and hand-soldered.
+  - Either/or footprints count once: the alternative in ALTERNATIVES below is left out, like a DNP part.
 """
 import csv, datetime, html, json, math, os, re, time, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 K = os.path.join(ROOT, 'kicad')
-BOM = os.path.join(K, 'outputs', '4wd_camera_robot_bom.csv')
+BOM = os.path.join(K, 'production', 'bom.csv')
 PCB = os.path.join(K, '4wd_camera_robot.kicad_pcb')
 OUT = os.path.join(ROOT, 'docs', 'order_and_cost.html')
 
@@ -23,23 +25,33 @@ QTYS = [5, 10, 20, 30, 100]   # quantity table: every board assembled
 # JLCPCB Economic PCBA fees, from https://jlcpcb.com/help/article/pcb-assembly-price (updated 22 Oct 2026)
 SETUP, STENCIL, JOINT, EXT_FEE, CONFIRM = 8.18, 1.53, 0.0016, 3.07, 0.45
 # Not on a page we could read: estimates, check in the JLCPCB quote tool
-# bare PCB (2-layer 84 x 130 mm, 1.6 mm, HASL, green) and shipping to France, low-high, by quantity
-PCB_Q = {5: (5, 10), 10: (8, 14), 20: (12, 20), 30: (16, 26), 100: (45, 70)}
+# bare PCB (2-layer, about 135 x 152 mm outline with cut-outs, 1.6 mm, HASL, green) and shipping to France,
+# low-high, by quantity
+BOARD_MM = (135, 152)
+PCB_Q = {5: (12, 22), 10: (18, 32), 20: (30, 50), 30: (40, 65), 100: (110, 170)}
 SHIP_Q = {5: (15, 25), 10: (18, 30), 20: (22, 35), 30: (28, 45), 100: (55, 95)}
 PCB_EST, SHIP_EST = PCB_Q[PCBS], SHIP_Q[PCBS]
 VAT = 0.20                 # French VAT, collected at checkout (IOSS)
 
 OFFBOARD = [  # (item, qty per robot, typical unit price USD, note): estimates, not live prices
     ('ESP32-CAM module with OV2640 camera (AI-Thinker)', 1, 6.0, 'U1, plugs into two 1x8 sockets'),
-    ('0.96" OLED, I²C, SSD1306, 4 pins (GND VCC SCL SDA)', 2, 2.5, 'J7, J8: check the pin order matches the board'),
-    ('GY-521 MPU-6050 IMU module', 1, 1.5, 'J9'),
-    ('VL53L1X time-of-flight module, 6 pins', 1, 5.0, 'J12: check the pin order matches the board before buying'),
-    ('N20 gear motor (3-6 V) with bracket', 4, 3.0, 'M1-M4'),
-    ('Wheel for N20 shaft (3 mm D-shaft)', 4, 1.0, ''),
-    ('18650 Li-ion cell', 1, 4.0, 'unprotected is fine: the board has DW01A protection'),
-    ('18650 holder MPD BH-18650-PC', 1, 3.0, 'BT1: out of stock at LCSC, buy at Mouser, Digikey or AliExpress'),
     ('1x8 female headers for the ESP32-CAM (2 per robot)', 2, 0.15, 'the U1 footprint is the socket pair'),
+    ('0.96" OLED, I²C, SSD1306, 4 pins (GND VCC SCL SDA)', 2, 2.5, 'J10, J11 (or flat on J13, J14): check the pin order'),
+    ('GY-521 MPU-6050 IMU module', 1, 1.5, 'J12'),
+    ('VL53L0X time-of-flight module, 6 pins', 1, 3.0, 'J23 (or a 3.3 V HC-SR04P on J24 instead, about the same price)'),
+    ('N20 gear motor (3 V, 300 rpm) with bracket', 4, 3.0, 'M3-M6'),
+    ('43 mm mecanum wheel for N20 (3 mm D-shaft)', 4, 2.5, '2 of hand A, 2 of hand B'),
+    ('SG90 micro servo', 2, 2.0, 'M1, M2'),
+    ('Ball caster W420 with 2 x M3 6.5 mm standoffs', 1, 1.0, 'CST1, front'),
+    ('18650 Li-ion cell', 1, 4.0, 'unprotected is fine: the board has DW01A protection'),
 ]
+# Either/or footprints: the second one of each pair is not bought (default build)
+ALTERNATIVES = {
+    'J13': 'flat OLED socket, alternative to J10', 'J14': 'flat OLED socket, alternative to J11',
+    'J24': 'HC-SR04P socket, alternative to the VL53L0X on J23',
+    'J1': 'LiPo connector, alternative to the 18650 holder BT1', 'J3': 'screw terminal, alternative to BT1',
+    'SW2': 'push-button power switch, alternative to the slide switch SW3',
+}
 
 JLC_URL = 'https://jlcpcb.com/api/overseas-pcb-order/v1/shoppingCart/smtGood/selectSmtComponentList'
 LCSC_URL = 'https://wmsc.lcsc.com/ftps/wm/product/detail?productCode='
@@ -80,7 +92,7 @@ def board_info():
     for f in re.split(r'\n\t\(footprint ', s)[1:]:
         ref = re.search(r'\(property "Reference" "([^"]+)"', f).group(1)
         attr = re.search(r'\(attr ([^)]*)\)', f)
-        info[ref] = dict(bottom=re.search(r'\(layer "([^"]+)"\)', f).group(1) == 'B.Cu',
+        info[ref] = dict(bottom=re.search(r'\(layer "([^"]+)"\)', f).group(1) == 'B.Cu', dnp=bool(attr and 'dnp' in attr.group(1)) or '(dnp yes)' in f,
                          smd=bool(attr and 'smd' in attr.group(1)),
                          pads=len(re.findall(r'\n\t\t\(pad "[^"]*" (?:smd|thru_hole)', f)))
     return info
@@ -92,14 +104,26 @@ def money(x):
 
 def main():
     fp = board_info()
-    rows = list(csv.DictReader(open(BOM, encoding='utf-8')))
+    rows = []
+    for r in csv.DictReader(open(BOM, encoding='utf-8-sig')):
+        refs = [x for x in re.split(r'[,\s]+', r['Designator'].strip()) if x]
+        code = r['LCSC Part #'].strip()
+        if not re.fullmatch(r'C\d+', code):
+            code = ''
+        keep = [x for x in refs if x not in ALTERNATIVES and not fp.get(x, {}).get('dnp')]
+        for x in refs:
+            if x not in keep:
+                why = ('alternative: ' + ALTERNATIVES[x]) if x in ALTERNATIVES else 'not fitted (DNP)'
+                rows.append(dict(Refs=x, Value=r['Value'], LCSC='', DNP=why))
+        if keep:
+            rows.append(dict(Refs=','.join(keep), Value=r['Value'], LCSC=code, DNP=''))
     jlc_lines, hand_lines, skipped = [], [], []
     cache = {}
     for r in rows:
         refs = re.split(r'[,\s]+', r['Refs'].strip())
         code = r['LCSC'].strip()
         if r['DNP'] or not code:
-            skipped.append((r, 'not fitted (DNP)' if r['DNP'] else 'no part to buy (pads or module)'))
+            skipped.append((r, r['DNP'] or 'no part to buy (pads only, or a module listed below)'))
             continue
         top_smd = [x for x in refs if x in fp and fp[x]['smd'] and not fp[x]['bottom']]
         other = [x for x in refs if x not in top_smd]
@@ -157,7 +181,7 @@ def main():
     off_total = off_per_robot * ASSEMBLED
     lo = PCB_EST[0] + asm + parts_jlc + SHIP_EST[0]
     hi = PCB_EST[1] + asm + parts_jlc + SHIP_EST[1]
-    today = datetime.date.today().strftime('%-d %B %Y')
+    d0 = datetime.date.today(); today = '%d %s' % (d0.day, d0.strftime('%B %Y'))
     out_of_stock = [x for x in jlc_lines if not x['j'] or x['j']['stock'] < x['n']] + \
                    [x for x in hand_lines if x['stock'] < x['buy']]
 
@@ -268,7 +292,7 @@ VAT (20 %) is not included.</p>
 
 <h2>Detail for {PCBS} boards</h2>
 <table><tr>{H % 'Item'}{H % 'Cost'}{H % 'Source'}</tr>
-{tr(['{} bare PCBs, 2-layer, 84 × 130 mm'.format(PCBS), '{} – {} (estimate)'.format(money(PCB_EST[0]), money(PCB_EST[1])), 'JLCPCB quote tool'])}
+{tr(['{} bare PCBs, 2-layer, {} × {} mm'.format(PCBS, *BOARD_MM), '{} – {} (estimate)'.format(money(PCB_EST[0]), money(PCB_EST[1])), 'JLCPCB quote tool'])}
 {tr(['Assembly fees: setup {}, stencil {}, {} joints × {} boards, {} Extended part types × {}, placement check {}'.format(money(SETUP), money(STENCIL), joints, ASSEMBLED, len(ext_fee_lines), money(EXT_FEE), money(CONFIRM)), money(asm), 'JLCPCB price page'])}
 {tr(['JLC-placed parts for {} boards ({} lines)'.format(ASSEMBLED, len(jlc_lines)), money(parts_jlc), 'JLCPCB parts library'])}
 {tr(['Shipping to France', '{} – {} (estimate)'.format(money(SHIP_EST[0]), money(SHIP_EST[1])), 'JLCPCB checkout'])}
@@ -283,17 +307,18 @@ round part quantities up; the parts total above does not include that.</div>
 
 <h2>Before ordering</h2>
 <ol>
-<li><strong>Update the board from the schematic</strong>: in the PCB editor, <em>Tools → Update PCB from Schematic</em> (F8).
-This copies the new LCSC numbers and the DNP flags (SW2, J1) into the footprints. The plugin reads the board, not the schematic.</li>
-<li><strong>Regenerate the production files</strong> with the JLCPCB Fabrication Toolkit button. Tick <em>Exclude DNP</em> so SW2 and J1 stay
-out of the BOM. The files land in <code>kicad/production/</code>: Gerber zip, <code>bom.csv</code>, <code>positions.csv</code>.</li>
+<li><strong>Choose the either/or parts.</strong> This page prices the default build: OLEDs upright (J10, J11), VL53L0X on J23,
+18650 holder BT1, slide switch SW3, 4700 µF bulk capacitors C13/C14. Mark the alternatives you don't fit as DNP
+(J13, J14, J24, J1, J3, SW2, C15, C16) and tick <em>Exclude DNP</em> in the Fabrication Toolkit, so JLCPCB doesn't buy them.</li>
+<li><strong>Regenerate the production files</strong> with the JLCPCB Fabrication Toolkit button after any change. The files land in
+<code>kicad/production/</code>: Gerber zip, <code>bom.csv</code>, <code>positions.csv</code>.</li>
 <li><strong>Out of stock now</strong> (rows in red below):<ul>{oos}</ul></li>
 </ol>
 
 <h2>JLCPCB order, step by step</h2>
 <ol>
 <li>Go to <a href="https://cart.jlcpcb.com/quote">cart.jlcpcb.com/quote</a> and upload <code>kicad/production/4wd_camera_robot_v1.zip</code>.</li>
-<li>PCB options: 2 layers, 84 × 130 mm (read from the Gerbers), quantity {PCBS}, thickness 1.6 mm, HASL lead-free or HASL,
+<li>PCB options: 2 layers, about {BOARD_MM[0]} × {BOARD_MM[1]} mm (read from the Gerbers), quantity {PCBS}, thickness 1.6 mm, HASL lead-free or HASL,
 any colour (green is cheapest and fastest), other options at their defaults.</li>
 <li>Turn on <strong>PCB Assembly</strong>: <em>Economic</em>, <em>Top side</em>, quantity <strong>{ASSEMBLED}</strong>,
 tooling holes "Added by JLCPCB", "Confirm parts placement" <em>Yes</em> (costs {money(CONFIRM)}, worth it for the rotation check).</li>
@@ -303,7 +328,7 @@ not placed; leave them unticked. Check that every top-side SMD line below is tic
 <li><strong>Check the placement preview</strong> part by part. The plugin corrects the rotation for standard KiCad footprints, but these
 board footprints are custom and need a careful look: pin 1 or polarity must match the silkscreen.
 <ul><li>L9110S (<code>so-8_HandSolder</code>), TP4056 (<code>ESOP-8_EP</code>), TPS63001 (VSON-10)</li>
-<li>XL-5050RGBC-2812B NeoPixels (5050), the two USB-C sockets, the TS665TP buttons, the 470 µF capacitor</li>
+<li>XL-5050RGBC-2812B NeoPixels (5050), the two USB-C sockets, the B3FS buttons, the 470 µF capacitor</li>
 <li>SOT-23 transistors and SOT-23-6 chips, SOIC-16 and TSSOP chips (usually right, but look at pin 1)</li>
 <li>Diodes and LEDs: the cathode bar must match the silkscreen</li></ul>
 If one is wrong, rotate it in the preview, or add a <code>JLCPCB Rotation Offset</code> field to that symbol and regenerate.</li>
@@ -317,7 +342,7 @@ If one is wrong, rotate it in the preview, or add a <code>JLCPCB Rotation Offset
 {tr(['', '', '', '', '', '', 'Total', money(parts_jlc)], 'total')}</table>
 
 <h2>Parts you solder by hand (LCSC order)</h2>
-<p>Bottom-side SMD parts (4 NeoPixels and 4 × 100 nF under the rings), all through-hole parts on top, and BT1. "Buy" is the
+<p>Bottom-side SMD parts, all through-hole parts and BT1. "Buy" is the
 need for {ASSEMBLED} boards rounded up to LCSC's minimum order. You can add these to the same JLCPCB order as
 "parts only", or order them from <a href="https://www.lcsc.com">lcsc.com</a>.</p>
 <table><tr>{H % 'Refs'}{H % 'Value'}{H % 'LCSC'}{H % 'Need'}{H % 'Buy'}{H % 'LCSC stock'}{H % 'Unit'}{H % 'Cost'}</tr>{hand_rows}
@@ -330,8 +355,9 @@ need for {ASSEMBLED} boards rounded up to LCSC's minimum order. You can add thes
 
 <h2>Not bought</h2>
 <table><tr>{H % 'Refs'}{H % 'Value'}{H % 'Why'}</tr>{skip_rows}</table>
-<p>Default build: slide switch SW3 and the 18650 holder BT1 are fitted; SW2 (12 × 12 push button) and J1 (LiPo JST-PH) are
-marked DNP in the schematic. To build the other option, clear DNP on SW2 or J1 and set it on SW3 or BT1.</p>
+<p>Default build: OLEDs upright on J10/J11, VL53L0X on J23, 18650 holder BT1, slide switch SW3, 4700 µF capacitors
+C13/C14. The alternatives above are left out of the cost. To price another build, edit <code>ALTERNATIVES</code> in the
+script (C15/C16 are already DNP on the board) and run it again.</p>
 </body></html>'''
     open(OUT, 'w', encoding='utf-8').write(page)
     print('wrote', OUT)
