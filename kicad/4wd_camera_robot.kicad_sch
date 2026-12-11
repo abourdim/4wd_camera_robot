@@ -6,189 +6,11 @@
 	(paper "A0")
 	(title_block
 		(title "4wd_camera_robot")
-		(date "2026-12-10")
-		(rev "v1")
+		(date "2026-12-11")
+		(rev "v2")
 		(company "workshop-diy")
 	)
 	(lib_symbols
-		(symbol "Regulator_Linear:AP2112K-3.3"
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at -5.08 5.715 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "AP2112K-3.3"
-				(at 0 5.715 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-				(at 0 8.255 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP2112.pdf"
-				(at 0 2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "linear regulator ldo fixed positive"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "SOT?23?5*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "AP2112K-3.3_0_1"
-				(rectangle
-					(start -5.08 4.445)
-					(end 5.08 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "AP2112K-3.3_1_1"
-				(pin power_in line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(name "VIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 0 0)
-					(length 2.54)
-					(name "EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 5.08 0 180)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 7.62 2.54 180)
-					(length 2.54)
-					(name "VOUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "4wd_camera_robot:DS037-01C-30-C"
 			(pin_names
 				(offset 0.762)
@@ -9602,7 +9424,6 @@
 			)
 			(embedded_fonts no)
 		)
-
 		(symbol "Device:LED"
 			(pin_numbers
 				(hide yes)
@@ -12501,6 +12322,184 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Regulator_Linear:AP2112K-3.3"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -5.08 5.715 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "AP2112K-3.3"
+				(at 0 5.715 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+				(at 0 8.255 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP2112.pdf"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "linear regulator ldo fixed positive"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23?5*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "AP2112K-3.3_0_1"
+				(rectangle
+					(start -5.08 4.445)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "AP2112K-3.3_1_1"
+				(pin power_in line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 5.08 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Regulator_Switching:MT3608"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -12696,7 +12695,6 @@
 			)
 			(embedded_fonts no)
 		)
-
 		(symbol "Switch:SW_Push"
 			(pin_numbers
 				(hide yes)
@@ -14636,6 +14634,19 @@
 		(uuid 8e861a1a-2bfc-4e57-9231-73f429930097)
 	)
 	(rectangle
+		(start 913.02 205.49)
+		(end 985.02 293.83)
+		(stroke
+			(width 0.2)
+			(type dash)
+			(color 72 72 72 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 938494ce-cf71-4c92-b6bd-2412f3cf3f16)
+	)
+	(rectangle
 		(start 838.02 205.49)
 		(end 910.02 293.83)
 		(stroke
@@ -14651,19 +14662,6 @@
 	(rectangle
 		(start 763.02 205.49)
 		(end 835.02 293.83)
-		(stroke
-			(width 0.2)
-			(type dash)
-			(color 72 72 72 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid 938494ce-cf71-4c92-b6bd-2412f3cf3f16)
-	)
-	(rectangle
-		(start 913.02 205.49)
-		(end 985.02 293.83)
 		(stroke
 			(width 0.2)
 			(type dash)
@@ -21216,7 +21214,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00ee8c34-fd68-4510-8500-0e2d1bfc4be5")
-		(property "Reference" "#PWR0294"
+		(property "Reference" "#PWR0290"
 			(at 1010.92 538.48 0)
 			(effects
 				(font
@@ -21265,7 +21263,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0294")
+					(reference "#PWR0290")
 					(unit 1)
 				)
 			)
@@ -21280,7 +21278,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0168f4ed-af42-4d4c-9824-7503debe0caa")
-		(property "Reference" "#PWR0300"
+		(property "Reference" "#PWR0296"
 			(at 1010.92 546.1 0)
 			(effects
 				(font
@@ -21329,7 +21327,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0300")
+					(reference "#PWR0296")
 					(unit 1)
 				)
 			)
@@ -21344,7 +21342,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "01aae05c-0af9-4c69-97ae-d0c6608947c7")
-		(property "Reference" "#PWR0228"
+		(property "Reference" "#PWR0224"
 			(at 439.42 416.56 0)
 			(effects
 				(font
@@ -21393,7 +21391,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0228")
+					(reference "#PWR0224")
 					(unit 1)
 				)
 			)
@@ -21408,7 +21406,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "035980db-7c12-4fad-9b8f-1f6c1ea821cc")
-		(property "Reference" "#PWR064"
+		(property "Reference" "#PWR060"
 			(at 800.1 142.24 0)
 			(effects
 				(font
@@ -21457,7 +21455,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR064")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -21536,7 +21534,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "03e8d862-e8fa-4f13-920a-1c003849e88e")
-		(property "Reference" "#PWR0139"
+		(property "Reference" "#PWR0135"
 			(at 777.24 251.46 0)
 			(effects
 				(font
@@ -21585,7 +21583,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0139")
+					(reference "#PWR0135")
 					(unit 1)
 				)
 			)
@@ -21694,7 +21692,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "050388e7-33a5-4cb1-b710-cbc90bcf95f4")
-		(property "Reference" "#PWR0287"
+		(property "Reference" "#PWR0283"
 			(at 919.48 533.4 0)
 			(effects
 				(font
@@ -21743,7 +21741,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0287")
+					(reference "#PWR0283")
 					(unit 1)
 				)
 			)
@@ -21855,7 +21853,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0581ca40-6aba-4726-942a-b0465b997a64")
-		(property "Reference" "#PWR0154"
+		(property "Reference" "#PWR0150"
 			(at 1012.19 259.08 0)
 			(effects
 				(font
@@ -21904,7 +21902,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0154")
+					(reference "#PWR0150")
 					(unit 1)
 				)
 			)
@@ -22013,7 +22011,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "05cea8f4-c8e2-48b2-ae84-c8dd3ea6182a")
-		(property "Reference" "#PWR0152"
+		(property "Reference" "#PWR0148"
 			(at 862.33 259.08 0)
 			(effects
 				(font
@@ -22062,7 +22060,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0152")
+					(reference "#PWR0148")
 					(unit 1)
 				)
 			)
@@ -22362,7 +22360,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0959640a-e1d2-4661-bb02-a18c06af04ed")
-		(property "Reference" "#PWR0156"
+		(property "Reference" "#PWR0152"
 			(at 30.48 264.16 0)
 			(effects
 				(font
@@ -22411,7 +22409,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0156")
+					(reference "#PWR0152")
 					(unit 1)
 				)
 			)
@@ -22535,7 +22533,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0a522087-901f-4f56-8603-a4d49cadfc41")
-		(property "Reference" "#PWR0198"
+		(property "Reference" "#PWR0194"
 			(at 208.28 365.76 0)
 			(effects
 				(font
@@ -22584,7 +22582,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0198")
+					(reference "#PWR0194")
 					(unit 1)
 				)
 			)
@@ -22599,7 +22597,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0aad4895-e941-4e24-9aae-e37c6ad1f1bf")
-		(property "Reference" "#PWR0122"
+		(property "Reference" "#PWR0118"
 			(at 566.42 233.68 0)
 			(effects
 				(font
@@ -22648,7 +22646,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0122")
+					(reference "#PWR0118")
 					(unit 1)
 				)
 			)
@@ -22757,7 +22755,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0ac4b3d6-247d-4fcc-8b94-94db2cc26f67")
-		(property "Reference" "#PWR0280"
+		(property "Reference" "#PWR0276"
 			(at 365.76 510.54 0)
 			(effects
 				(font
@@ -22806,7 +22804,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0280")
+					(reference "#PWR0276")
 					(unit 1)
 				)
 			)
@@ -23006,7 +23004,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0bb8a7bd-db6a-4b7d-a1c5-c29a5172505c")
-		(property "Reference" "#PWR0247"
+		(property "Reference" "#PWR0243"
 			(at 439.42 424.18 0)
 			(effects
 				(font
@@ -23055,7 +23053,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0247")
+					(reference "#PWR0243")
 					(unit 1)
 				)
 			)
@@ -23070,7 +23068,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0c1c07e9-c77a-4619-8ef4-d8d946006293")
-		(property "Reference" "#PWR0222"
+		(property "Reference" "#PWR0218"
 			(at 774.7 411.48 0)
 			(effects
 				(font
@@ -23119,7 +23117,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0222")
+					(reference "#PWR0218")
 					(unit 1)
 				)
 			)
@@ -23322,7 +23320,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0d675a46-e29f-4677-a930-a567656fe1a9")
-		(property "Reference" "#PWR058"
+		(property "Reference" "#PWR068"
 			(at 751.84 144.78 0)
 			(effects
 				(font
@@ -23371,7 +23369,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR058")
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
@@ -23386,7 +23384,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0ddbef57-08e2-4eb7-a2f5-bf8cfdae55e1")
-		(property "Reference" "#PWR0159"
+		(property "Reference" "#PWR0155"
 			(at 30.48 269.24 0)
 			(effects
 				(font
@@ -23435,7 +23433,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0159")
+					(reference "#PWR0155")
 					(unit 1)
 				)
 			)
@@ -23450,7 +23448,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0df5f46a-333f-471e-b148-25b27f9548a9")
-		(property "Reference" "#PWR0292"
+		(property "Reference" "#PWR0288"
 			(at 850.9 538.48 0)
 			(effects
 				(font
@@ -23499,7 +23497,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0292")
+					(reference "#PWR0288")
 					(unit 1)
 				)
 			)
@@ -23514,7 +23512,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0e59c15c-cb7c-47ff-9cef-fef166de16cf")
-		(property "Reference" "#PWR0241"
+		(property "Reference" "#PWR0237"
 			(at 457.2 421.64 0)
 			(effects
 				(font
@@ -23563,7 +23561,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0241")
+					(reference "#PWR0237")
 					(unit 1)
 				)
 			)
@@ -23642,7 +23640,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0ee8ed80-2063-45f0-bd1b-68ba80015327")
-		(property "Reference" "#PWR0281"
+		(property "Reference" "#PWR0277"
 			(at 118.11 511.81 0)
 			(effects
 				(font
@@ -23692,7 +23690,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0281")
+					(reference "#PWR0277")
 					(unit 1)
 				)
 			)
@@ -23771,7 +23769,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0fab3202-d3da-47af-878f-c6333b18789c")
-		(property "Reference" "#PWR0103"
+		(property "Reference" "#PWR099"
 			(at 972.82 223.52 0)
 			(effects
 				(font
@@ -23820,7 +23818,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0103")
+					(reference "#PWR099")
 					(unit 1)
 				)
 			)
@@ -23929,7 +23927,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "1025e482-3db2-42f6-8307-2c3d6bd36374")
-		(property "Reference" "#PWR0127"
+		(property "Reference" "#PWR0123"
 			(at 287.02 236.22 0)
 			(effects
 				(font
@@ -23978,7 +23976,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0127")
+					(reference "#PWR0123")
 					(unit 1)
 				)
 			)
@@ -24090,7 +24088,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "125055c7-683e-4ca0-bd96-a54f439ccb42")
-		(property "Reference" "#PWR077"
+		(property "Reference" "#PWR074"
 			(at 840.74 149.86 0)
 			(effects
 				(font
@@ -24139,7 +24137,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR077")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -24248,7 +24246,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "12af736e-c353-4a74-9058-d564d5e35893")
-		(property "Reference" "#PWR0284"
+		(property "Reference" "#PWR0280"
 			(at 118.11 519.43 0)
 			(effects
 				(font
@@ -24298,7 +24296,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0284")
+					(reference "#PWR0280")
 					(unit 1)
 				)
 			)
@@ -24313,7 +24311,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "13eac082-b5e2-4873-8d1d-4326e61f44ae")
-		(property "Reference" "#PWR0118"
+		(property "Reference" "#PWR0114"
 			(at 363.22 233.68 0)
 			(effects
 				(font
@@ -24362,7 +24360,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0118")
+					(reference "#PWR0114")
 					(unit 1)
 				)
 			)
@@ -24377,7 +24375,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "1557da94-74bb-49b2-bcba-b4e0241484a6")
-		(property "Reference" "#PWR0146"
+		(property "Reference" "#PWR0142"
 			(at 852.17 254 0)
 			(effects
 				(font
@@ -24426,7 +24424,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0146")
+					(reference "#PWR0142")
 					(unit 1)
 				)
 			)
@@ -24441,7 +24439,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "15e99e1c-893c-4294-a691-0ca543a2f6c3")
-		(property "Reference" "#PWR0136"
+		(property "Reference" "#PWR0132"
 			(at 1002.03 248.92 0)
 			(effects
 				(font
@@ -24490,7 +24488,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0136")
+					(reference "#PWR0132")
 					(unit 1)
 				)
 			)
@@ -24599,7 +24597,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "16b0036f-9431-4831-8930-e86ade737519")
-		(property "Reference" "#PWR0165"
+		(property "Reference" "#PWR0161"
 			(at 937.26 336.55 0)
 			(effects
 				(font
@@ -24648,7 +24646,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0165")
+					(reference "#PWR0161")
 					(unit 1)
 				)
 			)
@@ -24821,7 +24819,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "1a65abc3-fda9-48b5-8e38-1f8581d3846d")
-		(property "Reference" "#PWR0273"
+		(property "Reference" "#PWR0269"
 			(at 795.02 505.46 0)
 			(effects
 				(font
@@ -24870,7 +24868,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0273")
+					(reference "#PWR0269")
 					(unit 1)
 				)
 			)
@@ -25076,7 +25074,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "1acfe2f9-cee3-4df7-b08a-4b07de865ecc")
-		(property "Reference" "#PWR0226"
+		(property "Reference" "#PWR0222"
 			(at 1023.62 415.29 0)
 			(effects
 				(font
@@ -25125,7 +25123,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0226")
+					(reference "#PWR0222")
 					(unit 1)
 				)
 			)
@@ -25234,7 +25232,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "1cb3907d-fa35-4ec1-8698-dd37853f5c50")
-		(property "Reference" "#PWR0117"
+		(property "Reference" "#PWR0113"
 			(at 353.06 233.68 0)
 			(effects
 				(font
@@ -25283,7 +25281,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0117")
+					(reference "#PWR0113")
 					(unit 1)
 				)
 			)
@@ -25298,7 +25296,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "1cc83186-8f9b-44b9-a444-e439826c5f94")
-		(property "Reference" "#PWR0108"
+		(property "Reference" "#PWR0104"
 			(at 787.4 231.14 0)
 			(effects
 				(font
@@ -25347,7 +25345,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0108")
+					(reference "#PWR0104")
 					(unit 1)
 				)
 			)
@@ -25647,7 +25645,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "1de41093-37bb-4e44-8298-c6a097807477")
-		(property "Reference" "#PWR0124"
+		(property "Reference" "#PWR0120"
 			(at 678.18 233.68 0)
 			(effects
 				(font
@@ -25696,7 +25694,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0124")
+					(reference "#PWR0120")
 					(unit 1)
 				)
 			)
@@ -25711,7 +25709,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "1dfefecc-942a-40b5-bc4c-7654caca2785")
-		(property "Reference" "#PWR0191"
+		(property "Reference" "#PWR0187"
 			(at 294.64 363.22 0)
 			(effects
 				(font
@@ -25760,7 +25758,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0191")
+					(reference "#PWR0187")
 					(unit 1)
 				)
 			)
@@ -26027,7 +26025,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "204324e4-aec8-43b8-98bf-6a02636c4e72")
-		(property "Reference" "#PWR0249"
+		(property "Reference" "#PWR0245"
 			(at 868.68 424.18 0)
 			(effects
 				(font
@@ -26076,7 +26074,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0249")
+					(reference "#PWR0245")
 					(unit 1)
 				)
 			)
@@ -26091,7 +26089,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "209e4a56-d920-4de5-b2a9-536cf7765b6b")
-		(property "Reference" "#PWR0150"
+		(property "Reference" "#PWR0146"
 			(at 287.02 259.08 0)
 			(effects
 				(font
@@ -26140,7 +26138,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0150")
+					(reference "#PWR0146")
 					(unit 1)
 				)
 			)
@@ -26349,7 +26347,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "252f82ff-2ab6-4803-b39f-d6e943e0ddae")
-		(property "Reference" "#PWR0180"
+		(property "Reference" "#PWR0176"
 			(at 937.26 361.95 0)
 			(effects
 				(font
@@ -26398,7 +26396,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0180")
+					(reference "#PWR0176")
 					(unit 1)
 				)
 			)
@@ -26413,7 +26411,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "25682351-c95c-4a38-be82-23191d63166a")
-		(property "Reference" "#PWR079"
+		(property "Reference" "#PWR076"
 			(at 873.76 149.86 0)
 			(effects
 				(font
@@ -26462,7 +26460,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR079")
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -26477,7 +26475,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2590e447-7c27-45bb-a2cc-f6a330b3c327")
-		(property "Reference" "#PWR099"
+		(property "Reference" "#PWR095"
 			(at 218.44 223.52 0)
 			(effects
 				(font
@@ -26526,7 +26524,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR099")
+					(reference "#PWR095")
 					(unit 1)
 				)
 			)
@@ -26620,7 +26618,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "267e5160-6e6f-4ff9-a573-0ade6fc425e3")
-		(property "Reference" "#PWR0189"
+		(property "Reference" "#PWR0185"
 			(at 185.42 363.22 0)
 			(effects
 				(font
@@ -26669,7 +26667,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0189")
+					(reference "#PWR0185")
 					(unit 1)
 				)
 			)
@@ -26778,7 +26776,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "26ff1ee3-4388-4c21-9495-60f5716cee34")
-		(property "Reference" "#PWR0187"
+		(property "Reference" "#PWR0183"
 			(at 109.22 363.22 0)
 			(effects
 				(font
@@ -26827,7 +26825,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0187")
+					(reference "#PWR0183")
 					(unit 1)
 				)
 			)
@@ -26842,7 +26840,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "27591408-b812-4849-83c0-68c60a9c12cb")
-		(property "Reference" "#PWR0161"
+		(property "Reference" "#PWR0157"
 			(at 48.26 276.86 0)
 			(effects
 				(font
@@ -26891,7 +26889,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0161")
+					(reference "#PWR0157")
 					(unit 1)
 				)
 			)
@@ -27546,7 +27544,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2aa81451-f2e3-4f35-b3ee-2a4e93b80f35")
-		(property "Reference" "#PWR0272"
+		(property "Reference" "#PWR0268"
 			(at 262.89 504.19 0)
 			(effects
 				(font
@@ -27595,7 +27593,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0272")
+					(reference "#PWR0268")
 					(unit 1)
 				)
 			)
@@ -28034,7 +28032,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2ccb369a-261f-4fcd-a0e1-b8610d2c7ada")
-		(property "Reference" "#PWR0238"
+		(property "Reference" "#PWR0234"
 			(at 340.36 421.64 0)
 			(effects
 				(font
@@ -28083,7 +28081,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0238")
+					(reference "#PWR0234")
 					(unit 1)
 				)
 			)
@@ -28098,7 +28096,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2cd2aabf-a36c-4aee-b8b8-099813c8bb03")
-		(property "Reference" "#PWR0123"
+		(property "Reference" "#PWR0119"
 			(at 622.3 233.68 0)
 			(effects
 				(font
@@ -28147,7 +28145,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0123")
+					(reference "#PWR0119")
 					(unit 1)
 				)
 			)
@@ -28256,7 +28254,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2cd81a85-ab52-4a39-a9fa-c8624bbe4fa5")
-		(property "Reference" "#PWR0234"
+		(property "Reference" "#PWR0230"
 			(at 411.48 419.1 0)
 			(effects
 				(font
@@ -28305,7 +28303,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0234")
+					(reference "#PWR0230")
 					(unit 1)
 				)
 			)
@@ -28666,7 +28664,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2fede07f-e68b-43a5-87cd-d1fce165ee67")
-		(property "Reference" "#PWR0111"
+		(property "Reference" "#PWR0107"
 			(at 897.89 231.14 0)
 			(effects
 				(font
@@ -28715,7 +28713,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0111")
+					(reference "#PWR0107")
 					(unit 1)
 				)
 			)
@@ -28730,7 +28728,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "317ef09d-eee5-4e56-8322-e8e83aca8f42")
-		(property "Reference" "#PWR0286"
+		(property "Reference" "#PWR0282"
 			(at 830.58 530.86 0)
 			(effects
 				(font
@@ -28779,7 +28777,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0286")
+					(reference "#PWR0282")
 					(unit 1)
 				)
 			)
@@ -28794,7 +28792,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "31c48b0e-4d2f-42c8-aa92-a14bb272e35b")
-		(property "Reference" "#PWR063"
+		(property "Reference" "#PWR059"
 			(at 789.94 142.24 0)
 			(effects
 				(font
@@ -28843,7 +28841,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR063")
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -28858,7 +28856,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3243cdef-f11d-4896-a78c-cabc297e1d0e")
-		(property "Reference" "#PWR0216"
+		(property "Reference" "#PWR0212"
 			(at 35.56 386.08 0)
 			(effects
 				(font
@@ -28907,7 +28905,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0216")
+					(reference "#PWR0212")
 					(unit 1)
 				)
 			)
@@ -28922,7 +28920,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "329494cb-18b3-47d6-bbd2-758464530bcd")
-		(property "Reference" "#PWR0181"
+		(property "Reference" "#PWR0177"
 			(at 977.9 361.95 0)
 			(effects
 				(font
@@ -28971,7 +28969,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0181")
+					(reference "#PWR0177")
 					(unit 1)
 				)
 			)
@@ -28986,7 +28984,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "32d2c26b-796e-46f3-8fc8-07db1c3f03d2")
-		(property "Reference" "#PWR0199"
+		(property "Reference" "#PWR0195"
 			(at 322.58 365.76 0)
 			(effects
 				(font
@@ -29035,7 +29033,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0199")
+					(reference "#PWR0195")
 					(unit 1)
 				)
 			)
@@ -29377,7 +29375,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "357e1903-8cc1-4343-84fb-4e9fe3bc79e6")
-		(property "Reference" "#PWR0144"
+		(property "Reference" "#PWR0140"
 			(at 287.02 254 0)
 			(effects
 				(font
@@ -29426,7 +29424,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0144")
+					(reference "#PWR0140")
 					(unit 1)
 				)
 			)
@@ -29441,7 +29439,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "35a16c4b-4cdc-4523-9519-b4b216fbe650")
-		(property "Reference" "#PWR0188"
+		(property "Reference" "#PWR0184"
 			(at 119.38 363.22 0)
 			(effects
 				(font
@@ -29490,7 +29488,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0188")
+					(reference "#PWR0184")
 					(unit 1)
 				)
 			)
@@ -29602,7 +29600,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "35eba11a-c761-48c0-a70e-91353dddd97d")
-		(property "Reference" "#PWR0184"
+		(property "Reference" "#PWR0180"
 			(at 78.74 363.22 0)
 			(effects
 				(font
@@ -29651,7 +29649,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0184")
+					(reference "#PWR0180")
 					(unit 1)
 				)
 			)
@@ -29939,7 +29937,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "38949aa6-366d-4189-baad-fb805d1f1419")
-		(property "Reference" "#PWR085"
+		(property "Reference" "#PWR080"
 			(at 744.22 154.94 0)
 			(effects
 				(font
@@ -29988,7 +29986,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR085")
+					(reference "#PWR080")
 					(unit 1)
 				)
 			)
@@ -30097,7 +30095,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "395c5493-69d0-4cd3-a2aa-dd702b3baaaf")
-		(property "Reference" "#PWR0217"
+		(property "Reference" "#PWR0213"
 			(at 795.02 386.08 0)
 			(effects
 				(font
@@ -30146,7 +30144,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0217")
+					(reference "#PWR0213")
 					(unit 1)
 				)
 			)
@@ -30557,7 +30555,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3c863c7a-ce08-41a8-a93e-1848484e8d58")
-		(property "Reference" "#PWR0278"
+		(property "Reference" "#PWR0274"
 			(at 63.5 510.54 0)
 			(effects
 				(font
@@ -30606,7 +30604,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0278")
+					(reference "#PWR0274")
 					(unit 1)
 				)
 			)
@@ -30621,7 +30619,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3d42616e-2447-49c5-826e-13ed8426ae07")
-		(property "Reference" "#PWR0210"
+		(property "Reference" "#PWR0206"
 			(at 208.28 381 0)
 			(effects
 				(font
@@ -30670,7 +30668,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0210")
+					(reference "#PWR0206")
 					(unit 1)
 				)
 			)
@@ -30782,7 +30780,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3dbe5dff-0e9e-4ce5-8529-24535e248d9b")
-		(property "Reference" "#PWR0125"
+		(property "Reference" "#PWR0121"
 			(at 734.06 233.68 0)
 			(effects
 				(font
@@ -30831,7 +30829,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0125")
+					(reference "#PWR0121")
 					(unit 1)
 				)
 			)
@@ -31162,7 +31160,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "42307bb1-53b1-4e59-baba-c19ef8443bfb")
-		(property "Reference" "#PWR098"
+		(property "Reference" "#PWR094"
 			(at 137.16 223.52 0)
 			(effects
 				(font
@@ -31211,7 +31209,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR098")
+					(reference "#PWR094")
 					(unit 1)
 				)
 			)
@@ -31226,7 +31224,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "42371f19-da0b-4a35-b148-08a7967779ed")
-		(property "Reference" "#PWR0147"
+		(property "Reference" "#PWR0143"
 			(at 927.1 254 0)
 			(effects
 				(font
@@ -31275,7 +31273,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0147")
+					(reference "#PWR0143")
 					(unit 1)
 				)
 			)
@@ -31290,7 +31288,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "425dfe9a-4776-49fa-b0d3-a6b8e38c3390")
-		(property "Reference" "#PWR0256"
+		(property "Reference" "#PWR0252"
 			(at 878.84 457.2 0)
 			(effects
 				(font
@@ -31339,7 +31337,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0256")
+					(reference "#PWR0252")
 					(unit 1)
 				)
 			)
@@ -31354,7 +31352,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "4271d033-b1cb-40c8-9a80-27670ed8fc98")
-		(property "Reference" "#PWR0166"
+		(property "Reference" "#PWR0162"
 			(at 977.9 336.55 0)
 			(effects
 				(font
@@ -31403,7 +31401,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0166")
+					(reference "#PWR0162")
 					(unit 1)
 				)
 			)
@@ -31579,7 +31577,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "43cfc63f-1e0a-436f-b3c7-db28a925d05e")
-		(property "Reference" "#PWR0143"
+		(property "Reference" "#PWR0139"
 			(at 80.01 252.73 0)
 			(effects
 				(font
@@ -31628,7 +31626,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0143")
+					(reference "#PWR0139")
 					(unit 1)
 				)
 			)
@@ -31643,7 +31641,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "441cb136-e289-4d12-9fc8-62462e177db7")
-		(property "Reference" "#PWR0266"
+		(property "Reference" "#PWR0262"
 			(at 321.31 494.03 0)
 			(effects
 				(font
@@ -31692,7 +31690,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0266")
+					(reference "#PWR0262")
 					(unit 1)
 				)
 			)
@@ -31707,7 +31705,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "441e2ce9-e23d-4422-a46d-a89040c10d99")
-		(property "Reference" "#PWR081"
+		(property "Reference" "#PWR078"
 			(at 906.78 151.13 0)
 			(effects
 				(font
@@ -31756,7 +31754,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR081")
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
@@ -31771,7 +31769,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "444c2bd7-2414-4bde-9d35-3177bf743a0c")
-		(property "Reference" "#PWR087"
+		(property "Reference" "#PWR083"
 			(at 591.82 218.44 0)
 			(effects
 				(font
@@ -31820,7 +31818,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR087")
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -32249,7 +32247,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "46ee601b-cda0-4df1-bfa1-1d867fc9412e")
-		(property "Reference" "#PWR0133"
+		(property "Reference" "#PWR0129"
 			(at 777.24 248.92 0)
 			(effects
 				(font
@@ -32298,7 +32296,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0133")
+					(reference "#PWR0129")
 					(unit 1)
 				)
 			)
@@ -32407,7 +32405,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "493bf6a9-c40e-4be0-a7f1-115522cd304b")
-		(property "Reference" "#PWR0120"
+		(property "Reference" "#PWR0116"
 			(at 381 233.68 0)
 			(effects
 				(font
@@ -32456,7 +32454,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0120")
+					(reference "#PWR0116")
 					(unit 1)
 				)
 			)
@@ -32723,7 +32721,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "4c136d0d-6c1e-4a0a-bc07-0410c46155d7")
-		(property "Reference" "#PWR0218"
+		(property "Reference" "#PWR0214"
 			(at 835.66 386.08 0)
 			(effects
 				(font
@@ -32772,7 +32770,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0218")
+					(reference "#PWR0214")
 					(unit 1)
 				)
 			)
@@ -32987,7 +32985,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "4db299ff-79eb-438c-847b-943ded34057c")
-		(property "Reference" "#PWR0206"
+		(property "Reference" "#PWR0202"
 			(at 149.86 373.38 0)
 			(effects
 				(font
@@ -33036,7 +33034,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0206")
+					(reference "#PWR0202")
 					(unit 1)
 				)
 			)
@@ -33209,7 +33207,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "4e7663e8-eb3b-4bc7-a782-130f829a09bf")
-		(property "Reference" "#PWR0253"
+		(property "Reference" "#PWR0249"
 			(at 467.36 429.26 0)
 			(effects
 				(font
@@ -33258,7 +33256,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0253")
+					(reference "#PWR0249")
 					(unit 1)
 				)
 			)
@@ -33495,7 +33493,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "50279e61-637c-427d-b95e-dc9f55ffae42")
-		(property "Reference" "#PWR0293"
+		(property "Reference" "#PWR0289"
 			(at 957.58 538.48 0)
 			(effects
 				(font
@@ -33544,7 +33542,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0293")
+					(reference "#PWR0289")
 					(unit 1)
 				)
 			)
@@ -33559,7 +33557,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "50aa5b59-78af-4291-b438-1dcfd2fdca24")
-		(property "Reference" "#PWR0255"
+		(property "Reference" "#PWR0251"
 			(at 835.66 457.2 0)
 			(effects
 				(font
@@ -33608,7 +33606,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0255")
+					(reference "#PWR0251")
 					(unit 1)
 				)
 			)
@@ -33623,7 +33621,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "50f134c7-fae1-417d-b9da-21c3b13f2cda")
-		(property "Reference" "#PWR070"
+		(property "Reference" "#PWR066"
 			(at 906.78 143.51 0)
 			(effects
 				(font
@@ -33672,7 +33670,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR070")
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -33687,7 +33685,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "51d736dd-943c-43e3-89f6-3f7eb3317a32")
-		(property "Reference" "#PWR0270"
+		(property "Reference" "#PWR0266"
 			(at 222.25 504.19 0)
 			(effects
 				(font
@@ -33736,7 +33734,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0270")
+					(reference "#PWR0266")
 					(unit 1)
 				)
 			)
@@ -33751,7 +33749,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "52e79533-961c-4bad-9006-ae9e3190c441")
-		(property "Reference" "#PWR083"
+		(property "Reference" "#PWR081"
 			(at 817.88 157.48 0)
 			(effects
 				(font
@@ -33800,7 +33798,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR083")
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -33909,7 +33907,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "53af7394-b5ad-4e38-92d2-b466cdaba490")
-		(property "Reference" "#PWR0174"
+		(property "Reference" "#PWR0170"
 			(at 149.86 360.68 0)
 			(effects
 				(font
@@ -33958,7 +33956,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0174")
+					(reference "#PWR0170")
 					(unit 1)
 				)
 			)
@@ -34037,7 +34035,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "54c121d2-a1ad-4db2-9fb6-1572659ec63f")
-		(property "Reference" "#PWR0227"
+		(property "Reference" "#PWR0223"
 			(at 322.58 416.56 0)
 			(effects
 				(font
@@ -34086,7 +34084,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0227")
+					(reference "#PWR0223")
 					(unit 1)
 				)
 			)
@@ -34544,7 +34542,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "55e85949-9453-4427-8853-0dfcc4ab2cdf")
-		(property "Reference" "#PWR0193"
+		(property "Reference" "#PWR0189"
 			(at 350.52 363.22 0)
 			(effects
 				(font
@@ -34593,7 +34591,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0193")
+					(reference "#PWR0189")
 					(unit 1)
 				)
 			)
@@ -34608,7 +34606,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "55f46295-a775-4215-888b-3e519312b5b1")
-		(property "Reference" "#PWR0290"
+		(property "Reference" "#PWR0286"
 			(at 868.68 535.94 0)
 			(effects
 				(font
@@ -34657,7 +34655,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0290")
+					(reference "#PWR0286")
 					(unit 1)
 				)
 			)
@@ -34994,7 +34992,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "56cef85c-d2cc-4a32-8609-9e7836e9cee4")
-		(property "Reference" "#PWR0151"
+		(property "Reference" "#PWR0147"
 			(at 787.4 259.08 0)
 			(effects
 				(font
@@ -35043,7 +35041,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0151")
+					(reference "#PWR0147")
 					(unit 1)
 				)
 			)
@@ -35058,7 +35056,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "57344317-e903-4f83-bd18-e3067b9236b0")
-		(property "Reference" "#PWR0145"
+		(property "Reference" "#PWR0141"
 			(at 777.24 254 0)
 			(effects
 				(font
@@ -35107,7 +35105,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0145")
+					(reference "#PWR0141")
 					(unit 1)
 				)
 			)
@@ -35186,7 +35184,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "58797f6b-f5dd-4c6d-883d-ea17589633d6")
-		(property "Reference" "#PWR0126"
+		(property "Reference" "#PWR0122"
 			(at 203.2 236.22 0)
 			(effects
 				(font
@@ -35235,7 +35233,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0126")
+					(reference "#PWR0122")
 					(unit 1)
 				)
 			)
@@ -35344,7 +35342,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5885586d-029a-4baa-b55f-7e8cad17d498")
-		(property "Reference" "#PWR0260"
+		(property "Reference" "#PWR0256"
 			(at 795.02 482.6 0)
 			(effects
 				(font
@@ -35393,7 +35391,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0260")
+					(reference "#PWR0256")
 					(unit 1)
 				)
 			)
@@ -35408,7 +35406,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5885aec6-fcdf-4883-b765-73a4e993b6b7")
-		(property "Reference" "#PWR0205"
+		(property "Reference" "#PWR0201"
 			(at 467.36 370.84 0)
 			(effects
 				(font
@@ -35457,7 +35455,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0205")
+					(reference "#PWR0201")
 					(unit 1)
 				)
 			)
@@ -35472,7 +35470,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5a5af52b-20a0-4d7c-9c72-0e845e272368")
-		(property "Reference" "#PWR0116"
+		(property "Reference" "#PWR0112"
 			(at 287.02 233.68 0)
 			(effects
 				(font
@@ -35521,7 +35519,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0116")
+					(reference "#PWR0112")
 					(unit 1)
 				)
 			)
@@ -35695,7 +35693,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5c0fb374-1334-4724-8ef0-43b44b703486")
-		(property "Reference" "#PWR0261"
+		(property "Reference" "#PWR0257"
 			(at 835.66 482.6 0)
 			(effects
 				(font
@@ -35744,7 +35742,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0261")
+					(reference "#PWR0257")
 					(unit 1)
 				)
 			)
@@ -35759,7 +35757,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5c453fbf-6115-4be9-9d20-36c317babf3f")
-		(property "Reference" "#PWR0302"
+		(property "Reference" "#PWR0298"
 			(at 66.04 565.15 0)
 			(effects
 				(font
@@ -35809,7 +35807,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0302")
+					(reference "#PWR0298")
 					(unit 1)
 				)
 			)
@@ -35824,7 +35822,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5dd2dab6-c99d-46a6-b9e3-ae53ec1fcb78")
-		(property "Reference" "#PWR090"
+		(property "Reference" "#PWR086"
 			(at 48.26 220.98 0)
 			(effects
 				(font
@@ -35873,7 +35871,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR090")
+					(reference "#PWR086")
 					(unit 1)
 				)
 			)
@@ -36003,7 +36001,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5df9ac02-37cc-49a1-b7ab-6439bc49cb54")
-		(property "Reference" "#PWR0167"
+		(property "Reference" "#PWR0163"
 			(at 1018.54 336.55 0)
 			(effects
 				(font
@@ -36052,7 +36050,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0167")
+					(reference "#PWR0163")
 					(unit 1)
 				)
 			)
@@ -36255,7 +36253,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5fa6325c-0967-45f2-9c04-45abbafd78d0")
-		(property "Reference" "#PWR0230"
+		(property "Reference" "#PWR0226"
 			(at 868.68 416.56 0)
 			(effects
 				(font
@@ -36304,7 +36302,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0230")
+					(reference "#PWR0226")
 					(unit 1)
 				)
 			)
@@ -36319,7 +36317,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5fc07dd5-b40f-4bce-bb38-6ba7384c6622")
-		(property "Reference" "#PWR082"
+		(property "Reference" "#PWR079"
 			(at 248.92 152.4 0)
 			(effects
 				(font
@@ -36368,7 +36366,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR082")
+					(reference "#PWR079")
 					(unit 1)
 				)
 			)
@@ -36383,7 +36381,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "605e2f2d-8178-4871-8f42-971e4fb622bc")
-		(property "Reference" "#PWR076"
+		(property "Reference" "#PWR073"
 			(at 800.1 149.86 0)
 			(effects
 				(font
@@ -36432,7 +36430,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR076")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -36730,7 +36728,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "621bf427-7f32-4091-83a3-a91e1ecea3cf")
-		(property "Reference" "#PWR0282"
+		(property "Reference" "#PWR0278"
 			(at 321.31 513.08 0)
 			(effects
 				(font
@@ -36779,7 +36777,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0282")
+					(reference "#PWR0278")
 					(unit 1)
 				)
 			)
@@ -36858,7 +36856,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "642d98c2-bf1c-4de5-a4f9-3b7fb536d5d7")
-		(property "Reference" "#PWR0179"
+		(property "Reference" "#PWR0175"
 			(at 878.84 360.68 0)
 			(effects
 				(font
@@ -36907,7 +36905,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0179")
+					(reference "#PWR0175")
 					(unit 1)
 				)
 			)
@@ -36986,7 +36984,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "653acf7b-1161-41ca-9e4c-acc6583a821b")
-		(property "Reference" "#PWR0285"
+		(property "Reference" "#PWR0281"
 			(at 774.7 530.86 0)
 			(effects
 				(font
@@ -37035,7 +37033,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0285")
+					(reference "#PWR0281")
 					(unit 1)
 				)
 			)
@@ -37050,7 +37048,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "659409fd-a78f-4155-bc5b-6a2137cb7009")
-		(property "Reference" "#PWR078"
+		(property "Reference" "#PWR075"
 			(at 858.52 149.86 0)
 			(effects
 				(font
@@ -37099,7 +37097,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR078")
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -37208,7 +37206,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "66ca1bd7-5360-4df5-9875-8165484e0f41")
-		(property "Reference" "#PWR0243"
+		(property "Reference" "#PWR0239"
 			(at 957.58 422.91 0)
 			(effects
 				(font
@@ -37257,7 +37255,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0243")
+					(reference "#PWR0239")
 					(unit 1)
 				)
 			)
@@ -37272,7 +37270,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "671b15b9-d22e-4501-8dd0-87cd736cdf1e")
-		(property "Reference" "#PWR0109"
+		(property "Reference" "#PWR0105"
 			(at 822.96 231.14 0)
 			(effects
 				(font
@@ -37321,7 +37319,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0109")
+					(reference "#PWR0105")
 					(unit 1)
 				)
 			)
@@ -37336,7 +37334,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "67604f1f-98e3-4a4f-af6c-6d07d7565e23")
-		(property "Reference" "#PWR0250"
+		(property "Reference" "#PWR0246"
 			(at 340.36 429.26 0)
 			(effects
 				(font
@@ -37385,7 +37383,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0250")
+					(reference "#PWR0246")
 					(unit 1)
 				)
 			)
@@ -37497,7 +37495,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "67f698c3-0ea4-4d39-81b8-702e58af88e3")
-		(property "Reference" "#PWR0186"
+		(property "Reference" "#PWR0182"
 			(at 99.06 363.22 0)
 			(effects
 				(font
@@ -37546,7 +37544,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0186")
+					(reference "#PWR0182")
 					(unit 1)
 				)
 			)
@@ -37697,7 +37695,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6910c172-89c9-4035-8ebc-e4f632c6047a")
-		(property "Reference" "#PWR0171"
+		(property "Reference" "#PWR0167"
 			(at 149.86 358.14 0)
 			(effects
 				(font
@@ -37746,7 +37744,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0171")
+					(reference "#PWR0167")
 					(unit 1)
 				)
 			)
@@ -37855,7 +37853,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6a24e846-d633-431c-909b-755c03cb6188")
-		(property "Reference" "#PWR062"
+		(property "Reference" "#PWR058"
 			(at 779.78 142.24 0)
 			(effects
 				(font
@@ -37904,7 +37902,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR062")
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -37919,7 +37917,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6a4a55c9-5720-41cf-acaf-e7298cffc959")
-		(property "Reference" "#PWR0235"
+		(property "Reference" "#PWR0231"
 			(at 795.02 419.1 0)
 			(effects
 				(font
@@ -37968,7 +37966,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0235")
+					(reference "#PWR0231")
 					(unit 1)
 				)
 			)
@@ -38236,7 +38234,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6b3da261-7102-471c-8a9e-cd68d73d1c48")
-		(property "Reference" "#PWR0225"
+		(property "Reference" "#PWR0221"
 			(at 1013.46 415.29 0)
 			(effects
 				(font
@@ -38285,7 +38283,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0225")
+					(reference "#PWR0221")
 					(unit 1)
 				)
 			)
@@ -38364,7 +38362,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6b9c438f-b178-4610-9a2a-8609d37dccf5")
-		(property "Reference" "#PWR0201"
+		(property "Reference" "#PWR0197"
 			(at 78.74 370.84 0)
 			(effects
 				(font
@@ -38413,7 +38411,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0201")
+					(reference "#PWR0197")
 					(unit 1)
 				)
 			)
@@ -38428,7 +38426,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6bbb572e-14dc-438f-aba0-a61d0c6b01d1")
-		(property "Reference" "#PWR069"
+		(property "Reference" "#PWR065"
 			(at 889 143.51 0)
 			(effects
 				(font
@@ -38477,7 +38475,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR069")
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)
@@ -38680,7 +38678,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6ca02e51-2f21-4b07-82f2-0f27917691ad")
-		(property "Reference" "#PWR0137"
+		(property "Reference" "#PWR0133"
 			(at 182.88 251.46 0)
 			(effects
 				(font
@@ -38729,7 +38727,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0137")
+					(reference "#PWR0133")
 					(unit 1)
 				)
 			)
@@ -39026,7 +39024,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6e2ff8d1-3394-435a-ad78-ec99df354926")
-		(property "Reference" "#PWR0291"
+		(property "Reference" "#PWR0287"
 			(at 795.02 538.48 0)
 			(effects
 				(font
@@ -39075,7 +39073,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0291")
+					(reference "#PWR0287")
 					(unit 1)
 				)
 			)
@@ -39184,7 +39182,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6e5a7c9a-1b30-4e2a-8b5f-74bead7f5f64")
-		(property "Reference" "#PWR0114"
+		(property "Reference" "#PWR0110"
 			(at 1012.19 231.14 0)
 			(effects
 				(font
@@ -39233,7 +39231,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0114")
+					(reference "#PWR0110")
 					(unit 1)
 				)
 			)
@@ -39248,7 +39246,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6e7b382f-87b1-417a-9aa2-99d8eafd1a77")
-		(property "Reference" "#PWR0248"
+		(property "Reference" "#PWR0244"
 			(at 812.8 424.18 0)
 			(effects
 				(font
@@ -39297,7 +39295,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0248")
+					(reference "#PWR0244")
 					(unit 1)
 				)
 			)
@@ -39312,7 +39310,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6ef1d0fe-7b69-4fae-b341-55e39ee0d3f0")
-		(property "Reference" "#PWR0168"
+		(property "Reference" "#PWR0164"
 			(at 795.02 337.82 0)
 			(effects
 				(font
@@ -39361,7 +39359,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0168")
+					(reference "#PWR0164")
 					(unit 1)
 				)
 			)
@@ -39376,7 +39374,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6f5abb95-c953-451d-84dd-85fed3476598")
-		(property "Reference" "#PWR0299"
+		(property "Reference" "#PWR0295"
 			(at 957.58 546.1 0)
 			(effects
 				(font
@@ -39425,7 +39423,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0299")
+					(reference "#PWR0295")
 					(unit 1)
 				)
 			)
@@ -39628,7 +39626,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6ff51d20-5d39-41f3-95bc-e941d4394459")
-		(property "Reference" "#PWR0113"
+		(property "Reference" "#PWR0109"
 			(at 972.82 231.14 0)
 			(effects
 				(font
@@ -39677,7 +39675,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0113")
+					(reference "#PWR0109")
 					(unit 1)
 				)
 			)
@@ -39868,7 +39866,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "716f330c-734c-4346-8746-daf87b327f70")
-		(property "Reference" "#PWR091"
+		(property "Reference" "#PWR087"
 			(at 182.88 220.98 0)
 			(effects
 				(font
@@ -39917,7 +39915,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR091")
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)
@@ -39932,7 +39930,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "71831cd9-a3e6-4904-84d5-0e1a125fa936")
-		(property "Reference" "#PWR0289"
+		(property "Reference" "#PWR0285"
 			(at 812.8 535.94 0)
 			(effects
 				(font
@@ -39981,7 +39979,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0289")
+					(reference "#PWR0285")
 					(unit 1)
 				)
 			)
@@ -40184,7 +40182,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "72b8879e-2c18-4bde-8251-b3a91aca0eda")
-		(property "Reference" "#PWR0257"
+		(property "Reference" "#PWR0253"
 			(at 939.8 459.74 0)
 			(effects
 				(font
@@ -40233,7 +40231,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0257")
+					(reference "#PWR0253")
 					(unit 1)
 				)
 			)
@@ -40694,7 +40692,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "746ab203-e9c5-42cd-9023-4fb9c9fefc0b")
-		(property "Reference" "#PWR0269"
+		(property "Reference" "#PWR0265"
 			(at 367.03 497.84 0)
 			(effects
 				(font
@@ -40743,7 +40741,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0269")
+					(reference "#PWR0265")
 					(unit 1)
 				)
 			)
@@ -40758,7 +40756,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "74f24c9d-9956-4667-80b5-8539a32c4965")
-		(property "Reference" "#PWR093"
+		(property "Reference" "#PWR089"
 			(at 86.36 223.52 0)
 			(effects
 				(font
@@ -40807,7 +40805,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR093")
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -41044,7 +41042,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "755f24cd-7886-480d-9d86-2603db2bbfee")
-		(property "Reference" "#PWR0232"
+		(property "Reference" "#PWR0228"
 			(at 995.68 417.83 0)
 			(effects
 				(font
@@ -41093,7 +41091,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0232")
+					(reference "#PWR0228")
 					(unit 1)
 				)
 			)
@@ -41108,7 +41106,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "75b5cfd9-0e18-4b78-91b6-7c20944fe8f5")
-		(property "Reference" "#PWR0200"
+		(property "Reference" "#PWR0196"
 			(at 439.42 365.76 0)
 			(effects
 				(font
@@ -41157,7 +41155,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0200")
+					(reference "#PWR0196")
 					(unit 1)
 				)
 			)
@@ -41660,7 +41658,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7d4be1fb-ef58-456b-8028-8f2317191f2e")
-		(property "Reference" "#PWR0231"
+		(property "Reference" "#PWR0227"
 			(at 937.26 417.83 0)
 			(effects
 				(font
@@ -41709,7 +41707,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0231")
+					(reference "#PWR0227")
 					(unit 1)
 				)
 			)
@@ -41924,7 +41922,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7e4d8713-7fac-4571-9d9f-441470ccb98a")
-		(property "Reference" "#PWR0276"
+		(property "Reference" "#PWR0272"
 			(at 939.8 508 0)
 			(effects
 				(font
@@ -41973,7 +41971,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0276")
+					(reference "#PWR0272")
 					(unit 1)
 				)
 			)
@@ -42218,7 +42216,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7f5afb17-d7df-4d32-8dab-602a2e5fcfaa")
-		(property "Reference" "#PWR088"
+		(property "Reference" "#PWR084"
 			(at 650.24 218.44 0)
 			(effects
 				(font
@@ -42267,7 +42265,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR088")
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -42282,7 +42280,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "802169bc-3c19-4061-b5f1-e347c9684bd0")
-		(property "Reference" "#PWR0236"
+		(property "Reference" "#PWR0232"
 			(at 850.9 419.1 0)
 			(effects
 				(font
@@ -42331,7 +42329,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0236")
+					(reference "#PWR0232")
 					(unit 1)
 				)
 			)
@@ -42346,7 +42344,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "80d0b28a-8659-4c69-aff6-f7f561eb518c")
-		(property "Reference" "#PWR0172"
+		(property "Reference" "#PWR0168"
 			(at 322.58 358.14 0)
 			(effects
 				(font
@@ -42395,7 +42393,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0172")
+					(reference "#PWR0168")
 					(unit 1)
 				)
 			)
@@ -42410,7 +42408,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "80e81ed0-8e0d-4023-a6bd-79a2745ec14c")
-		(property "Reference" "#PWR0246"
+		(property "Reference" "#PWR0242"
 			(at 322.58 424.18 0)
 			(effects
 				(font
@@ -42459,7 +42457,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0246")
+					(reference "#PWR0242")
 					(unit 1)
 				)
 			)
@@ -42756,7 +42754,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "83381f69-1277-4454-aaae-ca6ee0cf0944")
-		(property "Reference" "#PWR092"
+		(property "Reference" "#PWR088"
 			(at 304.8 220.98 0)
 			(effects
 				(font
@@ -42805,7 +42803,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR092")
+					(reference "#PWR088")
 					(unit 1)
 				)
 			)
@@ -42820,7 +42818,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "837aa798-612c-4eff-8ec1-fe6c0874802b")
-		(property "Reference" "#PWR067"
+		(property "Reference" "#PWR063"
 			(at 858.52 142.24 0)
 			(effects
 				(font
@@ -42869,7 +42867,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR067")
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -43429,7 +43427,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8709f167-55c2-4ec6-b90d-028f45f6a5e2")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR061"
 			(at 807.72 142.24 0)
 			(effects
 				(font
@@ -43478,7 +43476,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR065")
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -43775,7 +43773,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "89088f4c-c944-46b7-9f0d-cfa63f0048b3")
-		(property "Reference" "#PWR086"
+		(property "Reference" "#PWR082"
 			(at 535.94 218.44 0)
 			(effects
 				(font
@@ -43824,7 +43822,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR086")
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
@@ -44091,7 +44089,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8b2ff633-4a56-4030-9a09-8ef1083e51a1")
-		(property "Reference" "#PWR068"
+		(property "Reference" "#PWR064"
 			(at 873.76 142.24 0)
 			(effects
 				(font
@@ -44140,7 +44138,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR068")
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -44155,7 +44153,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8bbb9aaf-f481-4403-8e24-b94a62fc0139")
-		(property "Reference" "#PWR075"
+		(property "Reference" "#PWR072"
 			(at 789.94 149.86 0)
 			(effects
 				(font
@@ -44204,7 +44202,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR075")
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -44363,7 +44361,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8dcc8e66-7a78-4454-af08-4811fdf0c27a")
-		(property "Reference" "#PWR0213"
+		(property "Reference" "#PWR0209"
 			(at 208.28 383.54 0)
 			(effects
 				(font
@@ -44412,7 +44410,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0213")
+					(reference "#PWR0209")
 					(unit 1)
 				)
 			)
@@ -44615,7 +44613,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8ec0894d-7668-4f50-8b2a-8d2243884883")
-		(property "Reference" "#PWR066"
+		(property "Reference" "#PWR062"
 			(at 840.74 142.24 0)
 			(effects
 				(font
@@ -44664,7 +44662,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR066")
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -44679,7 +44677,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8ec6378a-c895-4eed-9885-6e34b7504df2")
-		(property "Reference" "#PWR0220"
+		(property "Reference" "#PWR0216"
 			(at 916.94 410.21 0)
 			(effects
 				(font
@@ -44728,7 +44726,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0220")
+					(reference "#PWR0216")
 					(unit 1)
 				)
 			)
@@ -44743,7 +44741,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8f2d99b9-8e2f-4746-82c0-b9535bf49993")
-		(property "Reference" "#PWR0274"
+		(property "Reference" "#PWR0270"
 			(at 835.66 505.46 0)
 			(effects
 				(font
@@ -44792,7 +44790,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0274")
+					(reference "#PWR0270")
 					(unit 1)
 				)
 			)
@@ -45153,7 +45151,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "93d4c8da-804c-4fc8-8005-f0fffc24c8d7")
-		(property "Reference" "#PWR0106"
+		(property "Reference" "#PWR0102"
 			(at 218.44 231.14 0)
 			(effects
 				(font
@@ -45202,7 +45200,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0106")
+					(reference "#PWR0102")
 					(unit 1)
 				)
 			)
@@ -45217,7 +45215,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "94160390-1918-401b-abe3-53dbccd44851")
-		(property "Reference" "#PWR0132"
+		(property "Reference" "#PWR0128"
 			(at 170.18 246.38 0)
 			(effects
 				(font
@@ -45266,7 +45264,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0132")
+					(reference "#PWR0128")
 					(unit 1)
 				)
 			)
@@ -45281,7 +45279,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "95000431-0166-48a2-9502-dd25b9ed1f83")
-		(property "Reference" "#PWR0267"
+		(property "Reference" "#PWR0263"
 			(at 367.03 495.3 0)
 			(effects
 				(font
@@ -45330,7 +45328,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0267")
+					(reference "#PWR0263")
 					(unit 1)
 				)
 			)
@@ -45912,7 +45910,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "96ab9288-7a57-4f9d-8e42-70433502c606")
-		(property "Reference" "#PWR0104"
+		(property "Reference" "#PWR0100"
 			(at 1047.75 223.52 0)
 			(effects
 				(font
@@ -45961,7 +45959,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0104")
+					(reference "#PWR0100")
 					(unit 1)
 				)
 			)
@@ -46228,7 +46226,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "9789daad-5cd7-43d6-a257-0db8264cd38f")
-		(property "Reference" "#PWR0288"
+		(property "Reference" "#PWR0284"
 			(at 972.82 533.4 0)
 			(effects
 				(font
@@ -46277,7 +46275,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0288")
+					(reference "#PWR0284")
 					(unit 1)
 				)
 			)
@@ -46480,7 +46478,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "97e52e35-e2c2-4073-9458-1c7b4f96e109")
-		(property "Reference" "#PWR0283"
+		(property "Reference" "#PWR0279"
 			(at 365.76 513.08 0)
 			(effects
 				(font
@@ -46529,7 +46527,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0283")
+					(reference "#PWR0279")
 					(unit 1)
 				)
 			)
@@ -46544,7 +46542,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "980d0fd6-c748-47e3-b0e0-a438093962db")
-		(property "Reference" "#PWR0110"
+		(property "Reference" "#PWR0106"
 			(at 862.33 231.14 0)
 			(effects
 				(font
@@ -46593,7 +46591,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0110")
+					(reference "#PWR0106")
 					(unit 1)
 				)
 			)
@@ -46608,7 +46606,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "982fe2cb-b069-45ef-98ae-493732917c3a")
-		(property "Reference" "#PWR0301"
+		(property "Reference" "#PWR0297"
 			(at 57.15 557.53 0)
 			(effects
 				(font
@@ -46658,7 +46656,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0301")
+					(reference "#PWR0297")
 					(unit 1)
 				)
 			)
@@ -46770,7 +46768,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "991a92c8-5a04-4634-912f-e74826d76487")
-		(property "Reference" "#PWR0195"
+		(property "Reference" "#PWR0191"
 			(at 457.2 363.22 0)
 			(effects
 				(font
@@ -46819,7 +46817,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0195")
+					(reference "#PWR0191")
 					(unit 1)
 				)
 			)
@@ -47150,7 +47148,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "9b2f2db2-f0b3-4b1e-a72f-6c4a97a5f46a")
-		(property "Reference" "#PWR0237"
+		(property "Reference" "#PWR0233"
 			(at 294.64 421.64 0)
 			(effects
 				(font
@@ -47199,7 +47197,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0237")
+					(reference "#PWR0233")
 					(unit 1)
 				)
 			)
@@ -47472,7 +47470,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "9e21199b-0047-4da1-87a8-52239888d33f")
-		(property "Reference" "#PWR0119"
+		(property "Reference" "#PWR0115"
 			(at 373.38 233.68 0)
 			(effects
 				(font
@@ -47521,7 +47519,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0119")
+					(reference "#PWR0115")
 					(unit 1)
 				)
 			)
@@ -47691,7 +47689,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a13355a2-16c0-4e4f-823e-1f44dc584f7d")
-		(property "Reference" "#PWR0239"
+		(property "Reference" "#PWR0235"
 			(at 350.52 421.64 0)
 			(effects
 				(font
@@ -47740,7 +47738,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0239")
+					(reference "#PWR0235")
 					(unit 1)
 				)
 			)
@@ -47755,7 +47753,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a166d0cc-de9d-47ea-bf2c-d04da6c6249b")
-		(property "Reference" "#PWR0203"
+		(property "Reference" "#PWR0199"
 			(at 350.52 370.84 0)
 			(effects
 				(font
@@ -47804,7 +47802,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0203")
+					(reference "#PWR0199")
 					(unit 1)
 				)
 			)
@@ -47819,7 +47817,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a1da5b76-79be-417d-ad02-15b243be2d41")
-		(property "Reference" "#PWR0211"
+		(property "Reference" "#PWR0207"
 			(at 35.56 383.54 0)
 			(effects
 				(font
@@ -47868,7 +47866,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0211")
+					(reference "#PWR0207")
 					(unit 1)
 				)
 			)
@@ -47947,7 +47945,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a234a567-4b44-4c9f-9d8e-388e9a53a8b7")
-		(property "Reference" "#PWR0244"
+		(property "Reference" "#PWR0240"
 			(at 1013.46 422.91 0)
 			(effects
 				(font
@@ -47996,7 +47994,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0244")
+					(reference "#PWR0240")
 					(unit 1)
 				)
 			)
@@ -48105,7 +48103,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a2e799aa-9656-4f42-b936-743bd0f7a6d9")
-		(property "Reference" "#PWR0190"
+		(property "Reference" "#PWR0186"
 			(at 208.28 363.22 0)
 			(effects
 				(font
@@ -48154,7 +48152,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0190")
+					(reference "#PWR0186")
 					(unit 1)
 				)
 			)
@@ -48233,7 +48231,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a4454fa2-01ba-45e5-9edd-b42ffd6b49c9")
-		(property "Reference" "#PWR0197"
+		(property "Reference" "#PWR0193"
 			(at 185.42 365.76 0)
 			(effects
 				(font
@@ -48282,7 +48280,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0197")
+					(reference "#PWR0193")
 					(unit 1)
 				)
 			)
@@ -48297,7 +48295,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a4726df8-f84d-40ba-a2b4-7b0adb59df78")
-		(property "Reference" "#PWR0279"
+		(property "Reference" "#PWR0275"
 			(at 321.31 510.54 0)
 			(effects
 				(font
@@ -48346,7 +48344,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0279")
+					(reference "#PWR0275")
 					(unit 1)
 				)
 			)
@@ -48361,7 +48359,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a48ff0dd-3523-469a-877f-0aac1cc0a741")
-		(property "Reference" "#PWR0134"
+		(property "Reference" "#PWR0130"
 			(at 852.17 248.92 0)
 			(effects
 				(font
@@ -48410,7 +48408,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0134")
+					(reference "#PWR0130")
 					(unit 1)
 				)
 			)
@@ -48516,7 +48514,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a507b288-d3fe-48ab-acbf-a7f8b61a50a2")
-		(property "Reference" "#PWR0128"
+		(property "Reference" "#PWR0124"
 			(at 414.02 236.22 0)
 			(effects
 				(font
@@ -48565,7 +48563,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0128")
+					(reference "#PWR0124")
 					(unit 1)
 				)
 			)
@@ -48768,7 +48766,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a7302001-1516-493b-90e7-ec03f9dbdd51")
-		(property "Reference" "#PWR0204"
+		(property "Reference" "#PWR0200"
 			(at 457.2 370.84 0)
 			(effects
 				(font
@@ -48817,7 +48815,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0204")
+					(reference "#PWR0200")
 					(unit 1)
 				)
 			)
@@ -48926,7 +48924,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a77a1ff2-956a-472a-99f2-5334d87fc29e")
-		(property "Reference" "#PWR0105"
+		(property "Reference" "#PWR0101"
 			(at 86.36 231.14 0)
 			(effects
 				(font
@@ -48975,7 +48973,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0105")
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
@@ -48990,7 +48988,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a7b72825-4db0-4c51-9e07-0e6358aec748")
-		(property "Reference" "#PWR0162"
+		(property "Reference" "#PWR0158"
 			(at 281.94 322.58 0)
 			(effects
 				(font
@@ -49039,7 +49037,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0162")
+					(reference "#PWR0158")
 					(unit 1)
 				)
 			)
@@ -49054,7 +49052,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a8a2b35a-e7b1-4bda-ac65-541ca6160664")
-		(property "Reference" "#PWR0207"
+		(property "Reference" "#PWR0203"
 			(at 27.94 375.92 0)
 			(effects
 				(font
@@ -49103,7 +49101,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0207")
+					(reference "#PWR0203")
 					(unit 1)
 				)
 			)
@@ -49403,7 +49401,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "aae97eef-9816-4152-b889-c26583a7304f")
-		(property "Reference" "#PWR0297"
+		(property "Reference" "#PWR0293"
 			(at 812.8 543.56 0)
 			(effects
 				(font
@@ -49452,7 +49450,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0297")
+					(reference "#PWR0293")
 					(unit 1)
 				)
 			)
@@ -49561,7 +49559,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "abd77fe5-4185-4629-bd6f-6adcc85ba756")
-		(property "Reference" "#PWR0245"
+		(property "Reference" "#PWR0241"
 			(at 1023.62 422.91 0)
 			(effects
 				(font
@@ -49610,7 +49608,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0245")
+					(reference "#PWR0241")
 					(unit 1)
 				)
 			)
@@ -49625,7 +49623,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ac242d3a-883a-42b8-8758-45c0bf6141dd")
-		(property "Reference" "#PWR0263"
+		(property "Reference" "#PWR0259"
 			(at 939.8 482.6 0)
 			(effects
 				(font
@@ -49674,7 +49672,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0263")
+					(reference "#PWR0259")
 					(unit 1)
 				)
 			)
@@ -49941,7 +49939,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ad6da49e-b131-4b71-a7cc-ad796397af61")
-		(property "Reference" "#PWR0115"
+		(property "Reference" "#PWR0111"
 			(at 1047.75 231.14 0)
 			(effects
 				(font
@@ -49990,7 +49988,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0115")
+					(reference "#PWR0111")
 					(unit 1)
 				)
 			)
@@ -50005,7 +50003,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ade8bd01-13a7-44fa-9878-019c6c9d2c5d")
-		(property "Reference" "#PWR0271"
+		(property "Reference" "#PWR0267"
 			(at 242.57 504.19 0)
 			(effects
 				(font
@@ -50054,7 +50052,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0271")
+					(reference "#PWR0267")
 					(unit 1)
 				)
 			)
@@ -50166,7 +50164,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "af967027-5386-46cf-aaf1-97e4f33ec08c")
-		(property "Reference" "#PWR0107"
+		(property "Reference" "#PWR0103"
 			(at 342.9 231.14 0)
 			(effects
 				(font
@@ -50215,7 +50213,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0107")
+					(reference "#PWR0103")
 					(unit 1)
 				)
 			)
@@ -50924,7 +50922,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b35afede-127f-49bf-99f3-6a52862137ac")
-		(property "Reference" "#PWR0163"
+		(property "Reference" "#PWR0159"
 			(at 292.1 322.58 0)
 			(effects
 				(font
@@ -50973,7 +50971,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0163")
+					(reference "#PWR0159")
 					(unit 1)
 				)
 			)
@@ -51270,7 +51268,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b51680ff-0590-465a-849c-4a08a181d1dc")
-		(property "Reference" "#PWR0148"
+		(property "Reference" "#PWR0144"
 			(at 1002.03 254 0)
 			(effects
 				(font
@@ -51319,7 +51317,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0148")
+					(reference "#PWR0144")
 					(unit 1)
 				)
 			)
@@ -51334,7 +51332,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b52b6e5a-01af-4a51-b599-3b2c14537cfe")
-		(property "Reference" "#PWR0277"
+		(property "Reference" "#PWR0273"
 			(at 980.44 508 0)
 			(effects
 				(font
@@ -51383,7 +51381,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0277")
+					(reference "#PWR0273")
 					(unit 1)
 				)
 			)
@@ -51398,7 +51396,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b6cb9b83-6786-4660-ae8a-f48a50b24a81")
-		(property "Reference" "#PWR0223"
+		(property "Reference" "#PWR0219"
 			(at 830.58 411.48 0)
 			(effects
 				(font
@@ -51447,7 +51445,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0223")
+					(reference "#PWR0219")
 					(unit 1)
 				)
 			)
@@ -51462,7 +51460,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b6e2ae2f-a44b-42c3-82be-161c6e5eeca3")
-		(property "Reference" "#PWR0176"
+		(property "Reference" "#PWR0172"
 			(at 411.48 360.68 0)
 			(effects
 				(font
@@ -51511,7 +51509,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0176")
+					(reference "#PWR0172")
 					(unit 1)
 				)
 			)
@@ -51526,7 +51524,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b79f6a59-49ad-4287-a45e-a017d63f581f")
-		(property "Reference" "#PWR0182"
+		(property "Reference" "#PWR0178"
 			(at 1018.54 361.95 0)
 			(effects
 				(font
@@ -51575,7 +51573,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0182")
+					(reference "#PWR0178")
 					(unit 1)
 				)
 			)
@@ -51828,7 +51826,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b99df4ed-c2cc-44b7-885d-e4c1d31238ed")
-		(property "Reference" "#PWR0160"
+		(property "Reference" "#PWR0156"
 			(at 304.8 274.32 0)
 			(effects
 				(font
@@ -51877,7 +51875,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0160")
+					(reference "#PWR0156")
 					(unit 1)
 				)
 			)
@@ -51892,7 +51890,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ba15d4ed-9969-4b32-9495-78357c434857")
-		(property "Reference" "#PWR0258"
+		(property "Reference" "#PWR0254"
 			(at 980.44 459.74 0)
 			(effects
 				(font
@@ -51941,7 +51939,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0258")
+					(reference "#PWR0254")
 					(unit 1)
 				)
 			)
@@ -51956,7 +51954,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ba42f630-95ce-4a9d-bbd9-9966a9f435e6")
-		(property "Reference" "#PWR0215"
+		(property "Reference" "#PWR0211"
 			(at 977.9 384.81 0)
 			(effects
 				(font
@@ -52005,7 +52003,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0215")
+					(reference "#PWR0211")
 					(unit 1)
 				)
 			)
@@ -52020,7 +52018,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ba72a1e0-afec-4e41-b5b1-288a359a07d7")
-		(property "Reference" "#PWR057"
+		(property "Reference" "#PWR067"
 			(at 736.6 144.78 0)
 			(effects
 				(font
@@ -52069,7 +52067,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR057")
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -52178,7 +52176,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "bb06d209-67a3-4261-ae48-5b4e0e1866c6")
-		(property "Reference" "#PWR0183"
+		(property "Reference" "#PWR0179"
 			(at 45.72 363.22 0)
 			(effects
 				(font
@@ -52227,7 +52225,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0183")
+					(reference "#PWR0179")
 					(unit 1)
 				)
 			)
@@ -52442,7 +52440,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "bc3ac118-e6cb-4174-a9fc-fd68cf282291")
-		(property "Reference" "#PWR0102"
+		(property "Reference" "#PWR098"
 			(at 897.89 223.52 0)
 			(effects
 				(font
@@ -52491,7 +52489,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0102")
+					(reference "#PWR098")
 					(unit 1)
 				)
 			)
@@ -52758,7 +52756,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "be459752-425f-423a-b411-8f0165cd8b36")
-		(property "Reference" "#PWR0268"
+		(property "Reference" "#PWR0264"
 			(at 321.31 496.57 0)
 			(effects
 				(font
@@ -52807,7 +52805,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0268")
+					(reference "#PWR0264")
 					(unit 1)
 				)
 			)
@@ -53104,7 +53102,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c131a790-e746-4af5-9d6c-031ae85c18ed")
-		(property "Reference" "#PWR0192"
+		(property "Reference" "#PWR0188"
 			(at 340.36 363.22 0)
 			(effects
 				(font
@@ -53153,7 +53151,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0192")
+					(reference "#PWR0188")
 					(unit 1)
 				)
 			)
@@ -53380,7 +53378,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c23f2de9-4427-47f6-8831-33ec961cea1b")
-		(property "Reference" "#PWR0142"
+		(property "Reference" "#PWR0138"
 			(at 1002.03 251.46 0)
 			(effects
 				(font
@@ -53429,7 +53427,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0142")
+					(reference "#PWR0138")
 					(unit 1)
 				)
 			)
@@ -53444,7 +53442,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c2873ece-cbc5-4350-b66e-9934f0de64ad")
-		(property "Reference" "#PWR0295"
+		(property "Reference" "#PWR0291"
 			(at 939.8 541.02 0)
 			(effects
 				(font
@@ -53493,7 +53491,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0295")
+					(reference "#PWR0291")
 					(unit 1)
 				)
 			)
@@ -53602,7 +53600,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c2f6a31a-45c2-4332-8b0d-bf06d255f608")
-		(property "Reference" "#PWR089"
+		(property "Reference" "#PWR085"
 			(at 706.12 218.44 0)
 			(effects
 				(font
@@ -53651,7 +53649,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR089")
+					(reference "#PWR085")
 					(unit 1)
 				)
 			)
@@ -53854,7 +53852,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c5e13bee-d4ad-4a36-ba98-06ca7f83f652")
-		(property "Reference" "#PWR073"
+		(property "Reference" "#PWR070"
 			(at 769.62 149.86 0)
 			(effects
 				(font
@@ -53903,7 +53901,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR073")
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -54012,7 +54010,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c6d7e857-cf61-4ec8-9e13-55c322617744")
-		(property "Reference" "#PWR0224"
+		(property "Reference" "#PWR0220"
 			(at 957.58 415.29 0)
 			(effects
 				(font
@@ -54061,7 +54059,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0224")
+					(reference "#PWR0220")
 					(unit 1)
 				)
 			)
@@ -54204,7 +54202,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c7f4a1c7-5806-4c5a-a8d0-5737589e7428")
-		(property "Reference" "#PWR0209"
+		(property "Reference" "#PWR0205"
 			(at 185.42 381 0)
 			(effects
 				(font
@@ -54253,7 +54251,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0209")
+					(reference "#PWR0205")
 					(unit 1)
 				)
 			)
@@ -54362,7 +54360,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c987711a-30d0-4dd7-8131-dd928b9cd610")
-		(property "Reference" "#PWR0221"
+		(property "Reference" "#PWR0217"
 			(at 975.36 410.21 0)
 			(effects
 				(font
@@ -54411,7 +54409,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0221")
+					(reference "#PWR0217")
 					(unit 1)
 				)
 			)
@@ -54426,7 +54424,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ca8add43-b480-4a61-b9f0-de423c3e4fd1")
-		(property "Reference" "#PWR0194"
+		(property "Reference" "#PWR0190"
 			(at 411.48 363.22 0)
 			(effects
 				(font
@@ -54475,7 +54473,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0194")
+					(reference "#PWR0190")
 					(unit 1)
 				)
 			)
@@ -54678,7 +54676,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "cc5dfddb-eeb4-4cc4-ba9d-45e77d3cc073")
-		(property "Reference" "#PWR074"
+		(property "Reference" "#PWR071"
 			(at 779.78 149.86 0)
 			(effects
 				(font
@@ -54727,7 +54725,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR074")
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -54964,7 +54962,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "cd8ca8c4-c638-4300-813e-296d485b52b5")
-		(property "Reference" "#PWR0153"
+		(property "Reference" "#PWR0149"
 			(at 937.26 259.08 0)
 			(effects
 				(font
@@ -55013,7 +55011,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0153")
+					(reference "#PWR0149")
 					(unit 1)
 				)
 			)
@@ -55216,7 +55214,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ce8a04e2-c60c-4c39-a7ac-d642a5dc1d20")
-		(property "Reference" "#PWR0169"
+		(property "Reference" "#PWR0165"
 			(at 835.66 337.82 0)
 			(effects
 				(font
@@ -55265,7 +55263,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0169")
+					(reference "#PWR0165")
 					(unit 1)
 				)
 			)
@@ -55440,7 +55438,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "cf4ec883-2b0e-44c8-886c-3cebea56c136")
-		(property "Reference" "#PWR0129"
+		(property "Reference" "#PWR0125"
 			(at 414.02 238.76 0)
 			(effects
 				(font
@@ -55489,7 +55487,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0129")
+					(reference "#PWR0125")
 					(unit 1)
 				)
 			)
@@ -55599,7 +55597,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d01a0989-2234-4fb2-a347-aadfe3822543")
-		(property "Reference" "#PWR0157"
+		(property "Reference" "#PWR0153"
 			(at 287.02 264.16 0)
 			(effects
 				(font
@@ -55648,7 +55646,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0157")
+					(reference "#PWR0153")
 					(unit 1)
 				)
 			)
@@ -56009,7 +56007,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d11bea05-47cb-414c-b63a-820c9b779e80")
-		(property "Reference" "#PWR0178"
+		(property "Reference" "#PWR0174"
 			(at 835.66 360.68 0)
 			(effects
 				(font
@@ -56058,7 +56056,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0178")
+					(reference "#PWR0174")
 					(unit 1)
 				)
 			)
@@ -56325,7 +56323,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d33678cf-c581-4db2-93b2-f88abab024d9")
-		(property "Reference" "#PWR0242"
+		(property "Reference" "#PWR0238"
 			(at 467.36 421.64 0)
 			(effects
 				(font
@@ -56374,7 +56372,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0242")
+					(reference "#PWR0238")
 					(unit 1)
 				)
 			)
@@ -56577,7 +56575,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d48e09e9-e290-453a-854d-2f1b3523b60f")
-		(property "Reference" "#PWR0265"
+		(property "Reference" "#PWR0261"
 			(at 1021.08 482.6 0)
 			(effects
 				(font
@@ -56626,7 +56624,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0265")
+					(reference "#PWR0261")
 					(unit 1)
 				)
 			)
@@ -56829,7 +56827,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d4c5d0ab-039a-4193-98e6-4b99b8dafd79")
-		(property "Reference" "#PWR0155"
+		(property "Reference" "#PWR0151"
 			(at 287.02 261.62 0)
 			(effects
 				(font
@@ -56878,7 +56876,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0155")
+					(reference "#PWR0151")
 					(unit 1)
 				)
 			)
@@ -57087,7 +57085,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d76223bb-6d9f-4633-8590-22c05dc289b7")
-		(property "Reference" "#PWR0298"
+		(property "Reference" "#PWR0294"
 			(at 868.68 543.56 0)
 			(effects
 				(font
@@ -57136,7 +57134,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0298")
+					(reference "#PWR0294")
 					(unit 1)
 				)
 			)
@@ -57245,7 +57243,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d8727db4-9937-4b15-a87c-cd8035610c31")
-		(property "Reference" "#PWR0219"
+		(property "Reference" "#PWR0215"
 			(at 45.72 393.7 0)
 			(effects
 				(font
@@ -57294,7 +57292,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0219")
+					(reference "#PWR0215")
 					(unit 1)
 				)
 			)
@@ -57403,7 +57401,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d90710aa-b745-456a-a00f-fb49611a6f4e")
-		(property "Reference" "#PWR0259"
+		(property "Reference" "#PWR0255"
 			(at 1021.08 459.74 0)
 			(effects
 				(font
@@ -57452,7 +57450,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0259")
+					(reference "#PWR0255")
 					(unit 1)
 				)
 			)
@@ -57531,7 +57529,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "da2fec8b-24ee-416c-a25f-83ed29da3112")
-		(property "Reference" "#PWR0149"
+		(property "Reference" "#PWR0145"
 			(at 287.02 256.54 0)
 			(effects
 				(font
@@ -57580,7 +57578,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0149")
+					(reference "#PWR0145")
 					(unit 1)
 				)
 			)
@@ -57595,7 +57593,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "da349bc6-71d8-4aec-ac0b-d2a7c5a105ad")
-		(property "Reference" "#PWR0130"
+		(property "Reference" "#PWR0126"
 			(at 195.58 241.3 0)
 			(effects
 				(font
@@ -57644,7 +57642,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0130")
+					(reference "#PWR0126")
 					(unit 1)
 				)
 			)
@@ -57659,7 +57657,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "da8d0c6c-9c81-450b-957f-a71bf9ac168d")
-		(property "Reference" "#PWR080"
+		(property "Reference" "#PWR077"
 			(at 889 151.13 0)
 			(effects
 				(font
@@ -57708,7 +57706,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR080")
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)
@@ -57723,7 +57721,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "da9e989a-b511-48fe-9c4a-c06c20de4fd1")
-		(property "Reference" "#PWR0131"
+		(property "Reference" "#PWR0127"
 			(at 195.58 243.84 0)
 			(effects
 				(font
@@ -57772,7 +57770,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0131")
+					(reference "#PWR0127")
 					(unit 1)
 				)
 			)
@@ -57787,7 +57785,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "dac3eb45-2a4c-4fdc-9310-f108f86ac62d")
-		(property "Reference" "#PWR0138"
+		(property "Reference" "#PWR0134"
 			(at 287.02 251.46 0)
 			(effects
 				(font
@@ -57836,7 +57834,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0138")
+					(reference "#PWR0134")
 					(unit 1)
 				)
 			)
@@ -58057,7 +58055,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "dbff74ae-27e4-441c-855a-dee7d697b421")
-		(property "Reference" "#PWR0212"
+		(property "Reference" "#PWR0208"
 			(at 185.42 383.54 0)
 			(effects
 				(font
@@ -58106,7 +58104,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0212")
+					(reference "#PWR0208")
 					(unit 1)
 				)
 			)
@@ -58215,7 +58213,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "dc6a2aa9-f3c3-4fd1-9438-15cfb1fad5f3")
-		(property "Reference" "#PWR0185"
+		(property "Reference" "#PWR0181"
 			(at 88.9 363.22 0)
 			(effects
 				(font
@@ -58264,7 +58262,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0185")
+					(reference "#PWR0181")
 					(unit 1)
 				)
 			)
@@ -58373,7 +58371,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "dd75dcae-fd53-4efc-b3e7-ff47bee4e165")
-		(property "Reference" "#PWR0214"
+		(property "Reference" "#PWR0210"
 			(at 937.26 384.81 0)
 			(effects
 				(font
@@ -58422,7 +58420,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0214")
+					(reference "#PWR0210")
 					(unit 1)
 				)
 			)
@@ -58628,7 +58626,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "dfd0cf1a-ed39-4111-a0b6-da75f052f0ec")
-		(property "Reference" "#PWR0173"
+		(property "Reference" "#PWR0169"
 			(at 439.42 358.14 0)
 			(effects
 				(font
@@ -58677,7 +58675,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0173")
+					(reference "#PWR0169")
 					(unit 1)
 				)
 			)
@@ -58786,7 +58784,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e1040a73-64b3-4920-8f78-60bbd6b90718")
-		(property "Reference" "#PWR060"
+		(property "Reference" "#PWR069"
 			(at 736.6 147.32 0)
 			(effects
 				(font
@@ -58835,7 +58833,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR060")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -58850,7 +58848,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e139787a-b2f8-4175-bee8-6a7939cb3b4c")
-		(property "Reference" "#PWR0170"
+		(property "Reference" "#PWR0166"
 			(at 878.84 337.82 0)
 			(effects
 				(font
@@ -58899,7 +58897,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0170")
+					(reference "#PWR0166")
 					(unit 1)
 				)
 			)
@@ -58914,7 +58912,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e39db340-0fa0-4cab-8415-824a031b1835")
-		(property "Reference" "#PWR094"
+		(property "Reference" "#PWR090"
 			(at 96.52 223.52 0)
 			(effects
 				(font
@@ -58963,7 +58961,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR094")
+					(reference "#PWR090")
 					(unit 1)
 				)
 			)
@@ -59114,7 +59112,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e43189a5-1055-47e9-9124-94342a1561a0")
-		(property "Reference" "#PWR0158"
+		(property "Reference" "#PWR0154"
 			(at 30.48 266.7 0)
 			(effects
 				(font
@@ -59163,7 +59161,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0158")
+					(reference "#PWR0154")
 					(unit 1)
 				)
 			)
@@ -59366,7 +59364,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e547eb65-e88c-4c0a-b48e-22558cee2dbf")
-		(property "Reference" "#PWR0140"
+		(property "Reference" "#PWR0136"
 			(at 852.17 251.46 0)
 			(effects
 				(font
@@ -59415,7 +59413,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0140")
+					(reference "#PWR0136")
 					(unit 1)
 				)
 			)
@@ -59618,7 +59616,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e72c1d84-4251-41cd-b0ef-201b95aba0a4")
-		(property "Reference" "#PWR0177"
+		(property "Reference" "#PWR0173"
 			(at 795.02 360.68 0)
 			(effects
 				(font
@@ -59667,7 +59665,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0177")
+					(reference "#PWR0173")
 					(unit 1)
 				)
 			)
@@ -60028,7 +60026,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e82dc09e-be40-4043-a43b-122789a74ed9")
-		(property "Reference" "#PWR0264"
+		(property "Reference" "#PWR0260"
 			(at 980.44 482.6 0)
 			(effects
 				(font
@@ -60077,7 +60075,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0264")
+					(reference "#PWR0260")
 					(unit 1)
 				)
 			)
@@ -60092,7 +60090,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ea7a3db8-0483-4082-934d-d76259b09b77")
-		(property "Reference" "#PWR0121"
+		(property "Reference" "#PWR0117"
 			(at 391.16 233.68 0)
 			(effects
 				(font
@@ -60141,7 +60139,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0121")
+					(reference "#PWR0117")
 					(unit 1)
 				)
 			)
@@ -60156,7 +60154,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "eaaed836-bea1-40dd-8fa1-d3c619febfc4")
-		(property "Reference" "#PWR0100"
+		(property "Reference" "#PWR096"
 			(at 342.9 223.52 0)
 			(effects
 				(font
@@ -60205,7 +60203,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0100")
+					(reference "#PWR096")
 					(unit 1)
 				)
 			)
@@ -60314,7 +60312,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "eb627aa3-8044-44c5-9e27-5d0904e6db3c")
-		(property "Reference" "#PWR0233"
+		(property "Reference" "#PWR0229"
 			(at 294.64 419.1 0)
 			(effects
 				(font
@@ -60363,7 +60361,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0233")
+					(reference "#PWR0229")
 					(unit 1)
 				)
 			)
@@ -60442,7 +60440,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ecc4d6f0-04b8-4830-8536-77f61a08ecaa")
-		(property "Reference" "#PWR0303"
+		(property "Reference" "#PWR0299"
 			(at 76.2 565.15 0)
 			(effects
 				(font
@@ -60492,7 +60490,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0303")
+					(reference "#PWR0299")
 					(unit 1)
 				)
 			)
@@ -60507,7 +60505,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ed11dcd7-4b72-439b-8e94-134f608442a3")
-		(property "Reference" "#PWR0175"
+		(property "Reference" "#PWR0171"
 			(at 294.64 360.68 0)
 			(effects
 				(font
@@ -60556,7 +60554,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0175")
+					(reference "#PWR0171")
 					(unit 1)
 				)
 			)
@@ -60768,7 +60766,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ee9661b7-96a5-4206-95bf-3220e61e04a8")
-		(property "Reference" "#PWR0251"
+		(property "Reference" "#PWR0247"
 			(at 350.52 429.26 0)
 			(effects
 				(font
@@ -60817,7 +60815,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0251")
+					(reference "#PWR0247")
 					(unit 1)
 				)
 			)
@@ -60832,7 +60830,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ee99d9b1-4a71-4425-a397-a57f0fffb4b0")
-		(property "Reference" "#PWR0112"
+		(property "Reference" "#PWR0108"
 			(at 937.26 231.14 0)
 			(effects
 				(font
@@ -60881,7 +60879,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0112")
+					(reference "#PWR0108")
 					(unit 1)
 				)
 			)
@@ -60896,7 +60894,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ef0b5ee1-0d32-4661-b185-a6b1c308316d")
-		(property "Reference" "#PWR0101"
+		(property "Reference" "#PWR097"
 			(at 822.96 223.52 0)
 			(effects
 				(font
@@ -60945,7 +60943,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0101")
+					(reference "#PWR097")
 					(unit 1)
 				)
 			)
@@ -60960,7 +60958,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ef2477aa-4f4b-4c16-a5f9-534b23dccdb6")
-		(property "Reference" "#PWR097"
+		(property "Reference" "#PWR093"
 			(at 127 223.52 0)
 			(effects
 				(font
@@ -61009,7 +61007,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR097")
+					(reference "#PWR093")
 					(unit 1)
 				)
 			)
@@ -61152,7 +61150,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f1ee9f6e-b634-4b97-9f1e-53062226e350")
-		(property "Reference" "#PWR061"
+		(property "Reference" "#PWR057"
 			(at 769.62 142.24 0)
 			(effects
 				(font
@@ -61201,7 +61199,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR061")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -61498,7 +61496,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f233ca01-2eb4-441c-92c1-8a22d28c5ca7")
-		(property "Reference" "#PWR0135"
+		(property "Reference" "#PWR0131"
 			(at 927.1 248.92 0)
 			(effects
 				(font
@@ -61547,7 +61545,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0135")
+					(reference "#PWR0131")
 					(unit 1)
 				)
 			)
@@ -61626,7 +61624,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f2a2dd82-3851-46fa-8ebf-4c7756506946")
-		(property "Reference" "#PWR0254"
+		(property "Reference" "#PWR0250"
 			(at 795.02 457.2 0)
 			(effects
 				(font
@@ -61675,7 +61673,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0254")
+					(reference "#PWR0250")
 					(unit 1)
 				)
 			)
@@ -62224,7 +62222,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f6164568-6cfe-468a-bc6d-fb619e4ef615")
-		(property "Reference" "#PWR0208"
+		(property "Reference" "#PWR0204"
 			(at 35.56 381 0)
 			(effects
 				(font
@@ -62273,7 +62271,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0208")
+					(reference "#PWR0204")
 					(unit 1)
 				)
 			)
@@ -62288,7 +62286,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f6812541-30df-4352-a0e8-fe2c6e95ddb1")
-		(property "Reference" "#PWR0240"
+		(property "Reference" "#PWR0236"
 			(at 411.48 421.64 0)
 			(effects
 				(font
@@ -62337,7 +62335,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0240")
+					(reference "#PWR0236")
 					(unit 1)
 				)
 			)
@@ -62540,7 +62538,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f6cfc4df-769d-41bb-8ce5-50dc4bd6b19e")
-		(property "Reference" "#PWR0202"
+		(property "Reference" "#PWR0198"
 			(at 340.36 370.84 0)
 			(effects
 				(font
@@ -62589,7 +62587,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0202")
+					(reference "#PWR0198")
 					(unit 1)
 				)
 			)
@@ -62604,7 +62602,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f6d84a8b-1de3-4924-9a14-e5df286a01c0")
-		(property "Reference" "#PWR0275"
+		(property "Reference" "#PWR0271"
 			(at 63.5 508 0)
 			(effects
 				(font
@@ -62653,7 +62651,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0275")
+					(reference "#PWR0271")
 					(unit 1)
 				)
 			)
@@ -62668,7 +62666,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f72938ef-1b33-4b9c-9b4a-dc85c5c0ea90")
-		(property "Reference" "#PWR0296"
+		(property "Reference" "#PWR0292"
 			(at 993.14 541.02 0)
 			(effects
 				(font
@@ -62717,7 +62715,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0296")
+					(reference "#PWR0292")
 					(unit 1)
 				)
 			)
@@ -62732,7 +62730,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f754b14b-eec2-4c43-9e50-f5974953e3b3")
-		(property "Reference" "#PWR095"
+		(property "Reference" "#PWR091"
 			(at 106.68 223.52 0)
 			(effects
 				(font
@@ -62781,7 +62779,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR095")
+					(reference "#PWR091")
 					(unit 1)
 				)
 			)
@@ -62796,7 +62794,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f816cc59-5c29-4b64-9032-d7157326748c")
-		(property "Reference" "#PWR0262"
+		(property "Reference" "#PWR0258"
 			(at 878.84 482.6 0)
 			(effects
 				(font
@@ -62845,7 +62843,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0262")
+					(reference "#PWR0258")
 					(unit 1)
 				)
 			)
@@ -62924,7 +62922,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f94afbb6-4c95-420e-b554-4e6739530c81")
-		(property "Reference" "#PWR0164"
+		(property "Reference" "#PWR0160"
 			(at 302.26 322.58 0)
 			(effects
 				(font
@@ -62973,7 +62971,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0164")
+					(reference "#PWR0160")
 					(unit 1)
 				)
 			)
@@ -62988,7 +62986,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f9f74c51-cca4-411d-8376-8235372c13f7")
-		(property "Reference" "#PWR0229"
+		(property "Reference" "#PWR0225"
 			(at 812.8 416.56 0)
 			(effects
 				(font
@@ -63037,7 +63035,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0229")
+					(reference "#PWR0225")
 					(unit 1)
 				)
 			)
@@ -63210,7 +63208,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "fb045b7b-0884-4a5d-a348-fc74a94f5e66")
-		(property "Reference" "#PWR0196"
+		(property "Reference" "#PWR0192"
 			(at 467.36 363.22 0)
 			(effects
 				(font
@@ -63259,7 +63257,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0196")
+					(reference "#PWR0192")
 					(unit 1)
 				)
 			)
@@ -63368,7 +63366,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "fb3e1ba7-0cbc-4137-991d-ecacfeeaf912")
-		(property "Reference" "#PWR096"
+		(property "Reference" "#PWR092"
 			(at 116.84 223.52 0)
 			(effects
 				(font
@@ -63417,7 +63415,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR096")
+					(reference "#PWR092")
 					(unit 1)
 				)
 			)
@@ -63432,7 +63430,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "fb7445b5-0f6e-4be0-9d3d-f26bbff605c2")
-		(property "Reference" "#PWR0252"
+		(property "Reference" "#PWR0248"
 			(at 457.2 429.26 0)
 			(effects
 				(font
@@ -63481,7 +63479,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0252")
+					(reference "#PWR0248")
 					(unit 1)
 				)
 			)
@@ -63654,7 +63652,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "fceed5de-d907-49c4-871e-f223b1f4988a")
-		(property "Reference" "#PWR0141"
+		(property "Reference" "#PWR0137"
 			(at 927.1 251.46 0)
 			(effects
 				(font
@@ -63703,7 +63701,7 @@
 		(instances
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0141")
+					(reference "#PWR0137")
 					(unit 1)
 				)
 			)
