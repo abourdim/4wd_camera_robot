@@ -36,7 +36,6 @@ J3,"TerminalBlock_Phoenix_MPT-0,5-2-2.54_1x02_P2.54mm_Horizontal",1,Screw_Termin
 J4,USB_C_Receptacle_HRO_TYPE-C-31-M-12_HandSolder,1,USB-C,C165948
 J5,PinHeader_1x10_P2.54mm_Vertical,1,PWM 8-15,C2337
 J6,PinHeader_1x02_P2.54mm_Vertical,1,Motor FL,"pads only: motor wires soldered next to the driver (or MX128 C5188442 terminal, in stock)"
-L1,L_Changjiang_FXL0630,1,1.5µH,C167217
 "M1, M2",SG90_Mount_NoHeader,2,SG90,"SG90 servo, bought separately"
 "Q1, Q2, Q6",SOT-23_Handsoldering,3,AO3401A,C347476
 "Q3, Q4, Q5",SOT-23_Handsoldering,3,AO3400A,C347475
@@ -70,6 +69,6 @@ U2,SOT-23-6_Handsoldering,1,USBLC6-2SC6,C2827654
 U3,ESOP-8_EP_HandSolder,1,TP4056,C16581
 U4,SOT-23-6_Handsoldering,1,DW01A,C351410
 U5,SOIC-16_3.9x9.9mm_P1.27mm_HandSolder,1,CH340C,C84681
-U6,Texas_DRC0010J_ThermalVias_HandSolder,1,TPS63001,C28060
+U6,SOT-23-5_HandSoldering,1,AP2112K-3.3,C51118
 U7,TSSOP-16_4.4x5mm_P0.65mm_HandSolder,1,ADS7830IPWR,C161747
 U8,TSSOP-28_4.4x9.7mm_P0.65mm_HandSolder,1,PCA9685PW,C2678753

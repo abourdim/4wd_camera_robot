@@ -162,10 +162,10 @@ P('SW5', 'Switch:SW_Push', 'POWER 12x12', 'Button_Switch_THT:SW_PUSH-12mm_Wuerth
 P('SW6', '02_SK12D07VG4:SK12D07VG4', 'SK12D07VG4', NR + 'SK12D07VG4', ('C393937', 'ok', 'slide switch, in stock (option B)'),
   {'1': 'GND', 'COM': 'PWR_G'}, 'pwrsw2')
 
-# 3.3 V buck-boost
-P('U6', 'Regulator_Switching:TPS63001', 'TPS63001', NR + 'Texas_DRC0010J_ThermalVias_HandSolder', ('C28060', 'ok', 'TPS63001DRCR 3.3 V fixed'),
-  {'1': '+3V3', '2': 'BB_L2', '3': 'GND', '4': 'BB_L1', '5': 'VSYS', '6': 'VSYS', '7': 'GND', '8': 'VSYS', '9': 'GND', '10': '+3V3', '11': 'GND'}, 'bb')
-P('L1', 'Device:L', '1.5µH', NR + 'L_Changjiang_FXL0630', ('C167217', 'ok', 'FXL0630-1R5-M'), {'1': 'BB_L1', '2': 'BB_L2'}, 'bb')
+# 3.3 V LDO (11 Dec 2026: replaces the TPS63001 buck-boost + 1.5 uH L1, which is leadless and hard to hand-solder).
+# AP2112K-3.3: 600 mA, ~0.2 V dropout at 0.5 A, so +3V3 follows the cell below ~3.5 V; firmware cuts off on VSYS_SENSE.
+P('U6', 'Regulator_Linear:AP2112K-3.3', 'AP2112K-3.3', 'Package_TO_SOT_SMD:SOT-23-5_HandSoldering', ('C51118', 'ok', 'AP2112K-3.3TRG1 600 mA LDO'),
+  {'1': 'VSYS', '2': 'GND', '3': 'VSYS', '5': '+3V3'}, 'bb')
 C('10uF', 'VSYS', 'GND', 'bb'); C('100nF', 'VSYS', 'GND', 'bb')
 C('22uF', '+3V3', 'GND', 'bb'); C('22uF', '+3V3', 'GND', 'bb')
 C('470uF', 'VSYS', 'GND', 'bulk')

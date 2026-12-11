@@ -11,6 +11,184 @@
 		(company "workshop-diy")
 	)
 	(lib_symbols
+		(symbol "Regulator_Linear:AP2112K-3.3"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -5.08 5.715 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "AP2112K-3.3"
+				(at 0 5.715 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+				(at 0 8.255 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP2112.pdf"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "linear regulator ldo fixed positive"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23?5*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "AP2112K-3.3_0_1"
+				(rectangle
+					(start -5.08 4.445)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "AP2112K-3.3_1_1"
+				(pin power_in line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 5.08 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "4wd_camera_robot:DS037-01C-30-C"
 			(pin_names
 				(offset 0.762)
@@ -9424,168 +9602,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:L"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "L"
-				(at -1.27 0 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "L"
-				(at 1.905 0 90)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Inductor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "inductor choke coil reactor magnetic"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "L_0_1"
-				(arc
-					(start 0 2.54)
-					(mid 0.6323 1.905)
-					(end 0 1.27)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 1.27)
-					(mid 0.6323 0.635)
-					(end 0 0)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 0)
-					(mid 0.6323 -0.635)
-					(end 0 -1.27)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -1.27)
-					(mid 0.6323 -1.905)
-					(end 0 -2.54)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "L_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
+
 		(symbol "Device:LED"
 			(pin_numbers
 				(hide yes)
@@ -12679,288 +12696,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Regulator_Switching:TPS63001"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at -7.62 13.97 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "TPS63001"
-				(at 5.08 13.97 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Package_SON:Texas_DRC0010J_ThermalVias"
-				(at 21.59 -13.97 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tps63000.pdf"
-				(at -7.62 13.97 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Buck-Boost Converter, 1.8-5.5V Input Voltage, 1.7A Switch Current, 3.3V Output Voltage, VSON-10"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "Buck-Boost fixed 3.3V converter"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "Texas*DRC0010J*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "TPS63001_0_1"
-				(rectangle
-					(start -7.62 12.7)
-					(end 7.62 -12.7)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "TPS63001_1_1"
-				(pin power_in line
-					(at -10.16 10.16 0)
-					(length 2.54)
-					(name "VIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -10.16 7.62 0)
-					(length 2.54)
-					(name "VINA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 5.08 0)
-					(length 2.54)
-					(name "EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 2.54 0)
-					(length 2.54)
-					(name "PS/SYNC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 0 0)
-					(length 2.54)
-					(name "L1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -10.16 -10.16 0)
-					(length 2.54)
-					(name "L2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -2.54 -15.24 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -15.24 90)
-					(length 2.54)
-					(hide yes)
-					(name "PGND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -15.24 90)
-					(length 2.54)
-					(name "PGND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 10.16 10.16 180)
-					(length 2.54)
-					(name "VOUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 10.16 2.54 180)
-					(length 2.54)
-					(name "FB"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
+
 		(symbol "Switch:SW_Push"
 			(pin_numbers
 				(hide yes)
@@ -15275,7 +15011,7 @@
 		)
 		(uuid "1829829e-89cb-4d48-ab37-19f3ab0dcf21")
 	)
-	(text "3.3 V buck-boost TPS63001"
+	(text "3.3 V LDO AP2112K-3.3 (600 mA, ~0.2 V dropout at 0.5 A)"
 		(exclude_from_sim no)
 		(at 716.25 130.59 0)
 		(effects
@@ -15440,7 +15176,7 @@
 		)
 		(uuid "650ab843-2a71-40d6-a240-410dce0eac71")
 	)
-	(text "Soft power (option A button / option B slide switch) and 3.3 V buck-boost"
+	(text "Soft power (option A button / option B slide switch) and 3.3 V LDO"
 		(exclude_from_sim no)
 		(at 712.25 21.5 0)
 		(effects
@@ -16383,16 +16119,6 @@
 	)
 	(wire
 		(pts
-			(xy 723.9 147.32) (xy 726.44 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1138a753-8f2e-4e12-90d9-43bb699091c7")
-	)
-	(wire
-		(pts
 			(xy 373.38 414.02) (xy 377.19 414.02)
 		)
 		(stroke
@@ -16570,16 +16296,6 @@
 			(type default)
 		)
 		(uuid "21ae6ddb-32c2-457d-a7b1-dacfec92045b")
-	)
-	(wire
-		(pts
-			(xy 723.9 157.48) (xy 734.06 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "22670427-2124-4c98-84e7-1cdb996e8e13")
 	)
 	(wire
 		(pts
@@ -17060,16 +16776,6 @@
 			(type default)
 		)
 		(uuid "436684db-88c8-4ba1-9c5a-10375b978c0a")
-	)
-	(wire
-		(pts
-			(xy 723.9 147.32) (xy 723.9 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "43720002-c51d-4b15-9c4d-9ae8d9193137")
 	)
 	(wire
 		(pts
@@ -23609,7 +23315,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 754.38 137.16 270)
+		(at 751.84 144.78 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -23617,7 +23323,7 @@
 		(dnp no)
 		(uuid "0d675a46-e29f-4677-a930-a567656fe1a9")
 		(property "Reference" "#PWR058"
-			(at 754.38 137.16 0)
+			(at 751.84 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23626,7 +23332,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 762.28 137.16 90)
+			(at 759.74 144.78 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23634,7 +23340,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 754.38 137.16 0)
+			(at 751.84 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23643,7 +23349,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 754.38 137.16 0)
+			(at 751.84 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23652,7 +23358,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 754.38 137.16 0)
+			(at 751.84 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30226,7 +29932,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 744.22 162.56 0)
+		(at 744.22 154.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -30234,7 +29940,7 @@
 		(dnp no)
 		(uuid "38949aa6-366d-4189-baad-fb805d1f1419")
 		(property "Reference" "#PWR085"
-			(at 744.22 162.56 0)
+			(at 744.22 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30243,7 +29949,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 747.42 165.06 0)
+			(at 747.42 157.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30251,7 +29957,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 744.22 162.56 0)
+			(at 744.22 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30260,7 +29966,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 744.22 162.56 0)
+			(at 744.22 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30269,7 +29975,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 744.22 162.56 0)
+			(at 744.22 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -43610,7 +43316,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Switching:TPS63001")
+		(lib_id "Regulator_Linear:AP2112K-3.3")
 		(at 744.22 147.32 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -43619,22 +43325,24 @@
 		(dnp no)
 		(uuid "86a47e2b-35f3-4d1e-b2fe-12cac5feb0e2")
 		(property "Reference" "U6"
-			(at 744.22 136.025 0)
+			(at 739.14 141.605 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "TPS63001"
-			(at 758.98 151.86 0)
+		(property "Value" "AP2112K-3.3"
+			(at 750.57 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "4wd_camera_robot:Texas_DRC0010J_ThermalVias_HandSolder"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5_HandSoldering"
 			(at 744.22 147.32 0)
 			(effects
 				(font
@@ -43643,7 +43351,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP2112.pdf"
 			(at 744.22 147.32 0)
 			(effects
 				(font
@@ -43652,7 +43360,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "600 mA low-dropout regulator, 3.3 V fixed, enable pin, SOT-23-5"
 			(at 744.22 147.32 0)
 			(effects
 				(font
@@ -43661,7 +43369,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C28060"
+		(property "LCSC" "C51118"
 			(at 744.22 147.32 0)
 			(effects
 				(font
@@ -43679,7 +43387,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "TPS63001DRCR 3.3 V fixed"
+		(property "MPN" "AP2112K-3.3TRG1 600 mA LDO"
 			(at 744.22 147.32 0)
 			(effects
 				(font
@@ -43688,38 +43396,20 @@
 				(hide yes)
 			)
 		)
-		(pin "5"
-			(uuid "a902a673-1f23-4a01-a4c3-15ceb5fc4007")
-		)
-		(pin "8"
-			(uuid "cd5d63af-98fb-4367-b1e5-48887e675126")
-		)
-		(pin "6"
-			(uuid "7a6954f3-ff9a-4e01-93d7-bd020c771325")
-		)
-		(pin "7"
-			(uuid "4366c4b3-0fb6-4364-81bc-a291a57c26b4")
-		)
-		(pin "4"
-			(uuid "3c6608e4-1c97-4fac-aae2-0e4c3b9f0194")
+		(pin "1"
+			(uuid "f09e051b-bd97-4d5f-9aaa-93fc8eb150cd")
 		)
 		(pin "2"
 			(uuid "98d7bc74-7622-46e0-a945-77d7a5eb7409")
 		)
-		(pin "9"
-			(uuid "fd5a19a7-0a17-4451-8270-e5cf4d27efef")
-		)
-		(pin "11"
-			(uuid "e87539c4-bfef-4a86-9bae-7c0db89ca0c3")
-		)
 		(pin "3"
 			(uuid "bb9065cd-67ff-40e2-a498-934088feb1c7")
 		)
-		(pin "1"
-			(uuid "f09e051b-bd97-4d5f-9aaa-93fc8eb150cd")
+		(pin "4"
+			(uuid "3c6608e4-1c97-4fac-aae2-0e4c3b9f0194")
 		)
-		(pin "10"
-			(uuid "f98f6f9f-df42-438c-8512-27b3be77123d")
+		(pin "5"
+			(uuid "a902a673-1f23-4a01-a4c3-15ceb5fc4007")
 		)
 		(instances
 			(project "4wd_camera_robot"
@@ -48976,70 +48666,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 734.06 144.78 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "a6f90e43-db9f-452b-bbfd-459cf428e57e")
-		(property "Reference" "#PWR071"
-			(at 734.06 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 725.66 144.78 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 734.06 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 734.06 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 734.06 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1912ce14-85d0-4e16-a30a-ca0234487c33")
-		)
-		(instances
-			(project "4wd_camera_robot"
-				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR071")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 966.47 336.55 270)
 		(unit 1)
@@ -52387,7 +52013,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 734.06 137.16 90)
+		(at 736.6 144.78 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -52395,7 +52021,7 @@
 		(dnp no)
 		(uuid "ba72a1e0-afec-4e41-b5b1-288a359a07d7")
 		(property "Reference" "#PWR057"
-			(at 734.06 137.16 0)
+			(at 736.6 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -52404,7 +52030,7 @@
 			)
 		)
 		(property "Value" "VSYS"
-			(at 726.16 137.16 90)
+			(at 728.7 144.78 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -52412,7 +52038,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 734.06 137.16 0)
+			(at 736.6 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -52421,7 +52047,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 734.06 137.16 0)
+			(at 736.6 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -52430,7 +52056,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 734.06 137.16 0)
+			(at 736.6 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -52602,70 +52228,6 @@
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0183")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 754.38 144.78 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "bb2f2307-f538-4385-a833-94dd634326db")
-		(property "Reference" "#PWR072"
-			(at 754.38 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 762.28 144.78 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 754.38 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 754.38 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 754.38 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "623e88d4-cac2-446a-90b5-1310542a2ce7")
-		)
-		(instances
-			(project "4wd_camera_robot"
-				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -53252,70 +52814,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 741.68 162.56 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "be99086e-fc44-47b2-897e-6590cc6bf2b1")
-		(property "Reference" "#PWR084"
-			(at 741.68 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 741.68 168.995 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 741.68 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 741.68 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 741.68 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f7db4b12-87c8-424a-adb3-6404c86ece28")
-		)
-		(instances
-			(project "4wd_camera_robot"
-				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR084")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
 		(at 482.6 355.6 0)
 		(unit 1)
@@ -53498,100 +52996,6 @@
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "R53")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:L")
-		(at 730.25 147.32 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "bfa68ed9-4059-4594-be44-1d9d06da26e4")
-		(property "Reference" "L1"
-			(at 730.25 150.655 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1.5µH"
-			(at 730.25 153.195 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "4wd_camera_robot:L_Changjiang_FXL0630"
-			(at 730.25 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 730.25 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 730.25 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C167217"
-			(at 730.25 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC_status" "ok"
-			(at 730.25 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "FXL0630-1R5-M"
-			(at 730.25 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f44fe78c-52f8-438b-a761-6020ecac07d5")
-		)
-		(pin "2"
-			(uuid "a4eac2a4-ce20-4957-b165-d87df9d9f740")
-		)
-		(instances
-			(project "4wd_camera_robot"
-				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "L1")
 					(unit 1)
 				)
 			)
@@ -59375,7 +58779,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 734.06 142.24 90)
+		(at 736.6 147.32 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -59383,7 +58787,7 @@
 		(dnp no)
 		(uuid "e1040a73-64b3-4920-8f78-60bbd6b90718")
 		(property "Reference" "#PWR060"
-			(at 734.06 142.24 0)
+			(at 736.6 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -59392,7 +58796,7 @@
 			)
 		)
 		(property "Value" "VSYS"
-			(at 726.16 142.24 90)
+			(at 728.7 147.32 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -59400,7 +58804,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 734.06 142.24 0)
+			(at 736.6 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -59409,7 +58813,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 734.06 142.24 0)
+			(at 736.6 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -59418,7 +58822,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 734.06 142.24 0)
+			(at 736.6 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -63728,70 +63132,6 @@
 			(project "4wd_camera_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VCC")
-		(at 734.06 139.7 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "fa7c61fd-e021-4359-bf0f-d6e315b78e11")
-		(property "Reference" "#PWR059"
-			(at 734.06 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "VSYS"
-			(at 726.16 139.7 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 734.06 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 734.06 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 734.06 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c5c75e53-1de9-4684-abad-643f87184064")
-		)
-		(instances
-			(project "4wd_camera_robot"
-				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR059")
 					(unit 1)
 				)
 			)

@@ -1,7 +1,7 @@
 # 4WD camera robot (4wd_camera_robot): KiCad project, v1
 
 One 2-layer board in the chassis outline (about 135 × 158 mm with the corner ears), routed. Design intent and background are in the spec,
-[../docs/4wd_camera_robot_spec.html](../docs/4wd_camera_robot_spec.html) (draft 0.27). The top-level
+[../docs/design/4wd_camera_robot_spec.html](../docs/design/4wd_camera_robot_spec.html) (draft 0.27). The top-level
 overview is [../README.md](../README.md).
 
 ## Files
@@ -13,10 +13,10 @@ overview is [../README.md](../README.md).
 | `kicad_parts/` | Project symbols, footprints (copies from v5.2/v8 plus hand-solder variants) and 3D models |
 | `outputs/4wd_camera_robot_schematic.pdf` | Schematic, one A0 sheet: a framed section per function, a dashed box per circuit group |
 | `outputs/4wd_camera_robot_bom.csv` | BOM grouped by value, with `LCSC`, `LCSC status` (ok = checked, check = proposed) and `MPN / note`. Last refreshed 8 December 2026: it misses J24 and the bulk capacitors C13–C16 |
-| `production/` | JLCPCB files from the Fabrication Toolkit plugin (9 December 2026): Gerber zip, `bom.csv`, `positions.csv`, `designators.csv`, `netlist.ipc`; `bom_cms.csv` / `bom_tht.csv` split SMD and through-hole. Settings in `fabrication-toolkit-options.json` |
+| `production/` | JLCPCB files from the Fabrication Toolkit plugin (11 December 2026): Gerber zip, `bom.csv`, `positions.csv`, `designators.csv`, `netlist.ipc`; `bom_cms.csv` / `bom_tht.csv` split SMD and through-hole. Settings in `fabrication-toolkit-options.json` |
 | `svg/` | SVG exports of board layers (Edge.Cuts, courtyards, F.Cu) and LightBurn parts (caster, N20 bracket) |
-| `adapter_c3_supermini/` | ESP32-C3 SuperMini plug-in adapter for the U1 sockets. See its [README](adapter_c3_supermini/README.md) |
-| `adapter_sr04_riser/`, `adapter_vl53l0x_riser/` | Risers that lift the HC-SR04P or the VL53L0X above the OLED eyes. See their READMEs ([SR04](adapter_sr04_riser/README.md), [VL53L0X](adapter_vl53l0x_riser/README.md)) |
+| `adapters/adapter_c3_supermini/` | ESP32-C3 SuperMini plug-in adapter for the U1 sockets. See its [README](adapters/adapter_c3_supermini/README.md) |
+| `adapters/adapter_sr04_riser/`, `adapters/adapter_vl53l0x_riser/` | Risers that lift the HC-SR04P or the VL53L0X above the OLED eyes. See their READMEs ([SR04](adapters/adapter_sr04_riser/README.md), [VL53L0X](adapters/adapter_vl53l0x_riser/README.md)) |
 | `outputs/4wd_camera_robot.net` | Netlist |
 | `outputs/erc.rpt`, `outputs/drc.rpt` | Check reports |
 | `outputs/renders/` | 3D renders (refreshed 10 December 2026): `routed_top.png`, `routed_bottom.png`, `render_top.png`, `render_bottom.png`, `render_iso.png`; `front_modules.png` and `j18_charge_port.png` are older views |
@@ -32,13 +32,13 @@ overview is [../README.md](../README.md).
 | Battery | 1 × 18650 holder BT1, LiPo on J1 (JST-PH) or wires on the 2-pin screw terminal J3 (Phoenix MPT 2.54 mm, added 10 December 2026); DW01A (U4) + 2 × AO3400A protection |
 | Bulk capacitors | On VSYS, one per rear corner, fit one of each pair: C13/C14 4700 µF 16 V (D16 × 20 mm, LCSC C47896) or C15/C16 10000 µF 16 V (D16 × 35 mm, C240406), 7.5 mm pitch. The pairs share holes. C12 470 µF stays |
 | Power switching | Soft power button SW2 or slide switch SW3 (fit one); AO3401A P-FETs for reverse block, load sharing and the main switch; power hold from the XL9535 |
-| 3.3 V | TPS63001 buck-boost (U6, VSON-10) with 1.5 µH L1 |
+| 3.3 V | AP2112K-3.3 LDO (U6, SOT-23-5, LCSC C51118): 600 mA, about 0.2 V dropout at 0.5 A. It replaced the TPS63001 buck-boost and its 1.5 µH L1 on 11 December 2026 (leadless VSON-10, hard to hand-solder). +3V3 holds 3.3 V down to a cell of about 3.5 V, then follows the cell |
 | Motors | 4 × N20 on brackets M3–M6; 4 × L9110S drivers (U14, U15, U17, U18); motor pads J6, J8, J15, J17 next to the drivers, each with a parallel 2-pin pad near its motor (J7, J9, J16, J18).* The 3D view shows 43 mm mecanum wheels (top rollers form an X seen from above: FL and RR hand A, FR and RL hand B); `scripts/set_mecanum.py plain` switches back to the plain wheels, `scripts/make_mecanum_wrl.py` rebuilds the models. Renders: `outputs/renders/render_mecanum_top.png`, `render_mecanum_iso.png` |
 | PWM | PCA9685 (U8, 0x40): channels 0–7 drive the motors, 8–15 go to the PWM header J5 |
 | I/O expander | XL9535 (U13, 0x20): bumpers, user buttons, IMU interrupt, power sense and hold, ToF XSHUT; interrupt to IO13 |
 | ADC | ADS7830 (U7, 0x48): CH5 light sensor, CH6 battery voltage, CH7 system voltage, CH0–CH4 free |
 | Light sensor | GL5528 LDR (R78) from 3V3 to CH5 with a 10k pull-down (R79) and 100 nF filter (C47). The ADS7830 uses its internal 2.5 V reference, so readings clip in bright light. R78 sits at (151.5, 56.5), with R79 and C47 just below it; the AIN5 track runs to U7 pin 6 |
-| LED rings | 4 rings of 8 × 3 mm LEDs, each driven by its own PCF8574AM (U9–U12, 0x38–0x3B), 330 Ω per LED; LED → chip/pin map in [../docs/ring_channels.csv](../docs/ring_channels.csv) |
+| LED rings | 4 rings of 8 × 3 mm LEDs, each driven by its own PCF8574AM (U9–U12, 0x38–0x3B), 330 Ω per LED; LED → chip/pin map in [../docs/design/ring_channels.csv](../docs/design/ring_channels.csv) |
 | NeoPixels | 8 × XL-5050RGBC-2812B: one at each ring centre on top, one under it on the bottom; data from IO12 |
 | Displays | 2 × 0.96" OLED (J10 left, J11 right, both 0x3C) behind a PCA9546A I²C switch (U16, 0x71). J13 and J14 are vertical 1x4 sockets wired in parallel with J10 and J11, for mounting an OLED flat; fit one socket per side (their courtyards overlap on purpose) |
 | Sensors | Front distance sensor, fit one: VL53L0X time-of-flight on a right-angle socket (J23, 0x29, XSHUT on XL9535 P11) or HC-SR04P 3.3 V ultrasonic on a 1x4 socket (J24: TRIG from XL9535 P05, ECHO to ESP32-CAM IO4). Either can sit higher on a riser (see Files). GY-521 / MPU-6050 IMU (J12, 0x68); 4 × bumper micro switches (SW6–SW9) |
@@ -53,7 +53,7 @@ ESP32-CAM pins: IO14 SDA, IO15 SCL, IO13 XL9535 interrupt, IO12 NeoPixel data, I
 IO4 HC-SR04P ECHO (shared with the module's flash LED, which glows with each echo pulse), U0R/U0T to the
 CH340C. IO16 (PSRAM) is left alone.
 
-## Check results (10 December 2026)
+## Check results (11 December 2026)
 
 - **ERC: 0 violations.** One error is excluded on purpose: U1 pin 16 (`GND_3`) reaches GND only through
   solder jumper **JP1**, which is open by default, so ERC sees an undriven power pin. The exclusion and its
@@ -62,7 +62,7 @@ CH340C. IO16 (PSRAM) is left alone.
   between either/or footprints, accepted: J10/J13 and J11/J14 (OLED upright or flat), J23/J24 (VL53L0X or
   HC-SR04P), C13/C16 and C14/C15 (4700 µF or 10000 µF).
 - **Warnings, all accepted:** silkscreen past the board edge (the 16 mm capacitor outlines and the edge-mounted
-  parts) and silkscreen overlaps (KiCad caps each list at 199), 35 silkscreen over copper, 4 co-located holes
+  parts) and silkscreen overlaps (KiCad caps each list at 199), 34 silkscreen over copper, 4 co-located holes
   (the either/or capacitors share holes) and one footprint-library note (H1).
 - **Re-annotation (8, 9 and 10 December 2026):** the schematic was re-annotated and the board follows it.
   On 10 December the new screw terminal took J3, so every connector from the USB-C port up moved one number
@@ -88,14 +88,17 @@ capacitors, VSYS at 0.6 mm to C15/C16) were routed on top. The screw terminal J3
   0.6 mm on F.Cu to C15/C16 and BUMP_RL/RR were extended to the new switch pads. The front-left GND pour round
   SW6 had relied on the capacitors' through-hole pads to join the bottom pour, so 2 GND vias at (104.0, 23.75)
   and (105.0, 23.75) now stitch it.
-- **Chassis outline (7 December 2026):** Edge.Cuts imported from `chassis/chassis10.svg` (repo root). The bumper switches SW6–SW9
+- **Chassis outline (7 December 2026):** Edge.Cuts imported from `chassis/iterations/chassis10.svg` (repo root). The bumper switches SW6–SW9
   sit on the four corner ears; SW6–SW9, C20/C21 and J2 were moved by hand to fit. BUMP_FL/FR/RL/RR run down the
   middle of each ear's 4 mm arm; USB_DM's bottom run was lifted above the rear-right notch. Ball caster CST1
   (W420 rhomboid on 2 × M3 × 6.5 mm standoffs) sits on the two chassis holes 40 mm apart at the front.
-- **Placement changes made for routing:** L1 rotated 90° in place, so both pads face U6; R25/R26 (VSYS sense
-  divider) moved up 0.7 mm to clear L1's courtyard.
-- **U6 switch nodes:** hand-routed and locked. U6 pin 4 → L1 upper pad, pin 2 → L1 lower pad, 0.35 mm neck off the
-  0.5 mm-pitch pins, then 0.8 mm.
+- **3.3 V regulator swap (11 December 2026):** U6 is now an AP2112K-3.3 (SOT-23-5 `_HandSoldering`) at the old
+  TPS63001 spot, and L1 with its switch-node tracks is gone (R25/R26 keep the place they took to clear L1).
+  VIN (pin 1) and EN (pin 3) are joined at 0.5 mm round the left of the GND pad and reach C8 through EN's old
+  VSYS track; GND (pin 2) drops to the bottom pour through a via under the body; VOUT (pin 5) feeds the old
+  +3V3 run to C10/C11. The C9 → VSYS-via diagonal moved 0.3 mm away from the NC pad (pin 4).
+- **Net-class fix (11 December 2026):** the Power class patterns still named the motor pads by their pre-10 December
+  numbers (J5, J7, J14, J16). They now name J6, J8, J15 and J17, so the motor nets are 0.8 mm class again.
 - **USB-C VBUS (Net-(D1-A), J4 A4/B9 and A9/B4):** 0.4 mm, necking to 0.3 mm at the J4 pads, the widest that fits
   between the connector pins. Vias stay outside the pads and clear of J4's plastic pegs. Fine for charging
   current up to about 1.5 A.
@@ -166,10 +169,10 @@ SW7, and C13/C14 (which sit on top of C16/C15). Pin labels on the add-on boards 
 ## Hand-solder footprints
 
 - **Passives and LEDs:** 0805 `_HandSolder`.
-- **Small transistors and chips:** SOT-23 / SOT-23-6 `_Handsoldering`.
+- **Small transistors and chips:** SOT-23 / SOT-23-5 / SOT-23-6 `_Handsoldering`.
 - **Driver, charger, USB-serial:** so-8, ESOP-8 and SOIC-16 `_HandSolder`.
 - **Made for this board** (pads 0.7–0.9 mm longer outward): TSSOP-16/24/28 (ADS7830, PCA9546A, XL9535,
-  PCA9685); VSON-10 (TPS63001) with its thermal-pad vias enlarged to 0.3 mm drill / 0.6 mm pad; USB-C 16P; JST-SH.
+  PCA9685); USB-C 16P; JST-SH.
 - **Through-hole:** everything else.
 
 ## Design notes
@@ -182,7 +185,10 @@ SW7, and C13/C14 (which sit on top of C16/C15). Pin labels on the add-on boards 
    reset it.
 4. **18650 holder crosswise on the bottom,** between the front and rear motors; it does not fit lengthwise
    (an N20 with gearbox is 29 mm long).
-5. **TPS63001 is leadless (VSON-10).** It needs hot air, a hot plate, or solder fed through the back vias.
+5. **3.3 V comes from an LDO, not a buck-boost** (since 11 December 2026), so every chip can be soldered with an
+   iron. It cannot boost: below a cell of about 3.5 V the 3.3 V rail follows the battery. The ESP32-CAM keeps
+   working to about 3.0 V (cell about 3.2 V), so the firmware should stop at about 3.3 V on `VSYS_SENSE`. The
+   AP2112K gives 600 mA: keep the module's flash LED off (short glows from the HC-SR04P echo on IO4 are fine).
 6. **Battery protection uses 2 × AO3400A** instead of an FS8205A, as on v5.2 (easier to hand-solder);
    FS8205A (SOT-23-6) is a drop-in alternative.
 7. **Ring LED leads sit over the motors.** Most ring LEDs have their through-hole leads above a motor body or
@@ -219,6 +225,6 @@ overwrite that work. The scripts also still contain the Windows paths they were 
 | `route.py`, `textfit.py`, `silk.py`, `silkclip.py` | Schematic wiring, text placement, silkscreen placement and clipping |
 | `fill_zones.py` | Refill the GND pours |
 | `review.py`, `analyze.py` | Placement and board checks |
-| `lcsc_cart.py` | Build an LCSC cart for N hand-assembled robots: `docs/lcsc_cart_<N>_robots.csv` (what earlier LCSC orders in `00_inventory/csvs` don't cover), `_full.csv` (everything) and a formatted [HTML page](../docs/lcsc_cart_5_robots.html). Run `python kicad/scripts/lcsc_cart.py 5` from the repo root |
-| `order_cost.py` | Fetch live JLCPCB/LCSC prices and write [`docs/order_and_cost.html`](../docs/order_and_cost.html) (costs for 5 to 100 boards). Reads `production/bom.csv` and the board; either/or alternatives are listed in `ALTERNATIVES` at the top. Run from the repo root after regenerating the production files |
+| `lcsc_cart.py` | Build an LCSC cart for N hand-assembled robots: `docs/ordering/lcsc_cart_<N>_robots.csv` (what earlier LCSC orders in `00_inventory/csvs` don't cover), `_full.csv` (everything) and a formatted [HTML page](../docs/ordering/lcsc_cart_5_robots.html). Run `python kicad/scripts/lcsc_cart.py 5` from the repo root |
+| `order_cost.py` | Fetch live JLCPCB/LCSC prices and write [`docs/ordering/order_and_cost.html`](../docs/ordering/order_and_cost.html) (costs for 5 to 100 boards). Reads `production/bom.csv` and the board; either/or alternatives are listed in `ALTERNATIVES` at the top. Run from the repo root after regenerating the production files |
 | `md2html.py` | Make the `.html` version of every Markdown doc. Run it after editing any `.md` file |
