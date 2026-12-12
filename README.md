@@ -1,4 +1,4 @@
-# 4WD camera robot (4wd_camera_robot)
+# 4WD camera robot (4wd_camera_robot_leds)
 
 A four-wheel-drive robot built around an ESP32-CAM: one 2-layer board (the chassis outline, about
 135 × 158 mm with its corner ears) carries the battery, charger, power switch, four motor drivers, four LED
@@ -37,8 +37,8 @@ soldering.
 
 | Folder | What |
 |---|---|
-| `kicad/` | The KiCad project: `4wd_camera_robot.kicad_pro / .kicad_sch / .kicad_pcb` and library tables. Open the `.kicad_pro`. Details in [kicad/README.md](kicad/README.md) |
-| `kicad/kicad_parts/` | Project symbol library, footprint library and 3D models (`4wd_camera_robot`) |
+| `kicad/` | The KiCad project: `4wd_camera_robot_leds.kicad_pro / .kicad_sch / .kicad_pcb` and library tables. Open the `.kicad_pro`. Details in [kicad/README.md](kicad/README.md) |
+| `kicad/kicad_parts/` | Project symbol library, footprint library and 3D models (`4wd_camera_robot_leds`) |
 | `kicad/outputs/` | Generated files: BOM, schematic PDF, netlist, ERC/DRC reports, renders |
 | `kicad/scripts/` | Python scripts that generated the first schematic and board, plus helpers such as `md2html.py` |
 | `kicad/production/` | Fabrication Toolkit output for JLCPCB (gerber zip, BOM, positions) |
