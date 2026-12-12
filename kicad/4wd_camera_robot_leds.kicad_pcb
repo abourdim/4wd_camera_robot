@@ -19302,7 +19302,7 @@
 		)
 		(model "${KIPRJMOD}/kicad_parts/3dmodels/VL53L0X.3dshapes/VL53L0X_on_socket_1x06_Horizontal.wrl"
 			(offset
-				(xyz 2.8 0 52)
+				(xyz 2.8 0 29.6)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -24487,7 +24487,7 @@
 		(model "${KIPRJMOD}/kicad_parts/3dmodels/HC-SR04.3dshapes/HC-SR04_on_socket.wrl"
 			(hide yes)
 			(offset
-				(xyz 0 0 43.5)
+				(xyz 0 0 21.05)
 			)
 			(scale
 				(xyz 1 1 1)

@@ -1118,7 +1118,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Board stands vertically: x = main-board x, y = minus height above the main board (mm). Module bottom at 52 mm, above 50 mm OLEDs."
+	(text "Board stands vertically: x = main-board x, y = minus height above the main board (mm). Module bottom at 29.6 mm, 3 mm above the 26.6 mm OLEDs."
 		(exclude_from_sim no)
 		(at 76.2 122 0)
 		(effects
