@@ -19058,6 +19058,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/373ffe8c-9de9-40b5-8cd6-686fb9623234")
 		(sheetname "/")
 		(sheetfile "4wd_camera_robot_leds.kicad_sch")
@@ -19230,6 +19231,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net 7 "+3V3")
+			(pinfunction "Pin_1")
+			(pintype "passive")
 			(uuid "5a793637-bc7e-48d5-bc6d-415f0d503b68")
 		)
 		(pad "2" thru_hole circle
@@ -19239,6 +19242,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net 6 "GND")
+			(pinfunction "Pin_2")
+			(pintype "passive")
 			(uuid "6e37977d-b330-4f4b-a60a-4482998ee537")
 		)
 		(pad "3" thru_hole circle
@@ -19248,6 +19253,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net 3 "/SCL")
+			(pinfunction "Pin_3")
+			(pintype "passive")
 			(uuid "9252e4f1-a32c-4bda-bb9e-2c64a2af8487")
 		)
 		(pad "4" thru_hole circle
@@ -19257,6 +19264,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net 2 "/SDA")
+			(pinfunction "Pin_4")
+			(pintype "passive")
 			(uuid "0e61c893-60fe-4dee-89b1-d0262713438f")
 		)
 		(pad "5" thru_hole circle
@@ -19266,6 +19275,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net 166 "unconnected-(J23-Pin_5-Pad5)")
+			(pinfunction "Pin_5")
+			(pintype "passive+no_connect")
 			(uuid "76386036-de71-4429-9641-41f4728ad4d7")
 		)
 		(pad "6" thru_hole circle
@@ -19275,6 +19286,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net 81 "/XSHUT_C")
+			(pinfunction "Pin_6")
+			(pintype "passive")
 			(uuid "5491d7b5-f2ef-4658-a57c-17b9174ec452")
 		)
 		(embedded_fonts no)

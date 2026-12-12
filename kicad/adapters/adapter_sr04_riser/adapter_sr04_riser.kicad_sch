@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "HC-SR04P riser (lifts the SR04 above the OLEDs)")
-		(date "2026-12-10")
-		(rev "v1")
+		(date "2026-12-12")
+		(rev "v2")
 		(company "workshop-diy")
 	)
 	(lib_symbols

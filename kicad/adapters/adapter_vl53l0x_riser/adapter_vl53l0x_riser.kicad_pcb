@@ -8,8 +8,8 @@
 	)
 	(paper "A4")
 	(title_block
-		(date "2026-12-10")
-		(rev "v1")
+		(date "2026-12-12")
+		(rev "v2")
 	)
 	(layers
 		(0 "F.Cu" signal)
@@ -668,7 +668,7 @@
 		(at 138.75 107.41 90)
 		(descr "Through hole straight socket strip, 1x06, 2.54mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x06 2.54mm single row")
-		(property "Reference" "J2"
+		(property "Reference" "J1"
 			(at -7.02 -6.35 180)
 			(layer "B.SilkS")
 			(uuid "557eb8f3-8a7d-45fc-9aa1-79bfab54e86c")
@@ -997,7 +997,7 @@
 		(at 126.05 125.71 -90)
 		(descr "Through hole angled pin header, 1x06, 2.54mm pitch, 6mm pin length, single row")
 		(tags "Through hole angled pin header THT 1x06 2.54mm single row")
-		(property "Reference" "J1"
+		(property "Reference" "J2"
 			(at -6.11 -6.35 0)
 			(layer "B.SilkS")
 			(uuid "aa286735-d06c-4469-8ea0-b3c25b0981e6")
@@ -1072,6 +1072,7 @@
 				(justify mirror)
 			)
 		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/68548766-77c5-45a6-9b11-5a5b8dd83ce3")
 		(sheetname "/")
 		(sheetfile "adapter_vl53l0x_riser.kicad_sch")
@@ -1878,6 +1879,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net 6 "/XSHUT")
+			(pinfunction "Pin_1")
+			(pintype "passive")
 			(uuid "fb94fdd5-4197-4e18-91a7-36b3619bbd08")
 		)
 		(pad "2" thru_hole circle
@@ -1887,6 +1890,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net 5 "/GPIO1")
+			(pinfunction "Pin_2")
+			(pintype "passive")
 			(uuid "fb6b57fd-64cf-4fa5-b224-4143e59be1c0")
 		)
 		(pad "3" thru_hole circle
@@ -1896,6 +1901,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net 4 "/SDA")
+			(pinfunction "Pin_3")
+			(pintype "passive")
 			(uuid "40bb291a-66d1-4748-b50b-3fdbd1cb96b7")
 		)
 		(pad "4" thru_hole circle
@@ -1905,6 +1912,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net 3 "/SCL")
+			(pinfunction "Pin_4")
+			(pintype "passive")
 			(uuid "a450d503-ca30-4ea2-90c6-ff836b763799")
 		)
 		(pad "5" thru_hole circle
@@ -1914,6 +1923,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net 2 "/GND")
+			(pinfunction "Pin_5")
+			(pintype "passive")
 			(uuid "641a0ee8-b581-4112-8abd-23c008c7ff23")
 		)
 		(pad "6" thru_hole circle
@@ -1923,6 +1934,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net 1 "/+3V3")
+			(pinfunction "Pin_6")
+			(pintype "passive")
 			(uuid "4915aeb3-2860-4d21-a617-614302a49e8c")
 		)
 		(embedded_fonts no)
